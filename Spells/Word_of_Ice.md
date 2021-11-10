@@ -4,13 +4,13 @@
 All non ice immune enemies under 50 HP are frozen for 5 turns.
 Deals 50 ice damage to all fire units.
 
-== Upgrades ==
-=== Duration ===
+== Upgrades ==<br/>
+=== Duration ===<br/>
 * 3 SP: +4 duration
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 2 SP: +1 max charges
 
-[[Category:Spells]]
-[[Category:Ice]]
-[[Category:Word]]
-[[Category:Level 7]]
+[[Category:Spells]]<br/>
+[[Category:Ice]]<br/>
+[[Category:Word]]<br/>
+[[Category:Level 7]]<br/>

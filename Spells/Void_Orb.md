@@ -6,18 +6,18 @@ The orb melts through walls along the way, and deals 9 arcane damage each turn t
 The orb has no will of its own, each turn it will float one tile towards the target.
 The orb can be destroyed by arcane damage.
 
-== Upgrades ==
-=== Red Dwarf ===
+== Upgrades ==<br/>
+=== Red Dwarf ===<br/>
 * 5 SP: Void orb deals an additional layer of fire damage
-=== Range ===
+=== Range ===<br/>
 * 2 SP: +5 range
-=== Minion Damage ===
+=== Minion Damage ===<br/>
 * 3 SP: +9 minion damage
-=== Void Walk ===
+=== Void Walk ===<br/>
 * 2 SP: Targeting an existing void orb with another detonates it, and then teleports you to that location.
 
-[[Category:Spells]]
-[[Category:Arcane]]
-[[Category:Orb]]
-[[Category:Conjuration]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Orb]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Level 3]]<br/>

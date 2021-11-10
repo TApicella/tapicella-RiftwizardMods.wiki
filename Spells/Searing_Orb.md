@@ -7,14 +7,14 @@ The caster is immune to this damage.
 The orb has no will of its own, each turn it will float one tile towards the target.
 The orb can be destroyed by ice damage.
 
-== Upgrades ==
-=== Range ===
+== Upgrades ==<br/>
+=== Range ===<br/>
 * 2 SP: +5 range
-=== Matter Melting ===
+=== Matter Melting ===<br/>
 * 4 SP: Searing Orb can melt and be cast through walls
 
-[[Category:Spells]]
-[[Category:Fire]]
-[[Category:Orb]]
-[[Category:Conjuration]]
-[[Category:Level 6]]
+[[Category:Spells]]<br/>
+[[Category:Fire]]<br/>
+[[Category:Orb]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Level 6]]<br/>

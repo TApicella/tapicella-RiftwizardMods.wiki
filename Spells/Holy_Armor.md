@@ -7,13 +7,13 @@ Gain 50 lightning resist.
 Gain 50 dark resist.
 Lasts 9 turns.
 
-== Upgrades ==
-=== Duration ===
+== Upgrades ==<br/>
+=== Duration ===<br/>
 * 3 SP: +7 duration
-=== Resist ===
+=== Resist ===<br/>
 * 1 SP: +25 resist
 
-[[Category:Spells]]
-[[Category:Holy]]
-[[Category:Enchantment]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Holy]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Level 3]]<br/>

@@ -5,16 +5,16 @@ Swap places with target unit.
 That unit takes 16 arcane damage.
 Cannot target arcane immune units.
 
-== Upgrades ==
-=== Blindcasting ===
+== Upgrades ==<br/>
+=== Blindcasting ===<br/>
 * 2 SP: Aether Swap can be cast without line of sight
-=== Range ===
+=== Range ===<br/>
 * 1 SP: +3 range
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 3 SP: +10 max charges
 
-[[Category:Spells]]
-[[Category:Arcane]]
-[[Category:Translocation]]
-[[Category:Sorcery]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Translocation]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 3]]<br/>

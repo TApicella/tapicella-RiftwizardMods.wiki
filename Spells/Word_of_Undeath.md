@@ -4,11 +4,11 @@
 All undead units have their current and maximum HP doubled.
 All other units except the caster lose half their current and maximum HP.
 
-== Upgrades ==
-=== Max Charges ===
+== Upgrades ==<br/>
+=== Max Charges ===<br/>
 * 2 SP: +1 max charges
 
-[[Category:Spells]]
-[[Category:Dark]]
-[[Category:Word]]
-[[Category:Level 7]]
+[[Category:Spells]]<br/>
+[[Category:Dark]]<br/>
+[[Category:Word]]<br/>
+[[Category:Level 7]]<br/>

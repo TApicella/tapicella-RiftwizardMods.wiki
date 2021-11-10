@@ -7,16 +7,16 @@ Fire elementals have an attack which deals 7 fire damage with a 4 tile range.
 Fire elementals vanish after 9 turns.
 This effect lasts until you fail to cast a fire spell.
 
-== Upgrades ==
-=== Minion Range ===
+== Upgrades ==<br/>
+=== Minion Range ===<br/>
 * 2 SP: +2 minion range
-=== Minion Duration ===
+=== Minion Duration ===<br/>
 * 2 SP: +7 minion duration
-=== Minion Damage ===
+=== Minion Damage ===<br/>
 * 4 SP: +7 minion damage
 
-[[Category:Spells]]
-[[Category:Fire]]
-[[Category:Enchantment]]
-[[Category:Conjuration]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Fire]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Level 3]]<br/>

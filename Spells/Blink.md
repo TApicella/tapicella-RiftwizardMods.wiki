@@ -3,20 +3,20 @@
 
 Teleport to target tile
 
-== Upgrades ==
-=== Blindcasting ===
+== Upgrades ==<br/>
+=== Blindcasting ===<br/>
 * 2 SP: Blink can be cast without line of sight
-=== Range ===
+=== Range ===<br/>
 * 3 SP: +3 range
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 2 SP: +5 max charges
-=== Lightning Blink ===
+=== Lightning Blink ===<br/>
 * 4 SP: Blink deals lightning damage in a 3 tile burst upon arrival.  The damage is equal to twice the distance travelled, rounded up.
-=== Dark Blink ===
+=== Dark Blink ===<br/>
 * 4 SP: Blink deals dark damage in a 3 tile burst upon arrival.  The damage is equal to twice the distance travelled, rounded up.
 
-[[Category:Spells]]
-[[Category:Arcane]]
-[[Category:Sorcery]]
-[[Category:Translocation]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Translocation]]<br/>
+[[Category:Level 3]]<br/>

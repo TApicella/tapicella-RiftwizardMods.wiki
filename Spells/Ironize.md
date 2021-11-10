@@ -4,16 +4,16 @@
 All allied units gain 50 physical resist, 50 fire resist, and 50 lightning resist and become metallic.
 Lasts 10 turns.
 
-== Upgrades ==
-=== Resist ===
+== Upgrades ==<br/>
+=== Resist ===<br/>
 * 2 SP: +25 resist
-=== Duration ===
+=== Duration ===<br/>
 * 1 SP: +15 duration
-=== Arcane Insulation ===
+=== Arcane Insulation ===<br/>
 * 2 SP: +1 resist arcane
 
-[[Category:Spells]]
-[[Category:Enchantment]]
-[[Category:Conjuration]]
-[[Category:Metallic]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Metallic]]<br/>
+[[Category:Level 3]]<br/>

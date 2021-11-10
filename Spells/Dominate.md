@@ -3,15 +3,15 @@
 
 Target enemy unit with 40 HP or lower becomes your minion.
 
-== Upgrades ==
-=== Max Charges ===
+== Upgrades ==<br/>
+=== Max Charges ===<br/>
 * 2 SP: +2 max charges
-=== HP Threshold ===
+=== HP Threshold ===<br/>
 * 3 SP: Increase the maximum HP units which can be targeted
-=== Brute Force ===
+=== Brute Force ===<br/>
 * 4 SP: Dominate targets based on current hp instead of maximum hp.
 
-[[Category:Spells]]
-[[Category:Arcane]]
-[[Category:Enchantment]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Level 3]]<br/>

@@ -7,16 +7,16 @@ The inferno cannon deals 30 fire damage to units in a 3 tile radius.
 The cannon will explode when destroyed, dealing 30 fire damage equal to one quarter its maximum hp to units in a 3 tile.
 
 
-== Upgrades ==
-=== Radius ===
+== Upgrades ==<br/>
+=== Radius ===<br/>
 * 4 SP: +2 radius
-=== Num Summons ===
+=== Num Summons ===<br/>
 * 3 SP: +3 num summons
-=== Minion Range ===
+=== Minion Range ===<br/>
 * 2 SP: +7 minion range
 
-[[Category:Spells]]
-[[Category:Fire]]
-[[Category:Conjuration]]
-[[Category:Metallic]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Fire]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Metallic]]<br/>
+[[Category:Level 4]]<br/>

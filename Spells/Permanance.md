@@ -4,10 +4,10 @@
 Your spells and temporary summons last an extra 5 turns.
 This effect lasts 20 turns.
 
-== Upgrades ==
-=== Duration ===
+== Upgrades ==<br/>
+=== Duration ===<br/>
 * 3 SP: +20 duration
 
-[[Category:Spells]]
-[[Category:Enchantment]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Level 4]]<br/>

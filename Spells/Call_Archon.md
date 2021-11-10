@@ -6,16 +6,16 @@ Archons have 77 HP, 3 SH, and can fly.
 Archons have beam attacks which deal 14 lightning damage to enemies and shield allies.
 The Archon vanishes after 14 turns.
 
-== Upgrades ==
-=== Minion Range ===
+== Upgrades ==<br/>
+=== Minion Range ===<br/>
 * 3 SP: +7 minion range
-=== Minion Damage ===
+=== Minion Damage ===<br/>
 * 4 SP: +10 minion damage
-=== Minion Duration ===
+=== Minion Duration ===<br/>
 * 2 SP: +14 minion duration
 
-[[Category:Spells]]
-[[Category:Lightning]]
-[[Category:Holy]]
-[[Category:Conjuration]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Lightning]]<br/>
+[[Category:Holy]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Level 4]]<br/>

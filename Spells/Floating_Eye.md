@@ -6,14 +6,14 @@ Floating eyes have 1 HP, 4 SH, float in place, and passively blink.
 Floating eyes have no attacks of their own, but will cast any other eye spells you know upon being summoned.
 Floating eyes vanish after 16 turns.
 
-== Upgrades ==
-=== Minion Duration ===
+== Upgrades ==<br/>
+=== Minion Duration ===<br/>
 * 2 SP: +16 minion duration
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 3 SP: +2 max charges
 
-[[Category:Spells]]
-[[Category:Eye]]
-[[Category:Arcane]]
-[[Category:Conjuration]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Eye]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Level 4]]<br/>

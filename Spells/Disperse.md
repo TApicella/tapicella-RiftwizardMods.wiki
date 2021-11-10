@@ -4,14 +4,14 @@
 Teleport all units in a 3 tile radius to random locations
 The caster is unaffected.
 
-== Upgrades ==
-=== Radius ===
+== Upgrades ==<br/>
+=== Radius ===<br/>
 * 2 SP: +2 radius
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 2 SP: +10 max charges
 
-[[Category:Spells]]
-[[Category:Arcane]]
-[[Category:Sorcery]]
-[[Category:Translocation]]
-[[Category:Level 2]]
+[[Category:Spells]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Translocation]]<br/>
+[[Category:Level 2]]<br/>

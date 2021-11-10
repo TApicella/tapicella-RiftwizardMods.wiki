@@ -7,18 +7,18 @@ Each arc deals damage to all units along a beam.
 The bolt can arc up to 4 tiles, and cannot pass through walls.
 The bolt terminates when it cannot arc to any new targets.
 
-== Upgrades ==
-=== Cascade Range ===
+== Upgrades ==<br/>
+=== Cascade Range ===<br/>
 * 4 SP: +4 cascade range
-=== Damage ===
+=== Damage ===<br/>
 * 3 SP: +8 damage
-=== Cloud Conductance ===
+=== Cloud Conductance ===<br/>
 * 3 SP: Chain Lightning can arc to blizzards and storm clouds
-=== Lightning Shield ===
+=== Lightning Shield ===<br/>
 * 6 SP: Chain Lightning can arc to friendly targets.
 Friendly units hit by Chain Lightning gain 1 SH, up to a max of 3, instead of damaged.
 
-[[Category:Spells]]
-[[Category:Lightning]]
-[[Category:Sorcery]]
-[[Category:Level 2]]
+[[Category:Spells]]<br/>
+[[Category:Lightning]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 2]]<br/>

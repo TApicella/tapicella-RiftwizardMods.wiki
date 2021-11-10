@@ -3,17 +3,17 @@
 
 Surrounds the caster with spikeball gates, which will spawn spikeballs.
 
-== Upgrades ==
-=== Manufactory ===
+== Upgrades ==<br/>
+=== Manufactory ===<br/>
 * 6 SP: Surrounds the initially summoned gates with another layer of gates
-=== Copper Spikeballs ===
+=== Copper Spikeballs ===<br/>
 * 7 SP: Summons copper spikeballs instead of normal ones
-=== Minion Health ===
+=== Minion Health ===<br/>
 * 3 SP: +20 minion health
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 3 SP: +1 max charges
 
-[[Category:Spells]]
-[[Category:Metallic]]
-[[Category:Conjuration]]
-[[Category:Level 7]]
+[[Category:Spells]]<br/>
+[[Category:Metallic]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Level 7]]<br/>

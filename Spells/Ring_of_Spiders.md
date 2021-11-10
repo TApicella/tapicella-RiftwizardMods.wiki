@@ -8,15 +8,15 @@ Giant spiders have a melee attack which deals 2 physical and inflicts 5 turns of
 Webs stun non spider units which step on them for 1 turn.
 Poisoned units take 1 poison damage each turn.Stunned units cannot act.
 
-== Upgrades ==
-=== Damage ===
+== Upgrades ==<br/>
+=== Damage ===<br/>
 * 3 SP: +32 damage
-=== Minion Health ===
+=== Minion Health ===<br/>
 * 2 SP: +10 minion health
-=== Aether Spiders ===
+=== Aether Spiders ===<br/>
 * 6 SP: +1 aether spiders
 
-[[Category:Spells]]
-[[Category:Nature]]
-[[Category:Conjuration]]
-[[Category:Level 5]]
+[[Category:Spells]]<br/>
+[[Category:Nature]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Level 5]]<br/>

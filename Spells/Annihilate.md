@@ -3,17 +3,17 @@
 
 Deals 16 fire damage, 16 lightning damage, and 16 physical damage to the target.
 
-== Upgrades ==
-=== Cascade ===
+== Upgrades ==<br/>
+=== Cascade ===<br/>
 * 3 SP: Hits from Annihilate will jump to nearby targets if the main target is killed
-=== Dark Annihilation ===
+=== Dark Annihilation ===<br/>
 * 1 SP: Annihilate deals an additional dark damage hit
-=== Arcane Annihilation ===
+=== Arcane Annihilation ===<br/>
 * 1 SP: Annihilate deals an additional arcane damage hit
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 2 SP: +4 max charges
 
-[[Category:Spells]]
-[[Category:Chaos]]
-[[Category:Sorcery]]
-[[Category:Level 2]]
+[[Category:Spells]]<br/>
+[[Category:Chaos]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 2]]<br/>

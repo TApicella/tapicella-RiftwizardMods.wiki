@@ -6,17 +6,17 @@ The singers have 10 HP, 1 SH, 50% resistance to fire and holy damage, and 100% r
 The angels can sing, dealing 2 fire and 2 holy damage to all undead, demon, and dark units in a 5 tile radius. Living and holy units in the song's radius are healed for 1 HP.
 The angels vanish after 10 turns.
 
-== Upgrades ==
-=== Shields ===
+== Upgrades ==<br/>
+=== Shields ===<br/>
 * 2 SP: +2 shields
-=== Num Summons ===
+=== Num Summons ===<br/>
 * 4 SP: +3 num summons
-=== Minion Duration ===
+=== Minion Duration ===<br/>
 * 2 SP: +10 minion duration
-=== Heal ===
+=== Heal ===<br/>
 * 3 SP: +2 heal
 
-[[Category:Spells]]
-[[Category:Holy]]
-[[Category:Conjuration]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Holy]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Level 3]]<br/>

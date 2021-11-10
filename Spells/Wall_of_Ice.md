@@ -6,15 +6,15 @@ Ice elementals have 36 HP, 50 physical resist, 100 ice resist, -100 fire resist,
 Ice elementals have a ranged attack which deals 5 ice damage at a range of up to 3 tiles.
 The elementals vanish after 15 turns.
 
-== Upgrades ==
-=== Radius ===
+== Upgrades ==<br/>
+=== Radius ===<br/>
 * 2 SP: +1 radius
-=== Minion Range ===
+=== Minion Range ===<br/>
 * 3 SP: +3 minion range
-=== Minion Damage ===
+=== Minion Damage ===<br/>
 * 3 SP: +5 minion damage
 
-[[Category:Spells]]
-[[Category:Conjuration]]
-[[Category:Ice]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Ice]]<br/>
+[[Category:Level 4]]<br/>

@@ -3,24 +3,24 @@
 
 Deals 9 fire damage to units in a 2 tile burst.
 
-== Upgrades ==
-=== Radius ===
+== Upgrades ==<br/>
+=== Radius ===<br/>
 * 3 SP: +1 radius
-=== Damage ===
+=== Damage ===<br/>
 * 2 SP: +8 damage
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 2 SP: +8 max charges
-=== Range ===
+=== Range ===<br/>
 * 1 SP: +3 range
-=== Chaos Ball ===
+=== Chaos Ball ===<br/>
 * 3 SP: Fireball randomly deals [physical], [lightning], or [fire] damage.  If a unit is resistant to one or more of these damage types, fireball deals the damage type that unit is least resistant to.
-=== Energy Ball ===
+=== Energy Ball ===<br/>
 * 4 SP: Fireball randomly deals [arcane], [holy], or [fire] damage.  If a unit is resistant to one or more of these damage types, fireball deals the damage type that unit is least resistant to.
-=== Ash Ball ===
+=== Ash Ball ===<br/>
 * 5 SP: Fireball randomly deals [poison], [dark], or [fire] damage.  If a unit is resistant to one or more of these damage types, fireball deals the damage type that unit is least resistant to.
 Fireball blinds for 1 turn.
 
-[[Category:Spells]]
-[[Category:Fire]]
-[[Category:Sorcery]]
-[[Category:Level 1]]
+[[Category:Spells]]<br/>
+[[Category:Fire]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 1]]<br/>

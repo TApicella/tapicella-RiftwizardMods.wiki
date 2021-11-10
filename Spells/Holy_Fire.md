@@ -4,16 +4,16 @@
 Deal 22 fire damage in a vertical line and 22 holy damage in a horizontal line.
 Stun demon and undead units in the affected area.
 
-== Upgrades ==
-=== Duration ===
+== Upgrades ==<br/>
+=== Duration ===<br/>
 * 3 SP: +3 duration
-=== Damage ===
+=== Damage ===<br/>
 * 3 SP: +14 damage
-=== Radius ===
+=== Radius ===<br/>
 * 2 SP: +2 radius
 
-[[Category:Spells]]
-[[Category:Fire]]
-[[Category:Holy]]
-[[Category:Sorcery]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Fire]]<br/>
+[[Category:Holy]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 3]]<br/>

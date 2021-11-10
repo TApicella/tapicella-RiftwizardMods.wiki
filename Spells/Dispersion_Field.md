@@ -4,16 +4,16 @@
 Each turn, teleport 3 enemies in a 6 tile radius to random locations on the map.
 Lasts 7 turns.
 
-== Upgrades ==
-=== Num Targets ===
+== Upgrades ==<br/>
+=== Num Targets ===<br/>
 * 2 SP: +2 num targets
-=== Duration ===
+=== Duration ===<br/>
 * 1 SP: +5 duration
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 4 SP: +5 max charges
 
-[[Category:Spells]]
-[[Category:Enchantment]]
-[[Category:Arcane]]
-[[Category:Translocation]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Translocation]]<br/>
+[[Category:Level 4]]<br/>

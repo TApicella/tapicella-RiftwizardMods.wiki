@@ -4,18 +4,18 @@
 Deal 50 fire in a 1 tile burst.
 Deal double damage to the center tile.
 
-== Upgrades ==
-=== Radius ===
+== Upgrades ==<br/>
+=== Radius ===<br/>
 * 3 SP: +1 radius
-=== Damage ===
+=== Damage ===<br/>
 * 2 SP: +30 damage
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 2 SP: +2 max charges
-=== Channeling ===
+=== Channeling ===<br/>
 * 3 SP: Pillar of Flame becomes a channeled spell
 
-[[Category:Spells]]
-[[Category:Fire]]
-[[Category:Holy]]
-[[Category:Sorcery]]
-[[Category:Level 5]]
+[[Category:Spells]]<br/>
+[[Category:Fire]]<br/>
+[[Category:Holy]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 5]]<br/>

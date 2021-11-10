@@ -7,13 +7,13 @@ When the seal expires, it deals 1 fire damage to all enemies in line of sight fo
 The seal lasts 6 turns.
 Recasting the spell will expire the current seal and create a new one.
 
-== Upgrades ==
-=== Max Charges ===
+== Upgrades ==<br/>
+=== Max Charges ===<br/>
 * 2 SP: +6 max charges
-=== Duration ===
+=== Duration ===<br/>
 * 1 SP: +6 duration
 
-[[Category:Spells]]
-[[Category:Fire]]
-[[Category:Enchantment]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Fire]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Level 4]]<br/>

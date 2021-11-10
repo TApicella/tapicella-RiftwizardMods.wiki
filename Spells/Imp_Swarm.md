@@ -7,24 +7,24 @@ Imps have a ranged attack dealing 4 damage with a 3 tile range.
 Each imp is either a fire, iron, or spark imp.
 The imps each last 11 turns, and this effect lasts 5 turns.
 
-== Upgrades ==
-=== Minion Range ===
+== Upgrades ==<br/>
+=== Minion Range ===<br/>
 * 3 SP: +2 minion range
-=== Num Summons ===
+=== Num Summons ===<br/>
 * 2 SP: +1 num summons
-=== Minion Duration ===
+=== Minion Duration ===<br/>
 * 2 SP: +7 minion duration
-=== Minion Damage ===
+=== Minion Damage ===<br/>
 * 4 SP: +5 minion damage
-=== Metal Swarm ===
+=== Metal Swarm ===<br/>
 * 6 SP: Imp swarm summons copper imps instead of spark imps, and furnace imps instead of fire imps.
-=== Dark Swarm ===
+=== Dark Swarm ===<br/>
 * 5 SP: Imp swarm summons rot imps, void imps, and insanity imps instead of fire, spark, and iron imps.
-=== Mega Swarm ===
+=== Mega Swarm ===<br/>
 * 7 SP: Imp swarm summons giant imps instead of normal sized ones
 
-[[Category:Spells]]
-[[Category:Enchantment]]
-[[Category:Conjuration]]
-[[Category:Chaos]]
-[[Category:Level 6]]
+[[Category:Spells]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Chaos]]<br/>
+[[Category:Level 6]]<br/>

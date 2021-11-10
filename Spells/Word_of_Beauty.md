@@ -5,14 +5,14 @@ Heal yourself and all living units fully.
 Deal 25 lightning damage to demon and undead units.
 Stun all arcane units for 7 turns.
 
-== Upgrades ==
-=== Max Charges ===
+== Upgrades ==<br/>
+=== Max Charges ===<br/>
 * 2 SP: +1 max charges
-=== Damage ===
+=== Damage ===<br/>
 * 1 SP: +17 damage
 
-[[Category:Spells]]
-[[Category:Holy]]
-[[Category:Lightning]]
-[[Category:Word]]
-[[Category:Level 7]]
+[[Category:Spells]]<br/>
+[[Category:Holy]]<br/>
+[[Category:Lightning]]<br/>
+[[Category:Word]]<br/>
+[[Category:Level 7]]<br/>

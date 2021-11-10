@@ -5,18 +5,18 @@ Create a thunderstorm with a 4 tile radius.
 Each turn, each tile in the storm has a 50% chance of taking 12 lightning damage.
 The storm lasts for 10 turns.
 
-== Upgrades ==
-=== Strikechance ===
+== Upgrades ==<br/>
+=== Strikechance ===<br/>
 * 2 SP: +25 strikechance
-=== Blindcasting ===
+=== Blindcasting ===<br/>
 * 3 SP: Lightning Storm can be cast without line of sight
-=== Radius ===
+=== Radius ===<br/>
 * 2 SP: +2 radius
-=== Damage ===
+=== Damage ===<br/>
 * 1 SP: +7 damage
 
-[[Category:Spells]]
-[[Category:Lightning]]
-[[Category:Nature]]
-[[Category:Enchantment]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Lightning]]<br/>
+[[Category:Nature]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Level 4]]<br/>

@@ -3,14 +3,14 @@
 
 Swap places with a friendly undead unit.
 
-== Upgrades ==
-=== Forced Transfer ===
+== Upgrades ==<br/>
+=== Forced Transfer ===<br/>
 * 2 SP: Soul Swap can target enemy undead units as well.
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 2 SP: +9 max charges
 
-[[Category:Spells]]
-[[Category:Dark]]
-[[Category:Sorcery]]
-[[Category:Translocation]]
-[[Category:Level 2]]
+[[Category:Spells]]<br/>
+[[Category:Dark]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Translocation]]<br/>
+[[Category:Level 2]]<br/>

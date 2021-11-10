@@ -3,23 +3,23 @@
 
 Deal 7 holy damage to enemies and heal allies for 7 hp along a beam and in a 1 tile burst.
 
-== Upgrades ==
-=== Range ===
+== Upgrades ==<br/>
+=== Range ===<br/>
 * 2 SP: +3 range
-=== Radius ===
+=== Radius ===<br/>
 * 2 SP: +1 radius
-=== Damage ===
+=== Damage ===<br/>
 * 3 SP: +9 damage
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 2 SP: +7 max charges
-=== Spirit Bind ===
+=== Spirit Bind ===<br/>
 * 6 SP: Slain enemies create temporary spirits.  Spirits are blinking holy undead with 4 hitpoints and a 2 damage ranged holy attack.
-=== Shield ===
+=== Shield ===<br/>
 * 3 SP: Affected ally units gain 2 SH, to a maximum of 5.
-=== Echo Heal ===
+=== Echo Heal ===<br/>
 * 4 SP: Affected ally units are re-healed for half the initial amount each turn for 5 turns.
 
-[[Category:Spells]]
-[[Category:Holy]]
-[[Category:Sorcery]]
-[[Category:Level 2]]
+[[Category:Spells]]<br/>
+[[Category:Holy]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 2]]<br/>

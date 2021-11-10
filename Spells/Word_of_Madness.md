@@ -5,14 +5,14 @@ Berserk all units except the caster for 5 turns.
 Deal dark damage to all construct units equal to half their current HP.
 Fully heal all demon units.
 
-== Upgrades ==
-=== Max Charges ===
+== Upgrades ==<br/>
+=== Max Charges ===<br/>
 * 2 SP: +1 max charges
-=== Duration ===
+=== Duration ===<br/>
 * 5 SP: +4 duration
 
-[[Category:Spells]]
-[[Category:Word]]
-[[Category:Dark]]
-[[Category:Chaos]]
-[[Category:Level 7]]
+[[Category:Spells]]<br/>
+[[Category:Word]]<br/>
+[[Category:Dark]]<br/>
+[[Category:Chaos]]<br/>
+[[Category:Level 7]]<br/>

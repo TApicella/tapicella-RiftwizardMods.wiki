@@ -7,13 +7,13 @@ The spider queen hatches 4 baby spiders every 12 turns.
 Baby spiders have 3 HP and cannot attack, but they mature into giant spiders after 8 turns which have 14 HP.
 Giant spiders and the spider queen have melee attacks which deal 2 physical physical damage and inflicts 10 turns of poison.
 
-== Upgrades ==
-=== Aether Queen ===
+== Upgrades ==<br/>
+=== Aether Queen ===<br/>
 * 3 SP: Summon an aether spider queen instead.
-=== Steel Queen ===
+=== Steel Queen ===<br/>
 * 3 SP: Summon a steel spider queen instead.
 
-[[Category:Spells]]
-[[Category:Nature]]
-[[Category:Conjuration]]
-[[Category:Level 5]]
+[[Category:Spells]]<br/>
+[[Category:Nature]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Level 5]]<br/>

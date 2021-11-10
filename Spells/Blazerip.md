@@ -4,14 +4,14 @@
 Deals 12 arcane and 12 fire damage in a 7 tile line perpendicular to the caster.
 Melts walls in the affected area.
 
-== Upgrades ==
-=== Damage ===
+== Upgrades ==<br/>
+=== Damage ===<br/>
 * 2 SP: +5 damage
-=== Radius ===
+=== Radius ===<br/>
 * 2 SP: +2 radius
 
-[[Category:Spells]]
-[[Category:Arcane]]
-[[Category:Fire]]
-[[Category:Sorcery]]
-[[Category:Level 2]]
+[[Category:Spells]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Fire]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 2]]<br/>

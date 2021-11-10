@@ -6,18 +6,18 @@ Enemy units within a 4 tile radius of the magnetized unit are pulled 1 tiles tow
 Afterwards, adjecent enemy units are stunned for 1 turn.
 Lasts 5 turns.
 
-== Upgrades ==
-=== Radius ===
+== Upgrades ==<br/>
+=== Radius ===<br/>
 * 3 SP: +2 radius
-=== Pull Distance ===
+=== Pull Distance ===<br/>
 * 3 SP: +1 pull strength
-=== Duration ===
+=== Duration ===<br/>
 * 3 SP: +10 duration
-=== Universal Magnetism ===
+=== Universal Magnetism ===<br/>
 * 4 SP: Magnetize can target non [metallic] units
 
-[[Category:Spells]]
-[[Category:Lightning]]
-[[Category:Metallic]]
-[[Category:Enchantment]]
-[[Category:Level 2]]
+[[Category:Spells]]<br/>
+[[Category:Lightning]]<br/>
+[[Category:Metallic]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Level 2]]<br/>

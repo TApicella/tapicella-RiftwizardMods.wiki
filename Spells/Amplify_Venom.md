@@ -3,17 +3,17 @@
 
 All poisoned enemies lose 100 poison resist for 10 turns.
 
-== Upgrades ==
-=== Resistance Debuff ===
+== Upgrades ==<br/>
+=== Resistance Debuff ===<br/>
 * 3 SP: +100 resistance debuff
-=== Duration ===
+=== Duration ===<br/>
 * 1 SP: +10 duration
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 2 SP: +12 max charges
-=== Spread Poison ===
+=== Spread Poison ===<br/>
 * 2 SP: Amplify Poison spreads poison to nearby enemies (radius 2)
 
-[[Category:Spells]]
-[[Category:Enchantment]]
-[[Category:Nature]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Nature]]<br/>
+[[Category:Level 3]]<br/>

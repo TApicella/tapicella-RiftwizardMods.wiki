@@ -4,16 +4,16 @@
 Must target a frozen unit.
 All enemy units in a 5 tile radius are pulled towards that unit, frozen for 2 turns, and dealt 11 arcane and 11 ice damage.
 
-== Upgrades ==
-=== Damage ===
+== Upgrades ==<br/>
+=== Damage ===<br/>
 * 3 SP: +11 damage
-=== Duration ===
+=== Duration ===<br/>
 * 2 SP: +2 duration
-=== Radius ===
+=== Radius ===<br/>
 * 2 SP: +3 radius
 
-[[Category:Spells]]
-[[Category:Ice]]
-[[Category:Arcane]]
-[[Category:Sorcery]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Ice]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 4]]<br/>

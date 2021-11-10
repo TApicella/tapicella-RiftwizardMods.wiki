@@ -6,13 +6,13 @@ Blind units have all their spell ranges reduced to 1.
 Demon and undead units are unaffected.
 Lasts 5 turns
 
-== Upgrades ==
-=== Duration ===
+== Upgrades ==<br/>
+=== Duration ===<br/>
 * 2 SP: +3 duration
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 3 SP: +3 max charges
 
-[[Category:Spells]]
-[[Category:Dark]]
-[[Category:Enchantment]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Dark]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Level 3]]<br/>

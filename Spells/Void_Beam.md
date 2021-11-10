@@ -3,15 +3,15 @@
 
 Deal 25 arcane damage and destroy walls in a beam.
 
-== Upgrades ==
-=== Damage ===
+== Upgrades ==<br/>
+=== Damage ===<br/>
 * 5 SP: +21 damage
-=== Range ===
+=== Range ===<br/>
 * 2 SP: +5 range
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 2 SP: +3 max charges
 
-[[Category:Spells]]
-[[Category:Arcane]]
-[[Category:Sorcery]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 4]]<br/>

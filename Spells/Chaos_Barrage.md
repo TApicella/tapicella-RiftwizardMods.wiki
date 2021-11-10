@@ -4,15 +4,15 @@
 Fire 8 bolts of chaotic energy at random units in a cone.
 Each bolt randomly deals 9 fire, 9 lightning, or 9 physical damage.
 
-== Upgrades ==
-=== Max Charges ===
+== Upgrades ==<br/>
+=== Max Charges ===<br/>
 * 1 SP: +4 max charges
-=== Damage ===
+=== Damage ===<br/>
 * 5 SP: +4 damage
-=== Extra Bolts ===
+=== Extra Bolts ===<br/>
 * 4 SP: +5 num targets
 
-[[Category:Spells]]
-[[Category:Chaos]]
-[[Category:Sorcery]]
-[[Category:Level 2]]
+[[Category:Spells]]<br/>
+[[Category:Chaos]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 2]]<br/>

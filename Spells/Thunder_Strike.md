@@ -4,19 +4,19 @@
 Deal 24 lightning damage to the target.
 Stun all enemies in a 2 tile burst around the target.
 
-== Upgrades ==
-=== Duration ===
+== Upgrades ==<br/>
+=== Duration ===<br/>
 * 2 SP: +3 duration
-=== Blindcasting ===
+=== Blindcasting ===<br/>
 * 3 SP: Thunderstrike can be cast without line of sight
-=== Damage ===
+=== Damage ===<br/>
 * 4 SP: +36 damage
-=== Storm Power ===
+=== Storm Power ===<br/>
 * 2 SP: Radius and stun duration are doubled if the target is inside of a storm cloud.
-=== Heaven Strike ===
+=== Heaven Strike ===<br/>
 * 4 SP: Thunder Strike also deals holy damage
 
-[[Category:Spells]]
-[[Category:Lightning]]
-[[Category:Sorcery]]
-[[Category:Level 2]]
+[[Category:Spells]]<br/>
+[[Category:Lightning]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 2]]<br/>

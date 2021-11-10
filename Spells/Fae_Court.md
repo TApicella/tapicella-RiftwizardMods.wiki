@@ -7,20 +7,20 @@ The faeries can heal allies for 5 HP, with a range of 4 tiles.
 The faeries have a 4 arcane damage attack, with a range of 4 tiles.
 The faeries vanish after 15 turns.
 
-== Upgrades ==
-=== Num Summons ===
+== Upgrades ==<br/>
+=== Num Summons ===<br/>
 * 4 SP: +5 num summons
-=== Heal ===
+=== Heal ===<br/>
 * 3 SP: +8 heal
-=== Shields ===
+=== Shields ===<br/>
 * 2 SP: +1 shields
-=== Summon Queen ===
+=== Summon Queen ===<br/>
 * 7 SP: A fae queen is summoned as well
-=== Glass Faery ===
+=== Glass Faery ===<br/>
 * 9 SP: Summon glass faeries instead of normal ones.
 
-[[Category:Spells]]
-[[Category:Nature]]
-[[Category:Arcane]]
-[[Category:Conjuration]]
-[[Category:Level 5]]
+[[Category:Spells]]<br/>
+[[Category:Nature]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Level 5]]<br/>

@@ -3,17 +3,17 @@
 
 After 4 turns, deal 160 dark damage to target unit.
 
-== Upgrades ==
-=== Range ===
+== Upgrades ==<br/>
+=== Range ===<br/>
 * 1 SP: +7 range
-=== Blindcasting ===
+=== Blindcasting ===<br/>
 * 2 SP: Seal Fate can be cast without line of sight
-=== Damage ===
+=== Damage ===<br/>
 * 2 SP: +80 damage
-=== Spreading Curse ===
+=== Spreading Curse ===<br/>
 * 2 SP: When Sealed Fate's duration expires, it jumps to a random enemy in line of sight.
 
-[[Category:Spells]]
-[[Category:Enchantment]]
-[[Category:Dark]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Dark]]<br/>
+[[Category:Level 3]]<br/>

@@ -4,17 +4,17 @@
 All other spells gain 5 range.
 Lasts 8 turns.
 
-== Upgrades ==
-=== Max Charges ===
+== Upgrades ==<br/>
+=== Max Charges ===<br/>
 * 2 SP: +3 max charges
-=== Duration ===
+=== Duration ===<br/>
 * 2 SP: +8 duration
-=== Bonus ===
+=== Bonus ===<br/>
 * 4 SP: +5 bonus
-=== Vision Aura ===
+=== Vision Aura ===<br/>
 * 5 SP: Mystic vision affects all allied units
 
-[[Category:Spells]]
-[[Category:Enchantment]]
-[[Category:Arcane]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Level 3]]<br/>

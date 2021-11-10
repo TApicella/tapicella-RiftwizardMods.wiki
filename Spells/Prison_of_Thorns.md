@@ -6,17 +6,17 @@ The plants have 7 HP and cannot move.
 The plants have a melee attack which deals 3 physical damage.
 The plants vanish after 15 turns.
 
-== Upgrades ==
-=== Minion Damage ===
+== Upgrades ==<br/>
+=== Minion Damage ===<br/>
 * 2 SP: +3 minion damage
-=== Minion Health ===
+=== Minion Health ===<br/>
 * 2 SP: +7 minion health
-=== Iron Prison ===
+=== Iron Prison ===<br/>
 * 5 SP: Summon iron thorns instead, which deal 3 more damage and are resistant to many forms of damage.
-=== Icy Prison ===
+=== Icy Prison ===<br/>
 * 6 SP: Summon icy thorns instead, which have a ranged ice attack.
 
-[[Category:Spells]]
-[[Category:Nature]]
-[[Category:Conjuration]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Nature]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Level 3]]<br/>

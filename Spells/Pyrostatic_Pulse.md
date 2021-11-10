@@ -4,16 +4,16 @@
 Deal 16 fire damage in a beam.
 Deal 16 lightning damage to tiles adjacent to the beam.
 
-== Upgrades ==
-=== Range ===
+== Upgrades ==<br/>
+=== Range ===<br/>
 * 2 SP: +4 range
-=== Damage ===
+=== Damage ===<br/>
 * 3 SP: +9 damage
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 2 SP: +8 max charges
 
-[[Category:Spells]]
-[[Category:Fire]]
-[[Category:Lightning]]
-[[Category:Sorcery]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Fire]]<br/>
+[[Category:Lightning]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 4]]<br/>

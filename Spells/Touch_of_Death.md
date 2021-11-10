@@ -3,21 +3,21 @@
 
 Deal 200 dark damage to one unit in melee range.
 
-== Upgrades ==
-=== Arcane Damage ===
+== Upgrades ==<br/>
+=== Arcane Damage ===<br/>
 * 1 SP: +150 arcane_damage
-=== Fire Damage ===
+=== Fire Damage ===<br/>
 * 1 SP: +150 fire_damage
-=== Physical Damage ===
+=== Physical Damage ===<br/>
 * 1 SP: +150 physical_damage
-=== Touch of the Raven ===
+=== Touch of the Raven ===<br/>
 * 2 SP: When a [living] target dies to touch of death, it is raised as a friendly Raven.
-=== Touch of the Vampire ===
+=== Touch of the Vampire ===<br/>
 * 4 SP: When a [living] target dies to touch of death, it is raised as a friendly Vampire.
-=== Touch of the Reaper ===
+=== Touch of the Reaper ===<br/>
 * 6 SP: When a [living] target dies to touch of death, it is raise as a friendly Reaper for 6 turns
 
-[[Category:Spells]]
-[[Category:Dark]]
-[[Category:Sorcery]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Dark]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 3]]<br/>

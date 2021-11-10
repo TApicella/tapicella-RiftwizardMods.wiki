@@ -8,15 +8,15 @@ Affected units lose 100 holy resist.
 Affected units gain 100 dark resist.
 Affected units cannot be healed.
 
-== Upgrades ==
-=== Max Health Loss ===
+== Upgrades ==<br/>
+=== Max Health Loss ===<br/>
 * 2 SP: +25 max health loss
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 2 SP: +7 max charges
-=== Fire Vulnerability ===
+=== Fire Vulnerability ===<br/>
 * 2 SP: +50 fire vulnerability
 
-[[Category:Spells]]
-[[Category:Dark]]
-[[Category:Enchantment]]
-[[Category:Level 2]]
+[[Category:Spells]]<br/>
+[[Category:Dark]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Level 2]]<br/>

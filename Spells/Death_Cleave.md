@@ -5,16 +5,16 @@ Whenever a spell you cast kills its primary target, that spell is recast on a ra
 This process repeats until the target survives the spell, or there are no nearby valid targets.
 Lasts 2 turns.
 
-== Upgrades ==
-=== Cascade Range ===
+== Upgrades ==<br/>
+=== Cascade Range ===<br/>
 * 3 SP: +4 cascade range
-=== Duration ===
+=== Duration ===<br/>
 * 3 SP: +3 duration
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 2 SP: +4 max charges
 
-[[Category:Spells]]
-[[Category:Enchantment]]
-[[Category:Arcane]]
-[[Category:Dark]]
-[[Category:Level 5]]
+[[Category:Spells]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Dark]]<br/>
+[[Category:Level 5]]<br/>

@@ -4,15 +4,15 @@
 Blind all units in line of sight of the caster for 4 turns.
 Blind units have all their spell ranges reduced to 1.Deals 5 holy damage to affected undead and demon units.
 
-== Upgrades ==
-=== Damage ===
+== Upgrades ==<br/>
+=== Damage ===<br/>
 * 4 SP: +9 damage
-=== Duration ===
+=== Duration ===<br/>
 * 2 SP: +4 duration
-=== Dark Units ===
+=== Dark Units ===<br/>
 * 2 SP: Dark units also take holy damage.
 
-[[Category:Spells]]
-[[Category:Holy]]
-[[Category:Sorcery]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Holy]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 3]]<br/>

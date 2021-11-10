@@ -4,16 +4,16 @@
 Deal 1 poison damage and inflict poison on all units in a 4 tile radius for 20 turns.
 Poisoned units take 1 poison damage each turn.
 
-== Upgrades ==
-=== Duration ===
+== Upgrades ==<br/>
+=== Duration ===<br/>
 * 1 SP: +20 duration
-=== Radius ===
+=== Radius ===<br/>
 * 2 SP: +2 radius
-=== Damage ===
+=== Damage ===<br/>
 * 3 SP: +15 damage
 
-[[Category:Spells]]
-[[Category:Sorcery]]
-[[Category:Nature]]
-[[Category:Dark]]
-[[Category:Level 2]]
+[[Category:Spells]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Nature]]<br/>
+[[Category:Dark]]<br/>
+[[Category:Level 2]]<br/>

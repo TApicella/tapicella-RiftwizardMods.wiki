@@ -6,17 +6,17 @@ Ice Drakes have 45 HP, fly, and have 100 ice resist.
 Ice Drakes have a breath weapon which deals 8 ice damage and freezes units.
 Ice Drakes have a melee attack which deals 8 physical damage.
 
-== Upgrades ==
-=== Minion Health ===
+== Upgrades ==<br/>
+=== Minion Health ===<br/>
 * 2 SP: +25 minion health
-=== Freeze Duration ===
+=== Freeze Duration ===<br/>
 * 2 SP: +3 duration
-=== Dragon Mage ===
+=== Dragon Mage ===<br/>
 * 5 SP: Summoned Ice Drakes can cast Death Chill with an 8 turn cooldown.
 This Death Chill gains all of your upgrades and bonuses.
 
-[[Category:Spells]]
-[[Category:Ice]]
-[[Category:Conjuration]]
-[[Category:Dragon]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Ice]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Dragon]]<br/>
+[[Category:Level 4]]<br/>

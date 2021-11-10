@@ -5,22 +5,22 @@ Each turn, randomly deals 2 arcane or 2 dark damage to each enemy in a 7 tile ra
 This damage is fixed, and cannot be increased using shrines, skills, or buffs.
 Lasts 30 turns.
 
-== Upgrades ==
-=== Radius ===
+== Upgrades ==<br/>
+=== Radius ===<br/>
 * 2 SP: +3 radius
-=== Duration ===
+=== Duration ===<br/>
 * 1 SP: +15 duration
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 2 SP: +4 max charges
-=== Dark Dream ===
+=== Dark Dream ===<br/>
 * 5 SP: Upon ending, temporarily summon Ravens, Werewolves, and Old Witches based on the total damage dealt by the spell.
-=== Electric Dream ===
+=== Electric Dream ===<br/>
 * 5 SP: Upon ending, temporarily summon Spark Spirits, Thunderbirds, and Aelves based on the total damage dealt by the spell.
-=== Fever Dream ===
+=== Fever Dream ===<br/>
 * 5 SP: Upon ending, temporarily summon Fire Lizards, Fire Spirits, and Flame Rifts based on the total damage dealt by the spell.
 
-[[Category:Spells]]
-[[Category:Enchantment]]
-[[Category:Dark]]
-[[Category:Arcane]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Dark]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Level 3]]<br/>

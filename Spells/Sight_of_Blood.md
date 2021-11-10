@@ -7,15 +7,15 @@ Stunned units cannot act.
 All living units in line of sight of the target go berserk for 4 turns.
 Berserk units are hostile to all other units, they will attack and be attacked by their allies.
 
-== Upgrades ==
-=== Duration ===
+== Upgrades ==<br/>
+=== Duration ===<br/>
 * 3 SP: +3 duration
-=== Demon Frenzy ===
+=== Demon Frenzy ===<br/>
 * 2 SP: Demon units are also effected
-=== Blindcasting ===
+=== Blindcasting ===<br/>
 * 2 SP: Sight of Blood can be cast without line of sight
 
-[[Category:Spells]]
-[[Category:Nature]]
-[[Category:Enchantment]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Nature]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Level 4]]<br/>

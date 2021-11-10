@@ -5,16 +5,16 @@ Deal 11 dark damage to the target each turn for 5 turns.
 If the target dies during this time, deals 11 ice damage and inflicts frozen for 5 turns on all enemies within a 3 tiles radius.
 Frozen units cannot act. Frozen units unfreeze upon taking fire or physical damage.
 
-== Upgrades ==
-=== Radius ===
+== Upgrades ==<br/>
+=== Radius ===<br/>
 * 2 SP: +1 radius
-=== Damage ===
+=== Damage ===<br/>
 * 2 SP: +6 damage
-=== Duration ===
+=== Duration ===<br/>
 * 3 SP: +4 duration
 
-[[Category:Spells]]
-[[Category:Enchantment]]
-[[Category:Dark]]
-[[Category:Ice]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Dark]]<br/>
+[[Category:Ice]]<br/>
+[[Category:Level 3]]<br/>

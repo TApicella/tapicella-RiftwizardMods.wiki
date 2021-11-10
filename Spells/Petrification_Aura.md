@@ -9,17 +9,17 @@ Petrified units gain 75 physical resist.
 Petrified units gain 75 fire resist.
 Lasts 7 turns.
 
-== Upgrades ==
-=== Petrify Duration ===
+== Upgrades ==<br/>
+=== Petrify Duration ===<br/>
 * 3 SP: +2 petrify duration
-=== Num Targets ===
+=== Num Targets ===<br/>
 * 2 SP: +2 num targets
-=== Duration ===
+=== Duration ===<br/>
 * 2 SP: +15 duration
-=== Glassify ===
+=== Glassify ===<br/>
 * 6 SP: Turn enemies to glass instead of stone, makeing them take double physical damage instead of one quarter.
 
-[[Category:Spells]]
-[[Category:Arcane]]
-[[Category:Enchantment]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Level 4]]<br/>

@@ -5,17 +5,17 @@ Create a 6 tile burst of lava in a chasm.
 The burst flows up to 3 tiles out of the chasm.
 The lava deals 46 fire damage
 
-== Upgrades ==
-=== Flow Range ===
+== Upgrades ==<br/>
+=== Flow Range ===<br/>
 * 3 SP: +2 flow range
-=== Blindcasting ===
+=== Blindcasting ===<br/>
 * 2 SP: Volcano can be cast without line of sight
-=== Damage ===
+=== Damage ===<br/>
 * 3 SP: +24 damage
-=== Wallcano ===
+=== Wallcano ===<br/>
 * 4 SP: In addition to chasms, volcano may target walls.  Doing so turns the walls into chasms
 
-[[Category:Spells]]
-[[Category:Fire]]
-[[Category:Sorcery]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Fire]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 4]]<br/>

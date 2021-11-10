@@ -4,16 +4,16 @@
 Every 3 turns, deals 15 fire damage to a random enemy unit in line of sight.
 Lasts 30 turns.
 
-== Upgrades ==
-=== Shot Cooldown ===
+== Upgrades ==<br/>
+=== Shot Cooldown ===<br/>
 * 1 SP: +-1 shot cooldown
-=== Duration ===
+=== Duration ===<br/>
 * 1 SP: +15 duration
-=== Damage ===
+=== Damage ===<br/>
 * 2 SP: +7 damage
 
-[[Category:Spells]]
-[[Category:Fire]]
-[[Category:Enchantment]]
-[[Category:Eye]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Fire]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Eye]]<br/>
+[[Category:Level 3]]<br/>

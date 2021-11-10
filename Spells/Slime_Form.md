@@ -8,18 +8,18 @@ Summon a friendly slime each turn while in slime form.
 Slimes have 10 HP, have a 50% chance each turn to gain 1 max HP, and split into two slimes upon reaching twice their starting HP.
 Slimes have a melee attack which deals 3 poison damage.
 
-== Upgrades ==
-=== Fire Slime ===
+== Upgrades ==<br/>
+=== Fire Slime ===<br/>
 * 1 SP: Gain an equal chance to summon fire slime.
-=== Ice Slime ===
+=== Ice Slime ===<br/>
 * 2 SP: Gain an equal chance to summon ice slime.
-=== Void Slime ===
+=== Void Slime ===<br/>
 * 3 SP: Gain an equal chance to summon void slime.
-=== Duration ===
+=== Duration ===<br/>
 * 4 SP: +10 duration
 
-[[Category:Spells]]
-[[Category:Arcane]]
-[[Category:Enchantment]]
-[[Category:Conjuration]]
-[[Category:Level 5]]
+[[Category:Spells]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Level 5]]<br/>

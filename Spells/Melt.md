@@ -3,15 +3,15 @@
 
 Target unit takes 22 fire damage and loses 100 physical resist.
 
-== Upgrades ==
-=== Damage ===
+== Upgrades ==<br/>
+=== Damage ===<br/>
 * 2 SP: +16 damage
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 1 SP: +10 max_charges
-=== Ice Penetration ===
+=== Ice Penetration ===<br/>
 * 3 SP: Melt also reduces [ice] resist by 100
 
-[[Category:Spells]]
-[[Category:Fire]]
-[[Category:Sorcery]]
-[[Category:Level 2]]
+[[Category:Spells]]<br/>
+[[Category:Fire]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 2]]<br/>

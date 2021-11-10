@@ -6,13 +6,13 @@ Deal 45 lightning damage to all fire enemies.
 Deal 45 fire damage to all lightning enemies.
 Each enemy construct loses all physical resist and takes 45 physical damage.
 
-== Upgrades ==
-=== Max Charges ===
+== Upgrades ==<br/>
+=== Max Charges ===<br/>
 * 2 SP: +1 max charges
-=== Damage ===
+=== Damage ===<br/>
 * 2 SP: +20 damage
 
-[[Category:Spells]]
-[[Category:Chaos]]
-[[Category:Word]]
-[[Category:Level 7]]
+[[Category:Spells]]<br/>
+[[Category:Chaos]]<br/>
+[[Category:Word]]<br/>
+[[Category:Level 7]]<br/>

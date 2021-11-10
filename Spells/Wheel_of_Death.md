@@ -3,14 +3,14 @@
 
 Deal 200 dark damage to a random enemy unit.
 
-== Upgrades ==
-=== Max Charges ===
+== Upgrades ==<br/>
+=== Max Charges ===<br/>
 * 4 SP: +3 max charges
-=== Death Roulette ===
+=== Death Roulette ===<br/>
 * 7 SP: On kill, gain a Roulette stack for 10 turns.
 Wheel of death hits an additional enemy for each Roulette stack you have at cast time.
 
-[[Category:Spells]]
-[[Category:Dark]]
-[[Category:Sorcery]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Dark]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 4]]<br/>

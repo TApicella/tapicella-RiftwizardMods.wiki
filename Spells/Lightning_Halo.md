@@ -4,17 +4,17 @@
 Deal 15 lightning damage to all units in a 3 tile ring each turn.
 Lasts 9 turns.
 
-== Upgrades ==
-=== Radius ===
+== Upgrades ==<br/>
+=== Radius ===<br/>
 * 1 SP: +1 radius
-=== Duration ===
+=== Duration ===<br/>
 * 2 SP: +3 duration
-=== Damage ===
+=== Damage ===<br/>
 * 2 SP: +10 damage
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 2 SP: +3 max charges
 
-[[Category:Spells]]
-[[Category:Enchantment]]
-[[Category:Lightning]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Lightning]]<br/>
+[[Category:Level 3]]<br/>

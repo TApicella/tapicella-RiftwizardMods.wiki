@@ -5,18 +5,18 @@ Create a blizzard with a 4 tile radius.
 Each turn, units in the blizzard take 5 ice damage, and have a 50% chance to be frozen.
 Frozen units cannot act. Frozen units unfreeze upon taking fire or physical damage.The blizzard lasts 5 turns.
 
-== Upgrades ==
-=== Damage ===
+== Upgrades ==<br/>
+=== Damage ===<br/>
 * 2 SP: +5 damage
-=== Radius ===
+=== Radius ===<br/>
 * 3 SP: +2 radius
-=== Duration ===
+=== Duration ===<br/>
 * 2 SP: +5 duration
-=== Blindcasting ===
+=== Blindcasting ===<br/>
 * 3 SP: Blizzard can be cast without line of sight
 
-[[Category:Spells]]
-[[Category:Enchantment]]
-[[Category:Ice]]
-[[Category:Nature]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Ice]]<br/>
+[[Category:Nature]]<br/>
+[[Category:Level 4]]<br/>

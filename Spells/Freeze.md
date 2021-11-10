@@ -4,11 +4,11 @@
 Target unit is frozen for 5 turns.
 Frozen units cannot act. Frozen units unfreeze upon taking fire or physical damage.
 
-== Upgrades ==
-=== Duration ===
+== Upgrades ==<br/>
+=== Duration ===<br/>
 * 3 SP: +4 duration
 
-[[Category:Spells]]
-[[Category:Enchantment]]
-[[Category:Ice]]
-[[Category:Level 2]]
+[[Category:Spells]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Ice]]<br/>
+[[Category:Level 2]]<br/>

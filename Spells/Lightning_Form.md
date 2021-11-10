@@ -6,11 +6,11 @@ Gain 100 lightning resistance.
 Gain 100 physical resistance.
 This effect ends the first turn that you fail to cast a lightning spell.
 
-== Upgrades ==
-=== Max Charges ===
+== Upgrades ==<br/>
+=== Max Charges ===<br/>
 * 2 SP: +3 max charges
 
-[[Category:Spells]]
-[[Category:Lightning]]
-[[Category:Enchantment]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Lightning]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Level 4]]<br/>

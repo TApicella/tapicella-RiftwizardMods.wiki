@@ -4,16 +4,16 @@
 Deals 27 physical damage to the target.
 Deals 27 holy damage to dark and arcane units within a 1 tile away from the projectiles path.
 
-== Upgrades ==
-=== Radius ===
+== Upgrades ==<br/>
+=== Radius ===<br/>
 * 4 SP: +1 radius
-=== Damage ===
+=== Damage ===<br/>
 * 3 SP: +15 damage
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 3 SP: +12 max charges
 
-[[Category:Spells]]
-[[Category:Holy]]
-[[Category:Metallic]]
-[[Category:Sorcery]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Holy]]<br/>
+[[Category:Metallic]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 3]]<br/>

@@ -4,15 +4,15 @@
 All other spells gain 7 damage.
 Lasts 8 turns.
 
-== Upgrades ==
-=== Duration ===
+== Upgrades ==<br/>
+=== Duration ===<br/>
 * 2 SP: +8 duration
-=== Damage Bonus ===
+=== Damage Bonus ===<br/>
 * 4 SP: Mystic Power's damage bonus is increased by 4
-=== Intensity ===
+=== Intensity ===<br/>
 * 4 SP: Mystic Power stacks in intensity instead of duration
 
-[[Category:Spells]]
-[[Category:Enchantment]]
-[[Category:Arcane]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Level 3]]<br/>

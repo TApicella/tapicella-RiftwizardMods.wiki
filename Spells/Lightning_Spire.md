@@ -5,16 +5,16 @@ Summon a Lightning Spire.
 Lightning Spires are stationary metallic constructs with 25 max hp.
 Each turn, the spire will create up to 2 arcs at other metallic units, dealing 6 lightning damage to units along the way.
 
-== Upgrades ==
-=== Max Charges ===
+== Upgrades ==<br/>
+=== Max Charges ===<br/>
 * 3 SP: +4 max charges
-=== Minion Damage ===
+=== Minion Damage ===<br/>
 * 3 SP: +4 minion damage
-=== Num Targets ===
+=== Num Targets ===<br/>
 * 2 SP: +2 num targets
 
-[[Category:Spells]]
-[[Category:Lightning]]
-[[Category:Metallic]]
-[[Category:Conjuration]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Lightning]]<br/>
+[[Category:Metallic]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Level 3]]<br/>

@@ -4,16 +4,16 @@
 All enemies in line of sight lose 50 dark resist and 50 holy resist.
 Lasts 10 turns.
 
-== Upgrades ==
-=== Resistance Debuff ===
+== Upgrades ==<br/>
+=== Resistance Debuff ===<br/>
 * 3 SP: +50 resistance debuff
-=== Duration ===
+=== Duration ===<br/>
 * 2 SP: +10 duration
-=== Arcane Gaze ===
+=== Arcane Gaze ===<br/>
 * 3 SP: Twilight Gaze also reduces [arcane] resist.
 
-[[Category:Spells]]
-[[Category:Holy]]
-[[Category:Dark]]
-[[Category:Enchantment]]
-[[Category:Level 6]]
+[[Category:Spells]]<br/>
+[[Category:Holy]]<br/>
+[[Category:Dark]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Level 6]]<br/>

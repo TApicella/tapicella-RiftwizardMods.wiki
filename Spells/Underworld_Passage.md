@@ -4,12 +4,12 @@
 Teleport to any tile adjacent to a chasm.
 Can only be cast while adjacent to a chasm.
 
-== Upgrades ==
-=== Max Charges ===
+== Upgrades ==<br/>
+=== Max Charges ===<br/>
 * 1 SP: +3 max_charges
 
-[[Category:Spells]]
-[[Category:Dark]]
-[[Category:Sorcery]]
-[[Category:Translocation]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Dark]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Translocation]]<br/>
+[[Category:Level 3]]<br/>

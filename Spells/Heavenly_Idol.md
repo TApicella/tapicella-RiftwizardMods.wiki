@@ -8,18 +8,18 @@ Affected enemies take 1 holy damage.
 Affected undead and demon units take an additional 1 lightning damage.
 The idol vanishes after 15 turns.
 
-== Upgrades ==
-=== Shields ===
+== Upgrades ==<br/>
+=== Shields ===<br/>
 * 3 SP: +5 shields
-=== Fire Gaze ===
+=== Fire Gaze ===<br/>
 * 4 SP: The Idol gains a fire beam attack
-=== Heal ===
+=== Heal ===<br/>
 * 3 SP: +1 heal
-=== Minion Duration ===
+=== Minion Duration ===<br/>
 * 1 SP: +15 minion duration
 
-[[Category:Spells]]
-[[Category:Holy]]
-[[Category:Lightning]]
-[[Category:Conjuration]]
-[[Category:Level 5]]
+[[Category:Spells]]<br/>
+[[Category:Holy]]<br/>
+[[Category:Lightning]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Level 5]]<br/>

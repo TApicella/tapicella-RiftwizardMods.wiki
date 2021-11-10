@@ -5,16 +5,16 @@ Deal 17 lightning damage and 17 dark damage to the target.
 If the target is slain, this effect bounces to a random enemy in line of sight up to 4 tiles away.
 Can hit up to 3 targets.
 
-== Upgrades ==
-=== Damage ===
+== Upgrades ==<br/>
+=== Damage ===<br/>
 * 3 SP: +7 damage
-=== Cascade Range ===
+=== Cascade Range ===<br/>
 * 2 SP: +5 cascade range
-=== Infinite Cascades ===
+=== Infinite Cascades ===<br/>
 * 4 SP: There is no limit to the number of targets Death Shock can cascade to
 
-[[Category:Spells]]
-[[Category:Sorcery]]
-[[Category:Dark]]
-[[Category:Lightning]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Dark]]<br/>
+[[Category:Lightning]]<br/>
+[[Category:Level 4]]<br/>

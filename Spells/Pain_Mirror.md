@@ -4,13 +4,13 @@
 Whenever you take damage, deal that much dark damage to all enemies in line of sight.
 Lasts 10 turns.
 
-== Upgrades ==
-=== Duration ===
+== Upgrades ==<br/>
+=== Duration ===<br/>
 * 2 SP: +10 duration
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 2 SP: +4 max charges
 
-[[Category:Spells]]
-[[Category:Dark]]
-[[Category:Enchantment]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Dark]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Level 3]]<br/>

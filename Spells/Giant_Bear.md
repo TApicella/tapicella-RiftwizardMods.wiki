@@ -5,23 +5,23 @@ Summon a giant bear.
 The bear has 65 HP.
 The bear has a melee attack which deals 10 physical damage.
 
-== Upgrades ==
-=== Minion Health ===
+== Upgrades ==<br/>
+=== Minion Health ===<br/>
 * 2 SP: +30 minion health
-=== Minion Damage ===
+=== Minion Damage ===<br/>
 * 4 SP: +15 minion damage
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 3 SP: +2 max charges
-=== Minion Attacks ===
+=== Minion Attacks ===<br/>
 * 3 SP: +1 minion attacks
-=== Armored Bear ===
+=== Armored Bear ===<br/>
 * 3 SP: Summons an armored bear instead of a giant bear.  Armored bears have increased physical resistance and HP, but are vulnerable to lightning damage.
-=== Venom Bear ===
+=== Venom Bear ===<br/>
 * 4 SP: Summons a venom bear instead of a giant bear.  Venom Bears have a poison bite, and heal whenever an enemy takes poison damage.
-=== Blood Bear ===
+=== Blood Bear ===<br/>
 * 5 SP: Summons a blood bear instead of a giant bear.  Blood bears are resistant to dark damage, and deal increasing damage with each attack.
 
-[[Category:Spells]]
-[[Category:Nature]]
-[[Category:Conjuration]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Nature]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Level 3]]<br/>

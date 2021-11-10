@@ -6,19 +6,19 @@ Void Drakes have 45 HP, fly, and have 100 arcane resist.
 Void Drakes have a breath weapon which deals 8 arcane damage and melts walls.
 Void Drakes have a melee attack which deals 8 physical damage.
 
-== Upgrades ==
-=== Minion Health ===
+== Upgrades ==<br/>
+=== Minion Health ===<br/>
 * 2 SP: +25 minion health
-=== Shields ===
+=== Shields ===<br/>
 * 3 SP: +3 shields
-=== Dragon Mage ===
+=== Dragon Mage ===<br/>
 * 5 SP: Summoned Void Drakes can cast Magic Missile with a 3 turn cooldown.
 This Magic Missile gains all of your upgrades and bonuses.
-=== Essence Drake ===
+=== Essence Drake ===<br/>
 * 4 SP: Whenever a summoned Void Drake kills an enemy unit, a random temporary ally gains +4 turns to its duration.
 
-[[Category:Spells]]
-[[Category:Arcane]]
-[[Category:Conjuration]]
-[[Category:Dragon]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Dragon]]<br/>
+[[Category:Level 4]]<br/>

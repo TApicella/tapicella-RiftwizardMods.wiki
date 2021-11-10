@@ -4,14 +4,14 @@
 Whenever an enemy unit targets you with a spell or attack, that unit is petrified for 2 turns.
 Lasts 10 turns.
 
-== Upgrades ==
-=== Max Charges ===
+== Upgrades ==<br/>
+=== Max Charges ===<br/>
 * 1 SP: +4 max_charges
-=== Duration ===
+=== Duration ===<br/>
 * 1 SP: +5 duration
 
-[[Category:Spells]]
-[[Category:Enchantment]]
-[[Category:Nature]]
-[[Category:Arcane]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Nature]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Level 3]]<br/>

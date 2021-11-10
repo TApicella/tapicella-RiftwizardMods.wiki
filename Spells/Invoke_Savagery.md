@@ -4,13 +4,13 @@
 Each living ally attacks a random enemy unit in melee range.
 The attack deals 14 physical damage and inflicts 2 turns of stun.
 
-== Upgrades ==
-=== Damage ===
+== Upgrades ==<br/>
+=== Damage ===<br/>
 * 2 SP: +9 damage
-=== Duration ===
+=== Duration ===<br/>
 * 2 SP: +1 duration
 
-[[Category:Spells]]
-[[Category:Nature]]
-[[Category:Sorcery]]
-[[Category:Level 2]]
+[[Category:Spells]]<br/>
+[[Category:Nature]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 2]]<br/>

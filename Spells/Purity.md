@@ -5,13 +5,13 @@ Lose all debuffs.
 You cannot gain new debuffs.
 Lasts 6 turns.
 
-== Upgrades ==
-=== Duration ===
+== Upgrades ==<br/>
+=== Duration ===<br/>
 * 3 SP: +6 duration
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 3 SP: +4 max charges
 
-[[Category:Spells]]
-[[Category:Holy]]
-[[Category:Enchantment]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Holy]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Level 4]]<br/>

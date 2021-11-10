@@ -4,16 +4,16 @@
 Consume all poison on enemy units.
 Deal fire damage in an 2 tile burst around each affected enemy equal to 1x the amount of poison consumed.
 
-== Upgrades ==
-=== Radius ===
+== Upgrades ==<br/>
+=== Radius ===<br/>
 * 3 SP: +1 radius
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 2 SP: +9 max charges
-=== Multiplier ===
+=== Multiplier ===<br/>
 * 4 SP: +1 multiplier
 
-[[Category:Spells]]
-[[Category:Sorcery]]
-[[Category:Fire]]
-[[Category:Nature]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Fire]]<br/>
+[[Category:Nature]]<br/>
+[[Category:Level 3]]<br/>

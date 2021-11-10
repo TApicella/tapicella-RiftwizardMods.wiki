@@ -4,16 +4,16 @@
 Deal 22 lightning damage and 22 holy damage to 3 units with the highest current HP.
 Does not target friendly units or gates.
 
-== Upgrades ==
-=== Culling ===
+== Upgrades ==<br/>
+=== Culling ===<br/>
 * 3 SP: Heaven's Wrath also damages the units with the lowest current HP.
-=== Damage ===
+=== Damage ===<br/>
 * 3 SP: +11 damage
-=== Stun Duration ===
+=== Stun Duration ===<br/>
 * 3 SP: +3 stun duration
 
-[[Category:Spells]]
-[[Category:Holy]]
-[[Category:Lightning]]
-[[Category:Sorcery]]
-[[Category:Level 6]]
+[[Category:Spells]]<br/>
+[[Category:Holy]]<br/>
+[[Category:Lightning]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 6]]<br/>

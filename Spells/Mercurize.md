@@ -7,23 +7,23 @@ Geists are flying undead metallic units with many resistances and immunities.
 The Geist has max HP equal to the cursed unit, and a trample attack dealing 10 physical damage.
 
 
-== Upgrades ==
-=== Damage ===
+== Upgrades ==<br/>
+=== Damage ===<br/>
 * 4 SP: +4 damage
-=== Duration ===
+=== Duration ===<br/>
 * 3 SP: +10 duration
-=== Morbidity ===
+=== Morbidity ===<br/>
 * 2 SP: Mercurized targets also take dark damage
-=== Corrosion ===
+=== Corrosion ===<br/>
 * 2 SP: Mercurized targets lose 25 physical resist
-=== Toxic Fumes ===
+=== Toxic Fumes ===<br/>
 * 5 SP: Quicksilver Geists have a noxious aura that deals 1 poison damage to enemy units within [2_tiles:radius] each turn.
-=== Mercurial Vengeance ===
+=== Mercurial Vengeance ===<br/>
 * 5 SP: When a Quicksilver Geist is killed, its killer is affliected with Mercurize.
 
-[[Category:Spells]]
-[[Category:Dark]]
-[[Category:Metallic]]
-[[Category:Enchantment]]
-[[Category:Conjuration]]
-[[Category:Level 2]]
+[[Category:Spells]]<br/>
+[[Category:Dark]]<br/>
+[[Category:Metallic]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Level 2]]<br/>

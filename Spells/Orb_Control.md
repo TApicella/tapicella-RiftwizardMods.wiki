@@ -3,9 +3,9 @@
 
 Retarget all allied orbs to target tile.
 
-== Upgrades ==
+== Upgrades ==<br/>
 
-[[Category:Spells]]
-[[Category:Sorcery]]
-[[Category:Orb]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Orb]]<br/>
+[[Category:Level 4]]<br/>

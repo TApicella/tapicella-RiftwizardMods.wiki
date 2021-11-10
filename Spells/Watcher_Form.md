@@ -9,16 +9,16 @@ Gain 100 lightning resist.
 Gain 100 poison resist.
 Lasts 5 turns
 
-== Upgrades ==
-=== Damage ===
+== Upgrades ==<br/>
+=== Damage ===<br/>
 * 3 SP: +30 damage
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 2 SP: +3 max charges
-=== Duration ===
+=== Duration ===<br/>
 * 1 SP: +3 duration
 
-[[Category:Spells]]
-[[Category:Enchantment]]
-[[Category:Lightning]]
-[[Category:Arcane]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Lightning]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Level 4]]<br/>

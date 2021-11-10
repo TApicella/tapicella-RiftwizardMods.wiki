@@ -3,21 +3,21 @@
 
 Deals 12 lightning damage in a beam.
 
-== Upgrades ==
-=== Damage ===
+== Upgrades ==<br/>
+=== Damage ===<br/>
 * 3 SP: +9 damage
-=== Range ===
+=== Range ===<br/>
 * 2 SP: +5 range
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 2 SP: +12 max charges
-=== Channeling ===
+=== Channeling ===<br/>
 * 3 SP: Lightning bolt can be channeled for up to 10 turns.
-=== Judgement Bolt ===
+=== Judgement Bolt ===<br/>
 * 6 SP: Lightning bolt also deals holy and dark damage
-=== Energy Bolt ===
+=== Energy Bolt ===<br/>
 * 6 SP: Lightning bolt also deals fire and arcane damage
 
-[[Category:Spells]]
-[[Category:Lightning]]
-[[Category:Sorcery]]
-[[Category:Level 1]]
+[[Category:Spells]]<br/>
+[[Category:Lightning]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 1]]<br/>

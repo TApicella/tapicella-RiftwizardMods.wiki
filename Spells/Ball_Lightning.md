@@ -6,18 +6,18 @@ Each turn the orb fires 3 beams of electricity at random enemy units in line of 
 The orb has no will of its own, each turn it will float one tile towards the target.
 The orb can be destroyed by lightning damage.
 
-== Upgrades ==
-=== Num Targets ===
+== Upgrades ==<br/>
+=== Num Targets ===<br/>
 * 3 SP: +2 num targets
-=== Range ===
+=== Range ===<br/>
 * 2 SP: +5 range
-=== Minion Damage ===
+=== Minion Damage ===<br/>
 * 5 SP: +10 minion damage
-=== Magnetic Pulse ===
+=== Magnetic Pulse ===<br/>
 * 1 SP: Targeting an existing lightning orb causes it to emit a magnetic pulse that pulls [construct] and [lightning] units in line of sight 3 tiles towards the orb.
 
-[[Category:Spells]]
-[[Category:Orb]]
-[[Category:Lightning]]
-[[Category:Conjuration]]
-[[Category:Level 5]]
+[[Category:Spells]]<br/>
+[[Category:Orb]]<br/>
+[[Category:Lightning]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Level 5]]<br/>

@@ -6,17 +6,17 @@ Mushbooms have 11 HP.
 Mushbooms have a ranged attack dealing 1 poison damage and inflicting 4 turns of poison.
 Mushbooms inflict 12 turns of poison on units in melee range when they die.
 
-== Upgrades ==
-=== Num Summons ===
+== Upgrades ==<br/>
+=== Num Summons ===<br/>
 * 3 SP: +2 num summons
-=== Grey Mushbooms ===
+=== Grey Mushbooms ===<br/>
 * 2 SP: Summon grey mushbooms instead, which apply stun instead of poison.
-=== Red Mushbooms ===
+=== Red Mushbooms ===<br/>
 * 5 SP: Summon red mushbooms instead, which do not apply poison but deal fire damage
-=== Glass Mushbooms ===
+=== Glass Mushbooms ===<br/>
 * 6 SP: Summon glass mushbooms instead, which apply glassify instead of poison
 
-[[Category:Spells]]
-[[Category:Conjuration]]
-[[Category:Nature]]
-[[Category:Level 2]]
+[[Category:Spells]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Nature]]<br/>
+[[Category:Level 2]]<br/>

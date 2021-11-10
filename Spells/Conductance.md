@@ -6,15 +6,15 @@ That enemy loses 50 lightning resist.
 Whenever you cast a lightning spell targeting that enemy, copy that spell.
 Lasts 10 turns.
 
-== Upgrades ==
-=== Multicopy ===
+== Upgrades ==<br/>
+=== Multicopy ===<br/>
 * 2 SP: Make 1 extra copy of lightning spells cast on the target
-=== Resistance Debuff ===
+=== Resistance Debuff ===<br/>
 * 2 SP: +50 resistance debuff
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 2 SP: +6 max charges
 
-[[Category:Spells]]
-[[Category:Lightning]]
-[[Category:Enchantment]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Lightning]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Level 4]]<br/>

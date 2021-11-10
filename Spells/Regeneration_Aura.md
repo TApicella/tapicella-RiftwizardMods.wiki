@@ -3,15 +3,15 @@
 
 Each turn for 8 turns, all allied units in a 10 tile radius are healed for 4 HP.
 
-== Upgrades ==
-=== Heal ===
+== Upgrades ==<br/>
+=== Heal ===<br/>
 * 2 SP: +4 heal
-=== Duration ===
+=== Duration ===<br/>
 * 1 SP: +8 duration
-=== Global ===
+=== Global ===<br/>
 * 4 SP: The aura heals all allies on the level
 
-[[Category:Spells]]
-[[Category:Enchantment]]
-[[Category:Nature]]
-[[Category:Level 2]]
+[[Category:Spells]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Nature]]<br/>
+[[Category:Level 2]]<br/>

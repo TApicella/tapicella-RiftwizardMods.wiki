@@ -11,18 +11,18 @@ Glassified units gain 75 fire resist.
 The orb has no will of its own, each turn it will float one tile towards the target.
 The orb can be destroyed by physical damage.
 
-== Upgrades ==
-=== Duration ===
+== Upgrades ==<br/>
+=== Duration ===<br/>
 * 2 SP: +1 duration
-=== Range ===
+=== Range ===<br/>
 * 2 SP: +4 range
-=== Shielding ===
+=== Shielding ===<br/>
 * 1 SP: The orb shields minions (1 shield, up to a max of 3) in the radius.
-=== Radius ===
+=== Radius ===<br/>
 * 3 SP: +1 radius
 
-[[Category:Spells]]
-[[Category:Arcane]]
-[[Category:Orb]]
-[[Category:Conjuration]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Orb]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Level 3]]<br/>

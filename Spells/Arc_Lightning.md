@@ -4,15 +4,15 @@
 Lightning arcs to 3 enemies visible from the target tile.
 Each arc deals 16 lightning damage to units in a beam.
 
-== Upgrades ==
-=== Num Targets ===
+== Upgrades ==<br/>
+=== Num Targets ===<br/>
 * 4 SP: +3 num targets
-=== Damage ===
+=== Damage ===<br/>
 * 4 SP: +9 damage
-=== Echo Flash ===
+=== Echo Flash ===<br/>
 * 5 SP: Secondary flashes dealing half damage and stunning for half duration are triggered at each initial arc target.
 
-[[Category:Spells]]
-[[Category:Lightning]]
-[[Category:Sorcery]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Lightning]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 4]]<br/>

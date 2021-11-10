@@ -3,15 +3,15 @@
 
 Each allied unit deals 4 dark damage to a random enemy in its line of sight.
 
-== Upgrades ==
-=== Damage ===
+== Upgrades ==<br/>
+=== Damage ===<br/>
 * 3 SP: +4 damage
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 2 SP: +6 max charges
-=== Vampiric Gaze ===
+=== Vampiric Gaze ===<br/>
 * 4 SP: Each allied unit heals for 100% of the damage it causes
 
-[[Category:Spells]]
-[[Category:Dark]]
-[[Category:Sorcery]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Dark]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 4]]<br/>

@@ -10,20 +10,20 @@ Fly swarms have a melee attack which deals 1 physical damage.
 The summons vanish after 7 turns.
 This spell can be channeled for up to 15 turns.
 
-== Upgrades ==
-=== Num Summons ===
+== Upgrades ==<br/>
+=== Num Summons ===<br/>
 * 4 SP: +2 num summons
-=== Minion Duration ===
+=== Minion Duration ===<br/>
 * 3 SP: +4 minion duration
-=== Minion Damage ===
+=== Minion Damage ===<br/>
 * 3 SP: +3 minion damage
-=== Max Channel ===
+=== Max Channel ===<br/>
 * 1 SP: +25 max channel
-=== Serpent Plague ===
+=== Serpent Plague ===<br/>
 * 2 SP: Plague of Filth has a 50% chance of summoning a snake instead of a fly swarm or frog.  Snakes have 3/4 the health of toads, deal 1 more damage.  Snakes apply 5 stacks of poison on hit.
 
-[[Category:Spells]]
-[[Category:Nature]]
-[[Category:Dark]]
-[[Category:Conjuration]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Nature]]<br/>
+[[Category:Dark]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Level 3]]<br/>

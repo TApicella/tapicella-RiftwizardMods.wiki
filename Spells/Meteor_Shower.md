@@ -6,17 +6,17 @@ Meteors deal 23 physical damage, destroy walls, and inflict stun for 2 turns.
 Meteors also deal 23 fire damage in a 2 tile radius.
 This spell can be channeled for up to 5 turns.  The effect is repeated each turn the spell is channeled.
 
-== Upgrades ==
-=== Num Targets ===
+== Upgrades ==<br/>
+=== Num Targets ===<br/>
 * 4 SP: +3 num targets
-=== Stun Duration ===
+=== Stun Duration ===<br/>
 * 2 SP: +3 stun duration
-=== Meteor Size ===
+=== Meteor Size ===<br/>
 * 2 SP: Increase the physical damage and stun radius from 0 to 1
-=== Max Channel ===
+=== Max Channel ===<br/>
 * 2 SP: +5 max channel
 
-[[Category:Spells]]
-[[Category:Fire]]
-[[Category:Sorcery]]
-[[Category:Level 7]]
+[[Category:Spells]]<br/>
+[[Category:Fire]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 7]]<br/>

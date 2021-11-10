@@ -3,10 +3,10 @@
 
 Regain all charges of a random other spell which currently has no remaining charges.
 
-== Upgrades ==
-=== Max Charges ===
+== Upgrades ==<br/>
+=== Max Charges ===<br/>
 * 2 SP: +1 max charges
 
-[[Category:Spells]]
-[[Category:Arcane]]
-[[Category:Level 6]]
+[[Category:Spells]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Level 6]]<br/>

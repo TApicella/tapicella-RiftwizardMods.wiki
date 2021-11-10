@@ -4,14 +4,14 @@
 All allied dragons gain 25 max HP, 12 melee attack damage, and 1 turn cooldown reduction.
 Lasts 25 turns.
 
-== Upgrades ==
-=== Hp Bonus ===
+== Upgrades ==<br/>
+=== Hp Bonus ===<br/>
 * 3 SP: +20 hp bonus
-=== Max Charges ===
+=== Max Charges ===<br/>
 * 2 SP: +1 max charges
 
-[[Category:Spells]]
-[[Category:Dragon]]
-[[Category:Nature]]
-[[Category:Enchantment]]
-[[Category:Level 6]]
+[[Category:Spells]]<br/>
+[[Category:Dragon]]<br/>
+[[Category:Nature]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Level 6]]<br/>

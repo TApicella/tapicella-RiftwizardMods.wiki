@@ -3,13 +3,13 @@
 
 Steal up to 1 SH from all units in line of sight.
 
-== Upgrades ==
-=== Shield Burn ===
+== Upgrades ==<br/>
+=== Shield Burn ===<br/>
 * 2 SP: Deal 5 fire damage per shield stolen
-=== Shield Steal ===
+=== Shield Steal ===<br/>
 * 1 SP: +4 shield steal
 
-[[Category:Spells]]
-[[Category:Arcane]]
-[[Category:Enchantment]]
-[[Category:Level 4]]
+[[Category:Spells]]<br/>
+[[Category:Arcane]]<br/>
+[[Category:Enchantment]]<br/>
+[[Category:Level 4]]<br/>

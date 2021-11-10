@@ -7,20 +7,20 @@ Ghosts have 4 HP, fly, 100 physical resist, 50 dark resist, and passively blink.
 Ghosts have a melee attack which deals 1 dark damage.
 The ghosts vanish after 14 turns.
 
-== Upgrades ==
-=== Radius ===
+== Upgrades ==<br/>
+=== Radius ===<br/>
 * 3 SP: +1 radius
-=== Minion Duration ===
+=== Minion Duration ===<br/>
 * 2 SP: +15 minion duration
-=== Minion Damage ===
+=== Minion Damage ===<br/>
 * 3 SP: +3 minion damage
-=== Ghost King ===
+=== Ghost King ===<br/>
 * 5 SP: A Ghost King is summoned at the center of the ghost ball.
-=== Ghost Mass ===
+=== Ghost Mass ===<br/>
 * 4 SP: A Ghostly Mass is summoned at the center of the ghost ball.
 
-[[Category:Spells]]
-[[Category:Dark]]
-[[Category:Conjuration]]
-[[Category:Sorcery]]
-[[Category:Level 3]]
+[[Category:Spells]]<br/>
+[[Category:Dark]]<br/>
+[[Category:Conjuration]]<br/>
+[[Category:Sorcery]]<br/>
+[[Category:Level 3]]<br/>

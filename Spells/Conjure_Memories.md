@@ -5,9 +5,9 @@ Regain a charge of each of your conjuration spells
 
 == Upgrades ==<br/>
 === Charges Regained ===<br/>
-* 2 SP: +1 charges regained
+* 2 SP: +1 charges regained<br/>
 === Max Charges ===<br/>
-* 2 SP: +1 max charges
+* 2 SP: +1 max charges<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Arcane]]<br/>

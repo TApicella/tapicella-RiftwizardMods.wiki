@@ -6,13 +6,13 @@ Lasts 20 turns.
 
 == Upgrades ==<br/>
 === Shot Cooldown ===<br/>
-* 1 SP: +-1 shot cooldown
+* 1 SP: +-1 shot cooldown<br/>
 === Duration ===<br/>
-* 1 SP: +15 duration
+* 1 SP: +15 duration<br/>
 === Berserk Duration ===<br/>
-* 1 SP: +2 berserk_duration
+* 1 SP: +2 berserk_duration<br/>
 === Lycanthropy ===<br/>
-* 5 SP: When Eye of Rage targets a [living] unit with 25 or less HP, that unit is instantly killed and raised as friendly Werewolf.  That Werewolf is berserked for 14 turns.
+* 5 SP: When Eye of Rage targets a [living] unit with 25 or less HP, that unit is instantly killed and raised as friendly Werewolf.  That Werewolf is berserked for 14 turns.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Nature]]<br/>

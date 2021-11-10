@@ -8,11 +8,11 @@ Lasts 10 turns.
 
 == Upgrades ==<br/>
 === Multicopy ===<br/>
-* 2 SP: Make 1 extra copy of lightning spells cast on the target
+* 2 SP: Make 1 extra copy of lightning spells cast on the target<br/>
 === Resistance Debuff ===<br/>
-* 2 SP: +50 resistance debuff
+* 2 SP: +50 resistance debuff<br/>
 === Max Charges ===<br/>
-* 2 SP: +6 max charges
+* 2 SP: +6 max charges<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Lightning]]<br/>

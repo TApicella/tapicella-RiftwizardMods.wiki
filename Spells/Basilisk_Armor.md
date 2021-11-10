@@ -6,9 +6,9 @@ Lasts 10 turns.
 
 == Upgrades ==<br/>
 === Max Charges ===<br/>
-* 1 SP: +4 max_charges
+* 1 SP: +4 max_charges<br/>
 === Duration ===<br/>
-* 1 SP: +5 duration
+* 1 SP: +5 duration<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Enchantment]]<br/>

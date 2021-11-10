@@ -8,13 +8,13 @@ Blue lions also have a melee attack which deals 7 physical damage.
 
 == Upgrades ==<br/>
 === Shield Max ===<br/>
-* 4 SP: +2 shield max
+* 4 SP: +2 shield max<br/>
 === Shield Cooldown ===<br/>
-* 2 SP: +-1 shield cooldown
+* 2 SP: +-1 shield cooldown<br/>
 === Minion Damage ===<br/>
-* 2 SP: +9 minion damage
+* 2 SP: +9 minion damage<br/>
 === Holy Bolt ===<br/>
-* 4 SP: The Blue Lion's melee attack is replaced by a range 6 holy bolt attack.
+* 4 SP: The Blue Lion's melee attack is replaced by a range 6 holy bolt attack.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Nature]]<br/>

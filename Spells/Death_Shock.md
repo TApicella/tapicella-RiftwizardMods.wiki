@@ -7,11 +7,11 @@ Can hit up to 3 targets.
 
 == Upgrades ==<br/>
 === Damage ===<br/>
-* 3 SP: +7 damage
+* 3 SP: +7 damage<br/>
 === Cascade Range ===<br/>
-* 2 SP: +5 cascade range
+* 2 SP: +5 cascade range<br/>
 === Infinite Cascades ===<br/>
-* 4 SP: There is no limit to the number of targets Death Shock can cascade to
+* 4 SP: There is no limit to the number of targets Death Shock can cascade to<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Sorcery]]<br/>

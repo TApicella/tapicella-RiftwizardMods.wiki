@@ -8,11 +8,11 @@ The elementals vanish after 15 turns.
 
 == Upgrades ==<br/>
 === Radius ===<br/>
-* 2 SP: +1 radius
+* 2 SP: +1 radius<br/>
 === Minion Range ===<br/>
-* 3 SP: +3 minion range
+* 3 SP: +3 minion range<br/>
 === Minion Damage ===<br/>
-* 3 SP: +5 minion damage
+* 3 SP: +5 minion damage<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Conjuration]]<br/>

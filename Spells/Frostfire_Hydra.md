@@ -9,11 +9,11 @@ The hydra vanishes after 15 turns.
 
 == Upgrades ==<br/>
 === Minion Range ===<br/>
-* 3 SP: +6 minion range
+* 3 SP: +6 minion range<br/>
 === Minion Duration ===<br/>
-* 2 SP: +10 minion duration
+* 2 SP: +10 minion duration<br/>
 === Minion Damage ===<br/>
-* 4 SP: +7 minion damage
+* 4 SP: +7 minion damage<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Ice]]<br/>

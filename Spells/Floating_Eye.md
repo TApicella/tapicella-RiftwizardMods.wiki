@@ -8,9 +8,9 @@ Floating eyes vanish after 16 turns.
 
 == Upgrades ==<br/>
 === Minion Duration ===<br/>
-* 2 SP: +16 minion duration
+* 2 SP: +16 minion duration<br/>
 === Max Charges ===<br/>
-* 3 SP: +2 max charges
+* 3 SP: +2 max charges<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Eye]]<br/>

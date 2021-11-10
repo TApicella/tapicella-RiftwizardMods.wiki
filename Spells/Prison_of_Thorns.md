@@ -8,13 +8,13 @@ The plants vanish after 15 turns.
 
 == Upgrades ==<br/>
 === Minion Damage ===<br/>
-* 2 SP: +3 minion damage
+* 2 SP: +3 minion damage<br/>
 === Minion Health ===<br/>
-* 2 SP: +7 minion health
+* 2 SP: +7 minion health<br/>
 === Iron Prison ===<br/>
-* 5 SP: Summon iron thorns instead, which deal 3 more damage and are resistant to many forms of damage.
+* 5 SP: Summon iron thorns instead, which deal 3 more damage and are resistant to many forms of damage.<br/>
 === Icy Prison ===<br/>
-* 6 SP: Summon icy thorns instead, which have a ranged ice attack.
+* 6 SP: Summon icy thorns instead, which have a ranged ice attack.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Nature]]<br/>

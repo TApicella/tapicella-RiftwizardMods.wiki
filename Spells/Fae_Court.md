@@ -9,15 +9,15 @@ The faeries vanish after 15 turns.
 
 == Upgrades ==<br/>
 === Num Summons ===<br/>
-* 4 SP: +5 num summons
+* 4 SP: +5 num summons<br/>
 === Heal ===<br/>
-* 3 SP: +8 heal
+* 3 SP: +8 heal<br/>
 === Shields ===<br/>
-* 2 SP: +1 shields
+* 2 SP: +1 shields<br/>
 === Summon Queen ===<br/>
-* 7 SP: A fae queen is summoned as well
+* 7 SP: A fae queen is summoned as well<br/>
 === Glass Faery ===<br/>
-* 9 SP: Summon glass faeries instead of normal ones.
+* 9 SP: Summon glass faeries instead of normal ones.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Nature]]<br/>

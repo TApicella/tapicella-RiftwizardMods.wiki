@@ -8,13 +8,13 @@ The angels vanish after 10 turns.
 
 == Upgrades ==<br/>
 === Shields ===<br/>
-* 2 SP: +2 shields
+* 2 SP: +2 shields<br/>
 === Num Summons ===<br/>
-* 4 SP: +3 num summons
+* 4 SP: +3 num summons<br/>
 === Minion Duration ===<br/>
-* 2 SP: +10 minion duration
+* 2 SP: +10 minion duration<br/>
 === Heal ===<br/>
-* 3 SP: +2 heal
+* 3 SP: +2 heal<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Holy]]<br/>

@@ -8,11 +8,11 @@ Walls on affected tiles are destroyed.
 
 == Upgrades ==<br/>
 === Radius ===<br/>
-* 3 SP: +2 radius
+* 3 SP: +2 radius<br/>
 === Damage ===<br/>
-* 3 SP: +17 damage
+* 3 SP: +17 damage<br/>
 === Safety ===<br/>
-* 2 SP: Earthquake will not damage friendly units
+* 2 SP: Earthquake will not damage friendly units<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Sorcery]]<br/>

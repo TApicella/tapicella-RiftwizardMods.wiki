@@ -9,11 +9,11 @@ The cannon will explode when destroyed, dealing 30 fire damage equal to one quar
 
 == Upgrades ==<br/>
 === Radius ===<br/>
-* 4 SP: +2 radius
+* 4 SP: +2 radius<br/>
 === Num Summons ===<br/>
-* 3 SP: +3 num summons
+* 3 SP: +3 num summons<br/>
 === Minion Range ===<br/>
-* 2 SP: +7 minion range
+* 2 SP: +7 minion range<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Fire]]<br/>

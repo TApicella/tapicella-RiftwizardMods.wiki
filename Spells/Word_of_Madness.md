@@ -7,9 +7,9 @@ Fully heal all demon units.
 
 == Upgrades ==<br/>
 === Max Charges ===<br/>
-* 2 SP: +1 max charges
+* 2 SP: +1 max charges<br/>
 === Duration ===<br/>
-* 5 SP: +4 duration
+* 5 SP: +4 duration<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Word]]<br/>

@@ -6,9 +6,9 @@ Lasts 25 turns.
 
 == Upgrades ==<br/>
 === Hp Bonus ===<br/>
-* 3 SP: +20 hp bonus
+* 3 SP: +20 hp bonus<br/>
 === Max Charges ===<br/>
-* 2 SP: +1 max charges
+* 2 SP: +1 max charges<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Dragon]]<br/>

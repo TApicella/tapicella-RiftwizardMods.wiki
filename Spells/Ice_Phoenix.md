@@ -8,9 +8,9 @@ When the phoenix dies, it explodes in a 6 tile burst, dealing 25 ice damage to e
 
 == Upgrades ==<br/>
 === Reincarnations ===<br/>
-* 3 SP: The phoenix will reincarnate 2 more times
+* 3 SP: The phoenix will reincarnate 2 more times<br/>
 === Minion Damage ===<br/>
-* 2 SP: +9 minion damage
+* 2 SP: +9 minion damage<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Conjuration]]<br/>

@@ -8,13 +8,13 @@ The maw vanishes after 15 turns.
 
 == Upgrades ==<br/>
 === Shields ===<br/>
-* 3 SP: +5 shields
+* 3 SP: +5 shields<br/>
 === Minion Range ===<br/>
-* 2 SP: +7 minion range
+* 2 SP: +7 minion range<br/>
 === Minion Damage ===<br/>
-* 5 SP: +12 minion damage
+* 5 SP: +12 minion damage<br/>
 === Range ===<br/>
-* 1 SP: +4 range
+* 1 SP: +4 range<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Arcane]]<br/>

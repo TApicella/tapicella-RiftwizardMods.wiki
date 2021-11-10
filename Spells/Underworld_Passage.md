@@ -6,7 +6,7 @@ Can only be cast while adjacent to a chasm.
 
 == Upgrades ==<br/>
 === Max Charges ===<br/>
-* 1 SP: +3 max_charges
+* 1 SP: +3 max_charges<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Dark]]<br/>

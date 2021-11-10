@@ -10,11 +10,11 @@ Affected units cannot be healed.
 
 == Upgrades ==<br/>
 === Max Health Loss ===<br/>
-* 2 SP: +25 max health loss
+* 2 SP: +25 max health loss<br/>
 === Max Charges ===<br/>
-* 2 SP: +7 max charges
+* 2 SP: +7 max charges<br/>
 === Fire Vulnerability ===<br/>
-* 2 SP: +50 fire vulnerability
+* 2 SP: +50 fire vulnerability<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Dark]]<br/>

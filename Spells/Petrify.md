@@ -10,9 +10,9 @@ Petrified units gain 75 fire resist.
 
 == Upgrades ==<br/>
 === Max Charges ===<br/>
-* 1 SP: +5 max charges
+* 1 SP: +5 max charges<br/>
 === Glassify ===<br/>
-* 3 SP: Turn the target to glass instead of stone.  Glass targets have -100 physical resist.
+* 3 SP: Turn the target to glass instead of stone.  Glass targets have -100 physical resist.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Arcane]]<br/>

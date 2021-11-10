@@ -9,15 +9,15 @@ The ghosts vanish after 14 turns.
 
 == Upgrades ==<br/>
 === Radius ===<br/>
-* 3 SP: +1 radius
+* 3 SP: +1 radius<br/>
 === Minion Duration ===<br/>
-* 2 SP: +15 minion duration
+* 2 SP: +15 minion duration<br/>
 === Minion Damage ===<br/>
-* 3 SP: +3 minion damage
+* 3 SP: +3 minion damage<br/>
 === Ghost King ===<br/>
-* 5 SP: A Ghost King is summoned at the center of the ghost ball.
+* 5 SP: A Ghost King is summoned at the center of the ghost ball.<br/>
 === Ghost Mass ===<br/>
-* 4 SP: A Ghostly Mass is summoned at the center of the ghost ball.
+* 4 SP: A Ghostly Mass is summoned at the center of the ghost ball.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Dark]]<br/>

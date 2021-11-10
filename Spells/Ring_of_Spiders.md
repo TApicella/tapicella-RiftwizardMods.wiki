@@ -10,11 +10,11 @@ Poisoned units take 1 poison damage each turn.Stunned units cannot act.
 
 == Upgrades ==<br/>
 === Damage ===<br/>
-* 3 SP: +32 damage
+* 3 SP: +32 damage<br/>
 === Minion Health ===<br/>
-* 2 SP: +10 minion health
+* 2 SP: +10 minion health<br/>
 === Aether Spiders ===<br/>
-* 6 SP: +1 aether spiders
+* 6 SP: +1 aether spiders<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Nature]]<br/>

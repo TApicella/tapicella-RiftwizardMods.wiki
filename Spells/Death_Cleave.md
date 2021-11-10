@@ -7,11 +7,11 @@ Lasts 2 turns.
 
 == Upgrades ==<br/>
 === Cascade Range ===<br/>
-* 3 SP: +4 cascade range
+* 3 SP: +4 cascade range<br/>
 === Duration ===<br/>
-* 3 SP: +3 duration
+* 3 SP: +3 duration<br/>
 === Max Charges ===<br/>
-* 2 SP: +4 max charges
+* 2 SP: +4 max charges<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Enchantment]]<br/>

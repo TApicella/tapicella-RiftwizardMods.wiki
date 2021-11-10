@@ -6,11 +6,11 @@ Lasts 10 turns.
 
 == Upgrades ==<br/>
 === Resist ===<br/>
-* 2 SP: +25 resist
+* 2 SP: +25 resist<br/>
 === Duration ===<br/>
-* 1 SP: +15 duration
+* 1 SP: +15 duration<br/>
 === Arcane Insulation ===<br/>
-* 2 SP: +1 resist arcane
+* 2 SP: +1 resist arcane<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Enchantment]]<br/>

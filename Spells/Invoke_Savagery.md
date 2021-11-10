@@ -6,9 +6,9 @@ The attack deals 14 physical damage and inflicts 2 turns of stun.
 
 == Upgrades ==<br/>
 === Damage ===<br/>
-* 2 SP: +9 damage
+* 2 SP: +9 damage<br/>
 === Duration ===<br/>
-* 2 SP: +1 duration
+* 2 SP: +1 duration<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Nature]]<br/>

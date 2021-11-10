@@ -6,11 +6,11 @@ Then, deal 6 ice to the target and a 1 tile area around it.
 
 == Upgrades ==<br/>
 === Freezing ===<br/>
-* 2 SP: Freeze the main target for 2 turns
+* 2 SP: Freeze the main target for 2 turns<br/>
 === Radius ===<br/>
-* 2 SP: +1 radius
+* 2 SP: +1 radius<br/>
 === Damage ===<br/>
-* 3 SP: +9 damage
+* 3 SP: +9 damage<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Ice]]<br/>

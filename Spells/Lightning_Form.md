@@ -8,7 +8,7 @@ This effect ends the first turn that you fail to cast a lightning spell.
 
 == Upgrades ==<br/>
 === Max Charges ===<br/>
-* 2 SP: +3 max charges
+* 2 SP: +3 max charges<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Lightning]]<br/>

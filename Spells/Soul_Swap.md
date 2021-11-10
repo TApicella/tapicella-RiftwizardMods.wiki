@@ -5,9 +5,9 @@ Swap places with a friendly undead unit.
 
 == Upgrades ==<br/>
 === Forced Transfer ===<br/>
-* 2 SP: Soul Swap can target enemy undead units as well.
+* 2 SP: Soul Swap can target enemy undead units as well.<br/>
 === Max Charges ===<br/>
-* 2 SP: +9 max charges
+* 2 SP: +9 max charges<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Dark]]<br/>

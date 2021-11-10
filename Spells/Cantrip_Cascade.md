@@ -5,9 +5,9 @@ Cast each of your level 1 sorcery spells on each enemy in a cone.
 
 == Upgrades ==<br/>
 === Max Charges ===<br/>
-* 2 SP: +3 max charges
+* 2 SP: +3 max charges<br/>
 === Range ===<br/>
-* 3 SP: +3 range
+* 3 SP: +3 range<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Arcane]]<br/>

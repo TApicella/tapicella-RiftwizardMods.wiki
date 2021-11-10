@@ -8,13 +8,13 @@ The orb can be destroyed by lightning damage.
 
 == Upgrades ==<br/>
 === Num Targets ===<br/>
-* 3 SP: +2 num targets
+* 3 SP: +2 num targets<br/>
 === Range ===<br/>
-* 2 SP: +5 range
+* 2 SP: +5 range<br/>
 === Minion Damage ===<br/>
-* 5 SP: +10 minion damage
+* 5 SP: +10 minion damage<br/>
 === Magnetic Pulse ===<br/>
-* 1 SP: Targeting an existing lightning orb causes it to emit a magnetic pulse that pulls [construct] and [lightning] units in line of sight 3 tiles towards the orb.
+* 1 SP: Targeting an existing lightning orb causes it to emit a magnetic pulse that pulls [construct] and [lightning] units in line of sight 3 tiles towards the orb.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Orb]]<br/>

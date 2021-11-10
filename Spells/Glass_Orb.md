@@ -13,13 +13,13 @@ The orb can be destroyed by physical damage.
 
 == Upgrades ==<br/>
 === Duration ===<br/>
-* 2 SP: +1 duration
+* 2 SP: +1 duration<br/>
 === Range ===<br/>
-* 2 SP: +4 range
+* 2 SP: +4 range<br/>
 === Shielding ===<br/>
-* 1 SP: The orb shields minions (1 shield, up to a max of 3) in the radius.
+* 1 SP: The orb shields minions (1 shield, up to a max of 3) in the radius.<br/>
 === Radius ===<br/>
-* 3 SP: +1 radius
+* 3 SP: +1 radius<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Arcane]]<br/>

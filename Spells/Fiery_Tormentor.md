@@ -9,15 +9,15 @@ The tormentor vanishes after 50 turns.
 
 == Upgrades ==<br/>
 === Minion Damage ===<br/>
-* 2 SP: +3 minion damage
+* 2 SP: +3 minion damage<br/>
 === Minion Health ===<br/>
-* 2 SP: +10 minion health
+* 2 SP: +10 minion health<br/>
 === Radius ===<br/>
-* 3 SP: +2 radius
+* 3 SP: +2 radius<br/>
 === Frostfire Tormentor ===<br/>
-* 3 SP: Summons a frostfire tormentor instead.
+* 3 SP: Summons a frostfire tormentor instead.<br/>
 === Ghostfire Tormentor ===<br/>
-* 3 SP: Summons a ghostfire tormentor instead.
+* 3 SP: Summons a ghostfire tormentor instead.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Dark]]<br/>

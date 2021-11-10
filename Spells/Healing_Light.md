@@ -5,11 +5,11 @@ Heal all allies in line of sight for 25 health.
 
 == Upgrades ==<br/>
 === Heal ===<br/>
-* 1 SP: +20 heal
+* 1 SP: +20 heal<br/>
 === Max Charges ===<br/>
-* 2 SP: +8 max charges
+* 2 SP: +8 max charges<br/>
 === Shielding Light ===<br/>
-* 2 SP: Allies in line of sight gain 1 shield
+* 2 SP: Allies in line of sight gain 1 shield<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Holy]]<br/>

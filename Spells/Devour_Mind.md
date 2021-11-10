@@ -7,11 +7,11 @@ Can only target living units.
 
 == Upgrades ==<br/>
 === Damage ===<br/>
-* 3 SP: +18 damage
+* 3 SP: +18 damage<br/>
 === Spirit Eater ===<br/>
-* 4 SP: Can target [demon] and [arcane] units
+* 4 SP: Can target [demon] and [arcane] units<br/>
 === Gluttony ===<br/>
-* 2 SP: If Devour Mind kills the target, the charge cost is refunded
+* 2 SP: If Devour Mind kills the target, the charge cost is refunded<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Arcane]]<br/>

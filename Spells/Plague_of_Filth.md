@@ -12,15 +12,15 @@ This spell can be channeled for up to 15 turns.
 
 == Upgrades ==<br/>
 === Num Summons ===<br/>
-* 4 SP: +2 num summons
+* 4 SP: +2 num summons<br/>
 === Minion Duration ===<br/>
-* 3 SP: +4 minion duration
+* 3 SP: +4 minion duration<br/>
 === Minion Damage ===<br/>
-* 3 SP: +3 minion damage
+* 3 SP: +3 minion damage<br/>
 === Max Channel ===<br/>
-* 1 SP: +25 max channel
+* 1 SP: +25 max channel<br/>
 === Serpent Plague ===<br/>
-* 2 SP: Plague of Filth has a 50% chance of summoning a snake instead of a fly swarm or frog.  Snakes have 3/4 the health of toads, deal 1 more damage.  Snakes apply 5 stacks of poison on hit.
+* 2 SP: Plague of Filth has a 50% chance of summoning a snake instead of a fly swarm or frog.  Snakes have 3/4 the health of toads, deal 1 more damage.  Snakes apply 5 stacks of poison on hit.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Nature]]<br/>

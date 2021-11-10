@@ -6,11 +6,11 @@ Poisoned units take 1 poison damage each turn.
 
 == Upgrades ==<br/>
 === Duration ===<br/>
-* 1 SP: +20 duration
+* 1 SP: +20 duration<br/>
 === Radius ===<br/>
-* 2 SP: +2 radius
+* 2 SP: +2 radius<br/>
 === Damage ===<br/>
-* 3 SP: +15 damage
+* 3 SP: +15 damage<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Sorcery]]<br/>

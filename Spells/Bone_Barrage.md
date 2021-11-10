@@ -6,9 +6,9 @@ Each affected ally deals that much physical damage to the target.
 
 == Upgrades ==<br/>
 === Bone Spears ===<br/>
-* 6 SP: Bone Barrage damages all targets in a beam from the minion to the target
+* 6 SP: Bone Barrage damages all targets in a beam from the minion to the target<br/>
 === Cursed Bones ===<br/>
-* 5 SP: Bone Barrage also deals dark damage
+* 5 SP: Bone Barrage also deals dark damage<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Dark]]<br/>

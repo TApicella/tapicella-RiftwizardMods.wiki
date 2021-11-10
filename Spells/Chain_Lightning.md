@@ -9,14 +9,14 @@ The bolt terminates when it cannot arc to any new targets.
 
 == Upgrades ==<br/>
 === Cascade Range ===<br/>
-* 4 SP: +4 cascade range
+* 4 SP: +4 cascade range<br/>
 === Damage ===<br/>
-* 3 SP: +8 damage
+* 3 SP: +8 damage<br/>
 === Cloud Conductance ===<br/>
-* 3 SP: Chain Lightning can arc to blizzards and storm clouds
+* 3 SP: Chain Lightning can arc to blizzards and storm clouds<br/>
 === Lightning Shield ===<br/>
 * 6 SP: Chain Lightning can arc to friendly targets.
-Friendly units hit by Chain Lightning gain 1 SH, up to a max of 3, instead of damaged.
+Friendly units hit by Chain Lightning gain 1 SH, up to a max of 3, instead of damaged.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Lightning]]<br/>

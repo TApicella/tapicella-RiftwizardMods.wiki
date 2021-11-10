@@ -11,13 +11,13 @@ Lasts 7 turns.
 
 == Upgrades ==<br/>
 === Petrify Duration ===<br/>
-* 3 SP: +2 petrify duration
+* 3 SP: +2 petrify duration<br/>
 === Num Targets ===<br/>
-* 2 SP: +2 num targets
+* 2 SP: +2 num targets<br/>
 === Duration ===<br/>
-* 2 SP: +15 duration
+* 2 SP: +15 duration<br/>
 === Glassify ===<br/>
-* 6 SP: Turn enemies to glass instead of stone, makeing them take double physical damage instead of one quarter.
+* 6 SP: Turn enemies to glass instead of stone, makeing them take double physical damage instead of one quarter.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Arcane]]<br/>

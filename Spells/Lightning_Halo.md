@@ -6,13 +6,13 @@ Lasts 9 turns.
 
 == Upgrades ==<br/>
 === Radius ===<br/>
-* 1 SP: +1 radius
+* 1 SP: +1 radius<br/>
 === Duration ===<br/>
-* 2 SP: +3 duration
+* 2 SP: +3 duration<br/>
 === Damage ===<br/>
-* 2 SP: +10 damage
+* 2 SP: +10 damage<br/>
 === Max Charges ===<br/>
-* 2 SP: +3 max charges
+* 2 SP: +3 max charges<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Enchantment]]<br/>

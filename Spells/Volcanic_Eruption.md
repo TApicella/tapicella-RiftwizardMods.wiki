@@ -7,13 +7,13 @@ The lava deals 46 fire damage
 
 == Upgrades ==<br/>
 === Flow Range ===<br/>
-* 3 SP: +2 flow range
+* 3 SP: +2 flow range<br/>
 === Blindcasting ===<br/>
-* 2 SP: Volcano can be cast without line of sight
+* 2 SP: Volcano can be cast without line of sight<br/>
 === Damage ===<br/>
-* 3 SP: +24 damage
+* 3 SP: +24 damage<br/>
 === Wallcano ===<br/>
-* 4 SP: In addition to chasms, volcano may target walls.  Doing so turns the walls into chasms
+* 4 SP: In addition to chasms, volcano may target walls.  Doing so turns the walls into chasms<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Fire]]<br/>

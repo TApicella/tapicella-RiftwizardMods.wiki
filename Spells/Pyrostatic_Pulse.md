@@ -6,11 +6,11 @@ Deal 16 lightning damage to tiles adjacent to the beam.
 
 == Upgrades ==<br/>
 === Range ===<br/>
-* 2 SP: +4 range
+* 2 SP: +4 range<br/>
 === Damage ===<br/>
-* 3 SP: +9 damage
+* 3 SP: +9 damage<br/>
 === Max Charges ===<br/>
-* 2 SP: +8 max charges
+* 2 SP: +8 max charges<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Fire]]<br/>

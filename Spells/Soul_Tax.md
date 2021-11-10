@@ -6,11 +6,11 @@ Heal the caster for the total amount of damage dealt.
 
 == Upgrades ==<br/>
 === Max Charges ===<br/>
-* 4 SP: +3 max charges
+* 4 SP: +3 max charges<br/>
 === Range ===<br/>
-* 2 SP: +3 range
+* 2 SP: +3 range<br/>
 === Arcane Taxation ===<br/>
-* 2 SP: Soul tax deals an additional third of the target's remaining HP as arcane damage.
+* 2 SP: Soul tax deals an additional third of the target's remaining HP as arcane damage.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Sorcery]]<br/>

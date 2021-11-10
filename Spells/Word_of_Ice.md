@@ -6,9 +6,9 @@ Deals 50 ice damage to all fire units.
 
 == Upgrades ==<br/>
 === Duration ===<br/>
-* 3 SP: +4 duration
+* 3 SP: +4 duration<br/>
 === Max Charges ===<br/>
-* 2 SP: +1 max charges
+* 2 SP: +1 max charges<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Ice]]<br/>

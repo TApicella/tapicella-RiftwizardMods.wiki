@@ -6,9 +6,9 @@ Lasts 10 turns.
 
 == Upgrades ==<br/>
 === Duration ===<br/>
-* 2 SP: +10 duration
+* 2 SP: +10 duration<br/>
 === Max Charges ===<br/>
-* 2 SP: +4 max charges
+* 2 SP: +4 max charges<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Dark]]<br/>

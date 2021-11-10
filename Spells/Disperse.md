@@ -6,9 +6,9 @@ The caster is unaffected.
 
 == Upgrades ==<br/>
 === Radius ===<br/>
-* 2 SP: +2 radius
+* 2 SP: +2 radius<br/>
 === Max Charges ===<br/>
-* 2 SP: +10 max charges
+* 2 SP: +10 max charges<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Arcane]]<br/>

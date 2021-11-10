@@ -9,9 +9,9 @@ The orb can be destroyed by ice damage.
 
 == Upgrades ==<br/>
 === Range ===<br/>
-* 2 SP: +5 range
+* 2 SP: +5 range<br/>
 === Matter Melting ===<br/>
-* 4 SP: Searing Orb can melt and be cast through walls
+* 4 SP: Searing Orb can melt and be cast through walls<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Fire]]<br/>

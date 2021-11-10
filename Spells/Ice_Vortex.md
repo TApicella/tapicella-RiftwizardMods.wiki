@@ -6,11 +6,11 @@ All enemy units in a 5 tile radius are pulled towards that unit, frozen for 2 tu
 
 == Upgrades ==<br/>
 === Damage ===<br/>
-* 3 SP: +11 damage
+* 3 SP: +11 damage<br/>
 === Duration ===<br/>
-* 2 SP: +2 duration
+* 2 SP: +2 duration<br/>
 === Radius ===<br/>
-* 2 SP: +3 radius
+* 2 SP: +3 radius<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Ice]]<br/>

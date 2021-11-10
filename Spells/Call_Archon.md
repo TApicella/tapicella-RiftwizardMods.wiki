@@ -8,11 +8,11 @@ The Archon vanishes after 14 turns.
 
 == Upgrades ==<br/>
 === Minion Range ===<br/>
-* 3 SP: +7 minion range
+* 3 SP: +7 minion range<br/>
 === Minion Damage ===<br/>
-* 4 SP: +10 minion damage
+* 4 SP: +10 minion damage<br/>
 === Minion Duration ===<br/>
-* 2 SP: +14 minion duration
+* 2 SP: +14 minion duration<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Lightning]]<br/>

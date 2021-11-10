@@ -6,13 +6,13 @@ Lasts 8 turns.
 
 == Upgrades ==<br/>
 === Max Charges ===<br/>
-* 2 SP: +3 max charges
+* 2 SP: +3 max charges<br/>
 === Duration ===<br/>
-* 2 SP: +8 duration
+* 2 SP: +8 duration<br/>
 === Bonus ===<br/>
-* 4 SP: +5 bonus
+* 4 SP: +5 bonus<br/>
 === Vision Aura ===<br/>
-* 5 SP: Mystic vision affects all allied units
+* 5 SP: Mystic vision affects all allied units<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Enchantment]]<br/>

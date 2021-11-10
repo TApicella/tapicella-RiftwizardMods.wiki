@@ -9,9 +9,9 @@ Lasts 9 turns.
 
 == Upgrades ==<br/>
 === Duration ===<br/>
-* 3 SP: +7 duration
+* 3 SP: +7 duration<br/>
 === Resist ===<br/>
-* 1 SP: +25 resist
+* 1 SP: +25 resist<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Holy]]<br/>

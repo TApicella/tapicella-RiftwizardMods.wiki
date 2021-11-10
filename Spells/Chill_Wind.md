@@ -5,9 +5,9 @@ Deals 21 ice damage and inflicts 6 turns of frozen on units in a 3 tile wide lin
 
 == Upgrades ==<br/>
 === Max Charges ===<br/>
-* 3 SP: +2 max charges
+* 3 SP: +2 max charges<br/>
 === Damage ===<br/>
-* 2 SP: +14 damage
+* 2 SP: +14 damage<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Ice]]<br/>

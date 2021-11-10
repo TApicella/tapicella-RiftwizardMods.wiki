@@ -6,11 +6,11 @@ Stun demon and undead units in the affected area.
 
 == Upgrades ==<br/>
 === Duration ===<br/>
-* 3 SP: +3 duration
+* 3 SP: +3 duration<br/>
 === Damage ===<br/>
-* 3 SP: +14 damage
+* 3 SP: +14 damage<br/>
 === Radius ===<br/>
-* 2 SP: +2 radius
+* 2 SP: +2 radius<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Fire]]<br/>

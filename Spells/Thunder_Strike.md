@@ -6,15 +6,15 @@ Stun all enemies in a 2 tile burst around the target.
 
 == Upgrades ==<br/>
 === Duration ===<br/>
-* 2 SP: +3 duration
+* 2 SP: +3 duration<br/>
 === Blindcasting ===<br/>
-* 3 SP: Thunderstrike can be cast without line of sight
+* 3 SP: Thunderstrike can be cast without line of sight<br/>
 === Damage ===<br/>
-* 4 SP: +36 damage
+* 4 SP: +36 damage<br/>
 === Storm Power ===<br/>
-* 2 SP: Radius and stun duration are doubled if the target is inside of a storm cloud.
+* 2 SP: Radius and stun duration are doubled if the target is inside of a storm cloud.<br/>
 === Heaven Strike ===<br/>
-* 4 SP: Thunder Strike also deals holy damage
+* 4 SP: Thunder Strike also deals holy damage<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Lightning]]<br/>

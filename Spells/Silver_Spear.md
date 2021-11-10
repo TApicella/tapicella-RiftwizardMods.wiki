@@ -6,11 +6,11 @@ Deals 27 holy damage to dark and arcane units within a 1 tile away from the proj
 
 == Upgrades ==<br/>
 === Radius ===<br/>
-* 4 SP: +1 radius
+* 4 SP: +1 radius<br/>
 === Damage ===<br/>
-* 3 SP: +15 damage
+* 3 SP: +15 damage<br/>
 === Max Charges ===<br/>
-* 3 SP: +12 max charges
+* 3 SP: +12 max charges<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Holy]]<br/>

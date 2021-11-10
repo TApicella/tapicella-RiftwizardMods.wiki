@@ -8,12 +8,12 @@ Ice Drakes have a melee attack which deals 8 physical damage.
 
 == Upgrades ==<br/>
 === Minion Health ===<br/>
-* 2 SP: +25 minion health
+* 2 SP: +25 minion health<br/>
 === Freeze Duration ===<br/>
-* 2 SP: +3 duration
+* 2 SP: +3 duration<br/>
 === Dragon Mage ===<br/>
 * 5 SP: Summoned Ice Drakes can cast Death Chill with an 8 turn cooldown.
-This Death Chill gains all of your upgrades and bonuses.
+This Death Chill gains all of your upgrades and bonuses.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Ice]]<br/>

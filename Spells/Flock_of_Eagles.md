@@ -7,13 +7,13 @@ Eagles have a melee attack which deals 6 physical damage.
 
 == Upgrades ==<br/>
 === Dive Attack ===<br/>
-* 4 SP: Grants the eagles a dive attack
+* 4 SP: Grants the eagles a dive attack<br/>
 === Num Summons ===<br/>
-* 3 SP: +2 num summons
+* 3 SP: +2 num summons<br/>
 === Shields ===<br/>
-* 4 SP: +2 shields
+* 4 SP: +2 shields<br/>
 === Thunderbirds ===<br/>
-* 4 SP: Summon thunderbirds instead of eagles.  Thunderbirds deal and resist [lightning] damage.
+* 4 SP: Summon thunderbirds instead of eagles.  Thunderbirds deal and resist [lightning] damage.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Conjuration]]<br/>

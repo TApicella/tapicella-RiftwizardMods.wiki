@@ -7,13 +7,13 @@ Frozen units cannot act. Frozen units unfreeze upon taking fire or physical dama
 
 == Upgrades ==<br/>
 === Damage ===<br/>
-* 2 SP: +5 damage
+* 2 SP: +5 damage<br/>
 === Radius ===<br/>
-* 3 SP: +2 radius
+* 3 SP: +2 radius<br/>
 === Duration ===<br/>
-* 2 SP: +5 duration
+* 2 SP: +5 duration<br/>
 === Blindcasting ===<br/>
-* 3 SP: Blizzard can be cast without line of sight
+* 3 SP: Blizzard can be cast without line of sight<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Enchantment]]<br/>

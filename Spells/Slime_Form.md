@@ -10,13 +10,13 @@ Slimes have a melee attack which deals 3 poison damage.
 
 == Upgrades ==<br/>
 === Fire Slime ===<br/>
-* 1 SP: Gain an equal chance to summon fire slime.
+* 1 SP: Gain an equal chance to summon fire slime.<br/>
 === Ice Slime ===<br/>
-* 2 SP: Gain an equal chance to summon ice slime.
+* 2 SP: Gain an equal chance to summon ice slime.<br/>
 === Void Slime ===<br/>
-* 3 SP: Gain an equal chance to summon void slime.
+* 3 SP: Gain an equal chance to summon void slime.<br/>
 === Duration ===<br/>
-* 4 SP: +10 duration
+* 4 SP: +10 duration<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Arcane]]<br/>

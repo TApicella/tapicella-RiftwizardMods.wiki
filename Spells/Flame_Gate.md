@@ -9,11 +9,11 @@ This effect lasts until you fail to cast a fire spell.
 
 == Upgrades ==<br/>
 === Minion Range ===<br/>
-* 2 SP: +2 minion range
+* 2 SP: +2 minion range<br/>
 === Minion Duration ===<br/>
-* 2 SP: +7 minion duration
+* 2 SP: +7 minion duration<br/>
 === Minion Damage ===<br/>
-* 4 SP: +7 minion damage
+* 4 SP: +7 minion damage<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Fire]]<br/>

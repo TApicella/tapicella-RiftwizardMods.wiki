@@ -8,9 +8,9 @@ Each enemy construct loses all physical resist and takes 45 physical damage.
 
 == Upgrades ==<br/>
 === Max Charges ===<br/>
-* 2 SP: +1 max charges
+* 2 SP: +1 max charges<br/>
 === Damage ===<br/>
-* 2 SP: +20 damage
+* 2 SP: +20 damage<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Chaos]]<br/>

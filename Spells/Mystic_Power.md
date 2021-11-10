@@ -6,11 +6,11 @@ Lasts 8 turns.
 
 == Upgrades ==<br/>
 === Duration ===<br/>
-* 2 SP: +8 duration
+* 2 SP: +8 duration<br/>
 === Damage Bonus ===<br/>
-* 4 SP: Mystic Power's damage bonus is increased by 4
+* 4 SP: Mystic Power's damage bonus is increased by 4<br/>
 === Intensity ===<br/>
-* 4 SP: Mystic Power stacks in intensity instead of duration
+* 4 SP: Mystic Power stacks in intensity instead of duration<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Enchantment]]<br/>

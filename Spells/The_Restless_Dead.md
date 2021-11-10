@@ -8,15 +8,15 @@ This effect lasts 15 turns.
 
 == Upgrades ==<br/>
 === Minion Damage ===<br/>
-* 3 SP: +4 minion damage
+* 3 SP: +4 minion damage<br/>
 === Duration ===<br/>
-* 2 SP: +15 duration
+* 2 SP: +15 duration<br/>
 === Max Charges ===<br/>
-* 2 SP: +2 max charges
+* 2 SP: +2 max charges<br/>
 === Junk Golems ===<br/>
-* 3 SP: Whenever an enemy constructs dies, raise it as a junk golem.
+* 3 SP: Whenever an enemy constructs dies, raise it as a junk golem.<br/>
 === Elemental Spirits ===<br/>
-* 5 SP: Whenever an enemy fire, ice or lightning unit dies, a random summoned ally gains 100 resistance to that element and a ranged attack of that type.  Each ally can gain only 1 such buff.
+* 5 SP: Whenever an enemy fire, ice or lightning unit dies, a random summoned ally gains 100 resistance to that element and a ranged attack of that type.  Each ally can gain only 1 such buff.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Dark]]<br/>

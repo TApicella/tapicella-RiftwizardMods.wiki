@@ -8,9 +8,9 @@ Lasts 5 turns
 
 == Upgrades ==<br/>
 === Duration ===<br/>
-* 2 SP: +3 duration
+* 2 SP: +3 duration<br/>
 === Max Charges ===<br/>
-* 3 SP: +3 max charges
+* 3 SP: +3 max charges<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Dark]]<br/>

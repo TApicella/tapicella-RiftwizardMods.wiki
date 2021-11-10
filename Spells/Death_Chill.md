@@ -7,11 +7,11 @@ Frozen units cannot act. Frozen units unfreeze upon taking fire or physical dama
 
 == Upgrades ==<br/>
 === Radius ===<br/>
-* 2 SP: +1 radius
+* 2 SP: +1 radius<br/>
 === Damage ===<br/>
-* 2 SP: +6 damage
+* 2 SP: +6 damage<br/>
 === Duration ===<br/>
-* 3 SP: +4 duration
+* 3 SP: +4 duration<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Enchantment]]<br/>

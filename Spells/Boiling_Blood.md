@@ -6,13 +6,13 @@ Lasts 7 turns.
 
 == Upgrades ==<br/>
 === Extra Damage ===<br/>
-* 3 SP: +6 extra damage
+* 3 SP: +6 extra damage<br/>
 === Duration ===<br/>
-* 2 SP: +7 duration
+* 2 SP: +7 duration<br/>
 === Holy Fury ===<br/>
-* 3 SP: Boiling Blood also impacts holy abilities
+* 3 SP: Boiling Blood also impacts holy abilities<br/>
 === Dark Fury ===<br/>
-* 3 SP: Boiling Blood also impacts dark abilities
+* 3 SP: Boiling Blood also impacts dark abilities<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Nature]]<br/>

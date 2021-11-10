@@ -7,11 +7,11 @@ Whenever a cursed target takes fire damage, 2 random enemy units in line of sigh
 
 == Upgrades ==<br/>
 === Radius ===<br/>
-* 2 SP: +3 radius
+* 2 SP: +3 radius<br/>
 === Duration ===<br/>
-* 3 SP: +6 duration
+* 3 SP: +6 duration<br/>
 === Linear Conductance ===<br/>
-* 5 SP: Redealt lightning damage is dealt along a beam instead of just to one target.
+* 5 SP: Redealt lightning damage is dealt along a beam instead of just to one target.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Fire]]<br/>

@@ -6,11 +6,11 @@ Does not target friendly units or gates.
 
 == Upgrades ==<br/>
 === Culling ===<br/>
-* 3 SP: Heaven's Wrath also damages the units with the lowest current HP.
+* 3 SP: Heaven's Wrath also damages the units with the lowest current HP.<br/>
 === Damage ===<br/>
-* 3 SP: +11 damage
+* 3 SP: +11 damage<br/>
 === Stun Duration ===<br/>
-* 3 SP: +3 stun duration
+* 3 SP: +3 stun duration<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Holy]]<br/>

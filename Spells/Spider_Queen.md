@@ -9,9 +9,9 @@ Giant spiders and the spider queen have melee attacks which deal 2 physical phys
 
 == Upgrades ==<br/>
 === Aether Queen ===<br/>
-* 3 SP: Summon an aether spider queen instead.
+* 3 SP: Summon an aether spider queen instead.<br/>
 === Steel Queen ===<br/>
-* 3 SP: Summon a steel spider queen instead.
+* 3 SP: Summon a steel spider queen instead.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Nature]]<br/>

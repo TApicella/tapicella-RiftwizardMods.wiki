@@ -7,17 +7,17 @@ Lasts 30 turns.
 
 == Upgrades ==<br/>
 === Radius ===<br/>
-* 2 SP: +3 radius
+* 2 SP: +3 radius<br/>
 === Duration ===<br/>
-* 1 SP: +15 duration
+* 1 SP: +15 duration<br/>
 === Max Charges ===<br/>
-* 2 SP: +4 max charges
+* 2 SP: +4 max charges<br/>
 === Dark Dream ===<br/>
-* 5 SP: Upon ending, temporarily summon Ravens, Werewolves, and Old Witches based on the total damage dealt by the spell.
+* 5 SP: Upon ending, temporarily summon Ravens, Werewolves, and Old Witches based on the total damage dealt by the spell.<br/>
 === Electric Dream ===<br/>
-* 5 SP: Upon ending, temporarily summon Spark Spirits, Thunderbirds, and Aelves based on the total damage dealt by the spell.
+* 5 SP: Upon ending, temporarily summon Spark Spirits, Thunderbirds, and Aelves based on the total damage dealt by the spell.<br/>
 === Fever Dream ===<br/>
-* 5 SP: Upon ending, temporarily summon Fire Lizards, Fire Spirits, and Flame Rifts based on the total damage dealt by the spell.
+* 5 SP: Upon ending, temporarily summon Fire Lizards, Fire Spirits, and Flame Rifts based on the total damage dealt by the spell.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Enchantment]]<br/>

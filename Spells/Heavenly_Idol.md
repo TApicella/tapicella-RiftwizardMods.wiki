@@ -10,13 +10,13 @@ The idol vanishes after 15 turns.
 
 == Upgrades ==<br/>
 === Shields ===<br/>
-* 3 SP: +5 shields
+* 3 SP: +5 shields<br/>
 === Fire Gaze ===<br/>
-* 4 SP: The Idol gains a fire beam attack
+* 4 SP: The Idol gains a fire beam attack<br/>
 === Heal ===<br/>
-* 3 SP: +1 heal
+* 3 SP: +1 heal<br/>
 === Minion Duration ===<br/>
-* 1 SP: +15 minion duration
+* 1 SP: +15 minion duration<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Holy]]<br/>

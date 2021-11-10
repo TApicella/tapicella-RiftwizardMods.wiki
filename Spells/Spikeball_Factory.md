@@ -5,13 +5,13 @@ Surrounds the caster with spikeball gates, which will spawn spikeballs.
 
 == Upgrades ==<br/>
 === Manufactory ===<br/>
-* 6 SP: Surrounds the initially summoned gates with another layer of gates
+* 6 SP: Surrounds the initially summoned gates with another layer of gates<br/>
 === Copper Spikeballs ===<br/>
-* 7 SP: Summons copper spikeballs instead of normal ones
+* 7 SP: Summons copper spikeballs instead of normal ones<br/>
 === Minion Health ===<br/>
-* 3 SP: +20 minion health
+* 3 SP: +20 minion health<br/>
 === Max Charges ===<br/>
-* 3 SP: +1 max charges
+* 3 SP: +1 max charges<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Metallic]]<br/>

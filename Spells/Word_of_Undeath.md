@@ -6,7 +6,7 @@ All other units except the caster lose half their current and maximum HP.
 
 == Upgrades ==<br/>
 === Max Charges ===<br/>
-* 2 SP: +1 max charges
+* 2 SP: +1 max charges<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Dark]]<br/>

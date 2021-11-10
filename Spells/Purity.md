@@ -7,9 +7,9 @@ Lasts 6 turns.
 
 == Upgrades ==<br/>
 === Duration ===<br/>
-* 3 SP: +6 duration
+* 3 SP: +6 duration<br/>
 === Max Charges ===<br/>
-* 3 SP: +4 max charges
+* 3 SP: +4 max charges<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Holy]]<br/>

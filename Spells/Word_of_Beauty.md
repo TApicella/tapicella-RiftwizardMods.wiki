@@ -7,9 +7,9 @@ Stun all arcane units for 7 turns.
 
 == Upgrades ==<br/>
 === Max Charges ===<br/>
-* 2 SP: +1 max charges
+* 2 SP: +1 max charges<br/>
 === Damage ===<br/>
-* 1 SP: +17 damage
+* 1 SP: +17 damage<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Holy]]<br/>

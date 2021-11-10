@@ -6,7 +6,7 @@ Frozen units cannot act. Frozen units unfreeze upon taking fire or physical dama
 
 == Upgrades ==<br/>
 === Duration ===<br/>
-* 3 SP: +4 duration
+* 3 SP: +4 duration<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Enchantment]]<br/>

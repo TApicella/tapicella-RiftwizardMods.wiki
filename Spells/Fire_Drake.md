@@ -8,12 +8,12 @@ Fire Drakes have a melee attack which deals 8 physical damage.
 
 == Upgrades ==<br/>
 === Minion Health ===<br/>
-* 3 SP: +25 minion health
+* 3 SP: +25 minion health<br/>
 === Breath Damage ===<br/>
-* 2 SP: +10 breath damage
+* 2 SP: +10 breath damage<br/>
 === Dragon Mage ===<br/>
 * 6 SP: Summoned Fire Drakes can cast Fireball with a 3 turn cooldown.
-This Fireball gains all of your upgrades and bonuses.
+This Fireball gains all of your upgrades and bonuses.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Fire]]<br/>

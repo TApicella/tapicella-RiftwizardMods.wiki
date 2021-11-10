@@ -8,13 +8,13 @@ This spell can be channeled for up to 5 turns.  The effect is repeated each turn
 
 == Upgrades ==<br/>
 === Num Targets ===<br/>
-* 4 SP: +3 num targets
+* 4 SP: +3 num targets<br/>
 === Stun Duration ===<br/>
-* 2 SP: +3 stun duration
+* 2 SP: +3 stun duration<br/>
 === Meteor Size ===<br/>
-* 2 SP: Increase the physical damage and stun radius from 0 to 1
+* 2 SP: Increase the physical damage and stun radius from 0 to 1<br/>
 === Max Channel ===<br/>
-* 2 SP: +5 max channel
+* 2 SP: +5 max channel<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Fire]]<br/>

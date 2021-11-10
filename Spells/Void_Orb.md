@@ -8,13 +8,13 @@ The orb can be destroyed by arcane damage.
 
 == Upgrades ==<br/>
 === Red Dwarf ===<br/>
-* 5 SP: Void orb deals an additional layer of fire damage
+* 5 SP: Void orb deals an additional layer of fire damage<br/>
 === Range ===<br/>
-* 2 SP: +5 range
+* 2 SP: +5 range<br/>
 === Minion Damage ===<br/>
-* 3 SP: +9 minion damage
+* 3 SP: +9 minion damage<br/>
 === Void Walk ===<br/>
-* 2 SP: Targeting an existing void orb with another detonates it, and then teleports you to that location.
+* 2 SP: Targeting an existing void orb with another detonates it, and then teleports you to that location.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Arcane]]<br/>

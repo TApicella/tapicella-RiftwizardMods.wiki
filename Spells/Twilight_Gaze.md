@@ -6,11 +6,11 @@ Lasts 10 turns.
 
 == Upgrades ==<br/>
 === Resistance Debuff ===<br/>
-* 3 SP: +50 resistance debuff
+* 3 SP: +50 resistance debuff<br/>
 === Duration ===<br/>
-* 2 SP: +10 duration
+* 2 SP: +10 duration<br/>
 === Arcane Gaze ===<br/>
-* 3 SP: Twilight Gaze also reduces [arcane] resist.
+* 3 SP: Twilight Gaze also reduces [arcane] resist.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Holy]]<br/>

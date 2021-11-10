@@ -8,11 +8,11 @@ Each shard deals 12 physical damage.
 
 == Upgrades ==<br/>
 === More Shrapnel ===<br/>
-* 3 SP: 12 more shrapnel shards are shot
+* 3 SP: 12 more shrapnel shards are shot<br/>
 === Puncturing Blast ===<br/>
-* 2 SP: The shrapnel can penetrate or destroy walls
+* 2 SP: The shrapnel can penetrate or destroy walls<br/>
 === Magnetized Shards ===<br/>
-* 7 SP: The shrapnel shards always target enemies if possible.
+* 7 SP: The shrapnel shards always target enemies if possible.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Fire]]<br/>

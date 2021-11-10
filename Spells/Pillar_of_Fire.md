@@ -6,13 +6,13 @@ Deal double damage to the center tile.
 
 == Upgrades ==<br/>
 === Radius ===<br/>
-* 3 SP: +1 radius
+* 3 SP: +1 radius<br/>
 === Damage ===<br/>
-* 2 SP: +30 damage
+* 2 SP: +30 damage<br/>
 === Max Charges ===<br/>
-* 2 SP: +2 max charges
+* 2 SP: +2 max charges<br/>
 === Channeling ===<br/>
-* 3 SP: Pillar of Flame becomes a channeled spell
+* 3 SP: Pillar of Flame becomes a channeled spell<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Fire]]<br/>

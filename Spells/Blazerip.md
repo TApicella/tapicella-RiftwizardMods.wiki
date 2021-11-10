@@ -6,9 +6,9 @@ Melts walls in the affected area.
 
 == Upgrades ==<br/>
 === Damage ===<br/>
-* 2 SP: +5 damage
+* 2 SP: +5 damage<br/>
 === Radius ===<br/>
-* 2 SP: +2 radius
+* 2 SP: +2 radius<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Arcane]]<br/>

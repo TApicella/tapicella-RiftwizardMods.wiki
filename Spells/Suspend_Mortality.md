@@ -5,7 +5,7 @@ Target allied unit gains the ability to reincarnate on death for 40 turns.
 
 == Upgrades ==<br/>
 === Lives ===<br/>
-* 2 SP: +3 lives
+* 2 SP: +3 lives<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Dark]]<br/>

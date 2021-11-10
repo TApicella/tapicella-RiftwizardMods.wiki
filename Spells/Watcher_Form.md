@@ -11,11 +11,11 @@ Lasts 5 turns
 
 == Upgrades ==<br/>
 === Damage ===<br/>
-* 3 SP: +30 damage
+* 3 SP: +30 damage<br/>
 === Max Charges ===<br/>
-* 2 SP: +3 max charges
+* 2 SP: +3 max charges<br/>
 === Duration ===<br/>
-* 1 SP: +3 duration
+* 1 SP: +3 duration<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Enchantment]]<br/>

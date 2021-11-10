@@ -8,11 +8,11 @@ The orb can be destroyed by fire damage.
 
 == Upgrades ==<br/>
 === Freeze Chance ===<br/>
-* 3 SP: The orb has a 50% chance to freeze damaged targets for 1 turn
+* 3 SP: The orb has a 50% chance to freeze damaged targets for 1 turn<br/>
 === Radius ===<br/>
-* 2 SP: +2 radius
+* 2 SP: +2 radius<br/>
 === Minion Damage ===<br/>
-* 3 SP: +5 minion damage
+* 3 SP: +5 minion damage<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Orb]]<br/>

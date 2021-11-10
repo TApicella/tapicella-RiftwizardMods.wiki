@@ -7,13 +7,13 @@ The storm lasts for 10 turns.
 
 == Upgrades ==<br/>
 === Strikechance ===<br/>
-* 2 SP: +25 strikechance
+* 2 SP: +25 strikechance<br/>
 === Blindcasting ===<br/>
-* 3 SP: Lightning Storm can be cast without line of sight
+* 3 SP: Lightning Storm can be cast without line of sight<br/>
 === Radius ===<br/>
-* 2 SP: +2 radius
+* 2 SP: +2 radius<br/>
 === Damage ===<br/>
-* 1 SP: +7 damage
+* 1 SP: +7 damage<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Lightning]]<br/>

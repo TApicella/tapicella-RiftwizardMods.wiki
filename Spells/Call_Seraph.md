@@ -8,17 +8,17 @@ The seraph vanishes after 14 turns.
 
 == Upgrades ==<br/>
 === Minion Damage ===<br/>
-* 4 SP: +10 minion damage
+* 4 SP: +10 minion damage<br/>
 === Minion Duration ===<br/>
-* 2 SP: +14 minion duration
+* 2 SP: +14 minion duration<br/>
 === Moonblade ===<br/>
-* 3 SP: The Seraph deals arcane damage in addition to fire and holy damage with its cleave attack.
+* 3 SP: The Seraph deals arcane damage in addition to fire and holy damage with its cleave attack.<br/>
 === Essence Aura ===<br/>
-* 5 SP: The Seraph increases the duration of all temporary allies within 5 tiles by 1 each turn.
+* 5 SP: The Seraph increases the duration of all temporary allies within 5 tiles by 1 each turn.<br/>
 === Heal Aura ===<br/>
-* 2 SP: The Seraph heals all your other minions allies within 5 tiles for 5 HP each turn.
+* 2 SP: The Seraph heals all your other minions allies within 5 tiles for 5 HP each turn.<br/>
 === Holy Fire Aura ===<br/>
-* 5 SP: The Seraph gains a damage aura, randomly dealing either [2_fire:fire] or [2_holy:holy] damage to enemies within 5 tiles each turn.
+* 5 SP: The Seraph gains a damage aura, randomly dealing either [2_fire:fire] or [2_holy:holy] damage to enemies within 5 tiles each turn.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Holy]]<br/>

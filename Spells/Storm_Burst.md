@@ -8,11 +8,11 @@ Units dealt lightning damage are stunned for 3 turns.
 
 == Upgrades ==<br/>
 === Duration ===<br/>
-* 3 SP: +2 duration
+* 3 SP: +2 duration<br/>
 === Cloud Nova ===<br/>
-* 2 SP: The nova leaves storm clouds and blizzards behind
+* 2 SP: The nova leaves storm clouds and blizzards behind<br/>
 === Radius ===<br/>
-* 3 SP: +2 radius
+* 3 SP: +2 radius<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Ice]]<br/>

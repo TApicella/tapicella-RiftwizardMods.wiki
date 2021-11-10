@@ -6,7 +6,7 @@ This effect lasts 20 turns.
 
 == Upgrades ==<br/>
 === Duration ===<br/>
-* 3 SP: +20 duration
+* 3 SP: +20 duration<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Enchantment]]<br/>

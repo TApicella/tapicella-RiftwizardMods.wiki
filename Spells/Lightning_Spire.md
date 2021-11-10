@@ -7,11 +7,11 @@ Each turn, the spire will create up to 2 arcs at other metallic units, dealing 6
 
 == Upgrades ==<br/>
 === Max Charges ===<br/>
-* 3 SP: +4 max charges
+* 3 SP: +4 max charges<br/>
 === Minion Damage ===<br/>
-* 3 SP: +4 minion damage
+* 3 SP: +4 minion damage<br/>
 === Num Targets ===<br/>
-* 2 SP: +2 num targets
+* 2 SP: +2 num targets<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Lightning]]<br/>

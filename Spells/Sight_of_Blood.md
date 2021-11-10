@@ -9,11 +9,11 @@ Berserk units are hostile to all other units, they will attack and be attacked b
 
 == Upgrades ==<br/>
 === Duration ===<br/>
-* 3 SP: +3 duration
+* 3 SP: +3 duration<br/>
 === Demon Frenzy ===<br/>
-* 2 SP: Demon units are also effected
+* 2 SP: Demon units are also effected<br/>
 === Blindcasting ===<br/>
-* 2 SP: Sight of Blood can be cast without line of sight
+* 2 SP: Sight of Blood can be cast without line of sight<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Nature]]<br/>

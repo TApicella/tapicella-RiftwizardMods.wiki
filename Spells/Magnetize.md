@@ -8,13 +8,13 @@ Lasts 5 turns.
 
 == Upgrades ==<br/>
 === Radius ===<br/>
-* 3 SP: +2 radius
+* 3 SP: +2 radius<br/>
 === Pull Distance ===<br/>
-* 3 SP: +1 pull strength
+* 3 SP: +1 pull strength<br/>
 === Duration ===<br/>
-* 3 SP: +10 duration
+* 3 SP: +10 duration<br/>
 === Universal Magnetism ===<br/>
-* 4 SP: Magnetize can target non [metallic] units
+* 4 SP: Magnetize can target non [metallic] units<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Lightning]]<br/>

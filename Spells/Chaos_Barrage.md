@@ -6,11 +6,11 @@ Each bolt randomly deals 9 fire, 9 lightning, or 9 physical damage.
 
 == Upgrades ==<br/>
 === Max Charges ===<br/>
-* 1 SP: +4 max charges
+* 1 SP: +4 max charges<br/>
 === Damage ===<br/>
-* 5 SP: +4 damage
+* 5 SP: +4 damage<br/>
 === Extra Bolts ===<br/>
-* 4 SP: +5 num targets
+* 4 SP: +5 num targets<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Chaos]]<br/>

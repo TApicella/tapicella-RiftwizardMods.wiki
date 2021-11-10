@@ -7,11 +7,11 @@ Cannot target arcane immune units.
 
 == Upgrades ==<br/>
 === Blindcasting ===<br/>
-* 2 SP: Aether Swap can be cast without line of sight
+* 2 SP: Aether Swap can be cast without line of sight<br/>
 === Range ===<br/>
-* 1 SP: +3 range
+* 1 SP: +3 range<br/>
 === Max Charges ===<br/>
-* 3 SP: +10 max charges
+* 3 SP: +10 max charges<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Arcane]]<br/>

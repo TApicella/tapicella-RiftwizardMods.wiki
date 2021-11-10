@@ -7,15 +7,15 @@ Earth elementals have a melee attack which deals 20 physical.The elemental vanis
 
 == Upgrades ==<br/>
 === Minion Damage ===<br/>
-* 3 SP: +15 minion damage
+* 3 SP: +15 minion damage<br/>
 === Minion Health ===<br/>
-* 3 SP: +80 minion health
+* 3 SP: +80 minion health<br/>
 === Earthquake Totem ===<br/>
-* 6 SP: Earthen Sentinel gains your Earthquake spell on a 3 turn cool down.
+* 6 SP: Earthen Sentinel gains your Earthquake spell on a 3 turn cool down.<br/>
 === Stinging Totem ===<br/>
-* 5 SP: Earthen Sentinel gains your Poison Sting spell.
+* 5 SP: Earthen Sentinel gains your Poison Sting spell.<br/>
 === Holy Totem ===<br/>
-* 7 SP: Earthen Sentinel gains your Heavenly Blast spell on a 2 turn cool down.
+* 7 SP: Earthen Sentinel gains your Heavenly Blast spell on a 2 turn cool down.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Nature]]<br/>

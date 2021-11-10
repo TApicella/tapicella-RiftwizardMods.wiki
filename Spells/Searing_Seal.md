@@ -9,9 +9,9 @@ Recasting the spell will expire the current seal and create a new one.
 
 == Upgrades ==<br/>
 === Max Charges ===<br/>
-* 2 SP: +6 max charges
+* 2 SP: +6 max charges<br/>
 === Duration ===<br/>
-* 1 SP: +6 duration
+* 1 SP: +6 duration<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Fire]]<br/>

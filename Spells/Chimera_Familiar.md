@@ -7,15 +7,15 @@ The chimera mimics your casts of fire or lightning or chaos sorcery spells if th
 
 == Upgrades ==<br/>
 === Minion Resists ===<br/>
-* 2 SP: +50 minion resists
+* 2 SP: +50 minion resists<br/>
 === Max Charges ===<br/>
-* 3 SP: +2 max charges
+* 3 SP: +2 max charges<br/>
 === Nature Mimicry ===<br/>
-* 1 SP: The Chimera will mimic nature sorcery spells as well
+* 1 SP: The Chimera will mimic nature sorcery spells as well<br/>
 === Dark Mimicry ===<br/>
-* 1 SP: The Chimera will mimic dark sorcery spells as well
+* 1 SP: The Chimera will mimic dark sorcery spells as well<br/>
 === Arcane Mimicry ===<br/>
-* 1 SP: The Chimera will mimic arcane sorcery spells as well
+* 1 SP: The Chimera will mimic arcane sorcery spells as well<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Chaos]]<br/>

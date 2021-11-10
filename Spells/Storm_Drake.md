@@ -8,14 +8,14 @@ Storm drakes have a melee attack which deals 8 physical damage.
 
 == Upgrades ==<br/>
 === Minion Health ===<br/>
-* 2 SP: +25 minion health
+* 2 SP: +25 minion health<br/>
 === Cloudform ===<br/>
-* 3 SP: Summoned Storm Drakes have 75% physical resist.
+* 3 SP: Summoned Storm Drakes have 75% physical resist.<br/>
 === Drake Swap ===<br/>
-* 2 SP: Whenever you target a summoned Storm Drake with a lightning spell, swap places with it.
+* 2 SP: Whenever you target a summoned Storm Drake with a lightning spell, swap places with it.<br/>
 === Dragon Mage ===<br/>
 * 5 SP: Summoned Storm Drakes can cast Lightning Bolt with a 3 turn cooldown.
-This Lightning Bolt gains all of your upgrades and bonuses.
+This Lightning Bolt gains all of your upgrades and bonuses.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Lightning]]<br/>

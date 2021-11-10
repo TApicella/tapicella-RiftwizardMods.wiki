@@ -8,12 +8,12 @@ Gold drakes have a melee attack which deals 8 physical damage
 
 == Upgrades ==<br/>
 === Minion Health ===<br/>
-* 2 SP: +25 minion health
+* 2 SP: +25 minion health<br/>
 === Breath Damage ===<br/>
-* 4 SP: +12 breath damage
+* 4 SP: +12 breath damage<br/>
 === Dragon Mage ===<br/>
 * 6 SP: Summoned Gold Drakes can cast Healing Light with a 15 turn cooldown.
-This Healing Light gains all of your upgrades and bonuses.
+This Healing Light gains all of your upgrades and bonuses.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Holy]]<br/>

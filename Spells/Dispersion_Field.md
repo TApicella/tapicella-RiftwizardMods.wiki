@@ -6,11 +6,11 @@ Lasts 7 turns.
 
 == Upgrades ==<br/>
 === Num Targets ===<br/>
-* 2 SP: +2 num targets
+* 2 SP: +2 num targets<br/>
 === Duration ===<br/>
-* 1 SP: +5 duration
+* 1 SP: +5 duration<br/>
 === Max Charges ===<br/>
-* 4 SP: +5 max charges
+* 4 SP: +5 max charges<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Enchantment]]<br/>

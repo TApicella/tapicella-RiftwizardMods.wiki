@@ -6,11 +6,11 @@ Deal fire damage in an 2 tile burst around each affected enemy equal to 1x the a
 
 == Upgrades ==<br/>
 === Radius ===<br/>
-* 3 SP: +1 radius
+* 3 SP: +1 radius<br/>
 === Max Charges ===<br/>
-* 2 SP: +9 max charges
+* 2 SP: +9 max charges<br/>
 === Multiplier ===<br/>
-* 4 SP: +1 multiplier
+* 4 SP: +1 multiplier<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Sorcery]]<br/>

@@ -6,11 +6,11 @@ Blind units have all their spell ranges reduced to 1.Deals 5 holy damage to affe
 
 == Upgrades ==<br/>
 === Damage ===<br/>
-* 4 SP: +9 damage
+* 4 SP: +9 damage<br/>
 === Duration ===<br/>
-* 2 SP: +4 duration
+* 2 SP: +4 duration<br/>
 === Dark Units ===<br/>
-* 2 SP: Dark units also take holy damage.
+* 2 SP: Dark units also take holy damage.<br/>
 
 [[Category:Spells]]<br/>
 [[Category:Holy]]<br/>

@@ -1,0 +1,18 @@
+{{Spell Template|image1=Blinding Light.png|schools=Holy<br/>Sorcery<br/>|range=0|charges=4|level=3}}
+
+
+Blind all units in line of sight of the caster for 4 turns.
+Blind units have all their spell ranges reduced to 1.Deals 5 holy damage to affected undead and demon units.
+
+== Upgrades ==
+=== Damage ===
+* 4 SP: +9 damage
+=== Duration ===
+* 2 SP: +4 duration
+=== Dark Units ===
+* 2 SP: Dark units also take holy damage.
+
+[[Category:Spells]]
+[[Category:Holy]]
+[[Category:Sorcery]]
+[[Category:Level 3]]

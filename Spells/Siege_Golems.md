@@ -1,0 +1,22 @@
+{{Spell Template|image1=Siege Golems.png|schools=Fire<br/>Conjuration<br/>Metallic<br/>|range=5|charges=3|level=4}}
+
+
+Summons a crew of 3 siege golems.
+The siege golems will assemble an inferno cannon, or operate one if it is within 3 tiles.
+The inferno cannon deals 30 fire damage to units in a 3 tile radius.
+The cannon will explode when destroyed, dealing 30 fire damage equal to one quarter its maximum hp to units in a 3 tile.
+
+
+== Upgrades ==
+=== Radius ===
+* 4 SP: +2 radius
+=== Num Summons ===
+* 3 SP: +3 num summons
+=== Minion Range ===
+* 2 SP: +7 minion range
+
+[[Category:Spells]]
+[[Category:Fire]]
+[[Category:Conjuration]]
+[[Category:Metallic]]
+[[Category:Level 4]]

@@ -1,0 +1,24 @@
+{{Spell Template|image1=Blue Lion.png|schools=Nature<br/>Holy<br/>Conjuration<br/>Arcane<br/>|range=5|charges=2|level=5}}
+
+
+Summon a blue lion.
+Blue lions have 28 HP, fly, have 50 arcane resist and 50 physical resist.
+Blue lions have a spell that grants 1 SH to themselves and allies in their line of sight, up to a maximum of 2 SH with a cooldown of 3 turns.
+Blue lions also have a melee attack which deals 7 physical damage.
+
+== Upgrades ==
+=== Shield Max ===
+* 4 SP: +2 shield max
+=== Shield Cooldown ===
+* 2 SP: +-1 shield cooldown
+=== Minion Damage ===
+* 2 SP: +9 minion damage
+=== Holy Bolt ===
+* 4 SP: The Blue Lion's melee attack is replaced by a range 6 holy bolt attack.
+
+[[Category:Spells]]
+[[Category:Nature]]
+[[Category:Holy]]
+[[Category:Conjuration]]
+[[Category:Arcane]]
+[[Category:Level 5]]

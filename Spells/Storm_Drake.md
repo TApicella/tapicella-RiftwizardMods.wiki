@@ -1,0 +1,24 @@
+{{Spell Template|image1=Storm Drake.png|schools=Lightning<br/>Conjuration<br/>Dragon<br/>|range=4|charges=2|level=4}}
+
+
+Summon a storm drake at target square.
+Storm drakes have 45 HP, fly, and have 100 lightning resist.
+Storm drakes have a breath weapon which creates storm clouds that deal 10 lightning damage.
+Storm drakes have a melee attack which deals 8 physical damage.
+
+== Upgrades ==
+=== Minion Health ===
+* 2 SP: +25 minion health
+=== Cloudform ===
+* 3 SP: Summoned Storm Drakes have 75% physical resist.
+=== Drake Swap ===
+* 2 SP: Whenever you target a summoned Storm Drake with a lightning spell, swap places with it.
+=== Dragon Mage ===
+* 5 SP: Summoned Storm Drakes can cast Lightning Bolt with a 3 turn cooldown.
+This Lightning Bolt gains all of your upgrades and bonuses.
+
+[[Category:Spells]]
+[[Category:Lightning]]
+[[Category:Conjuration]]
+[[Category:Dragon]]
+[[Category:Level 4]]

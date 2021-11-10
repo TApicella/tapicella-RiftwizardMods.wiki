@@ -1,0 +1,26 @@
+{{Spell Template|image1=Fae Court.png|schools=Nature<br/>Arcane<br/>Conjuration<br/>|range=0|charges=2|level=5}}
+
+
+Summons a group of 5 faeries near the caster.
+The faeries fly, and have 9 HP, 1 SH, 75 arcane resistance, and a passive blink.
+The faeries can heal allies for 5 HP, with a range of 4 tiles.
+The faeries have a 4 arcane damage attack, with a range of 4 tiles.
+The faeries vanish after 15 turns.
+
+== Upgrades ==
+=== Num Summons ===
+* 4 SP: +5 num summons
+=== Heal ===
+* 3 SP: +8 heal
+=== Shields ===
+* 2 SP: +1 shields
+=== Summon Queen ===
+* 7 SP: A fae queen is summoned as well
+=== Glass Faery ===
+* 9 SP: Summon glass faeries instead of normal ones.
+
+[[Category:Spells]]
+[[Category:Nature]]
+[[Category:Arcane]]
+[[Category:Conjuration]]
+[[Category:Level 5]]

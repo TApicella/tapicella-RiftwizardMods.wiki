@@ -1,0 +1,22 @@
+{{Spell Template|image1=Flame Gate.png|schools=Fire<br/>Enchantment<br/>Conjuration<br/>|range=0|charges=4|level=3}}
+
+
+Whenever you cast a fire spell, summon a fire elemental at the target of that spell.
+Fire elementals have 22 HP, 100 fire resist, 50 physical resist, and -50 ice resist.
+Fire elementals have an attack which deals 7 fire damage with a 4 tile range.
+Fire elementals vanish after 9 turns.
+This effect lasts until you fail to cast a fire spell.
+
+== Upgrades ==
+=== Minion Range ===
+* 2 SP: +2 minion range
+=== Minion Duration ===
+* 2 SP: +7 minion duration
+=== Minion Damage ===
+* 4 SP: +7 minion damage
+
+[[Category:Spells]]
+[[Category:Fire]]
+[[Category:Enchantment]]
+[[Category:Conjuration]]
+[[Category:Level 3]]

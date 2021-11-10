@@ -1,0 +1,16 @@
+{{Spell Template|image1=Wheel of Death.png|schools=Dark<br/>Sorcery<br/>|range=0|charges=5|level=4}}
+
+
+Deal 200 dark damage to a random enemy unit.
+
+== Upgrades ==
+=== Max Charges ===
+* 4 SP: +3 max charges
+=== Death Roulette ===
+* 7 SP: On kill, gain a Roulette stack for 10 turns.
+Wheel of death hits an additional enemy for each Roulette stack you have at cast time.
+
+[[Category:Spells]]
+[[Category:Dark]]
+[[Category:Sorcery]]
+[[Category:Level 4]]

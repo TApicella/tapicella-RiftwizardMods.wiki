@@ -12,8 +12,8 @@ Lasts 30 turns.
 === Damage ===<br/>
 * 2 SP: +7 damage<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Lightning\]\]<br/>
-\[\[Category:Enchantment\]\]<br/>
-\[\[Category:Eye\]\]<br/>
-\[\[Category:Level 3\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Lightning]]`<br/>
+`[[Category:Enchantment]]`<br/>
+`[[Category:Eye]]`<br/>
+`[[Category:Level 3]]`<br/>

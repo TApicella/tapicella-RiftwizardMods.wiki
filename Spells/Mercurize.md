@@ -21,9 +21,9 @@ The Geist has max HP equal to the cursed unit, and a trample attack dealing 10 p
 === Mercurial Vengeance ===<br/>
 * 5 SP: When a Quicksilver Geist is killed, its killer is affliected with Mercurize.<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Dark\]\]<br/>
-\[\[Category:Metallic\]\]<br/>
-\[\[Category:Enchantment\]\]<br/>
-\[\[Category:Conjuration\]\]<br/>
-\[\[Category:Level 2\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Dark]]`<br/>
+`[[Category:Metallic]]`<br/>
+`[[Category:Enchantment]]`<br/>
+`[[Category:Conjuration]]`<br/>
+`[[Category:Level 2]]`<br/>

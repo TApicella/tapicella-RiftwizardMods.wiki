@@ -14,8 +14,8 @@ The orb can be destroyed by fire damage.
 === Minion Damage ===<br/>
 * 3 SP: +5 minion damage<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Orb\]\]<br/>
-\[\[Category:Conjuration\]\]<br/>
-\[\[Category:Ice\]\]<br/>
-\[\[Category:Level 4\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Orb]]`<br/>
+`[[Category:Conjuration]]`<br/>
+`[[Category:Ice]]`<br/>
+`[[Category:Level 4]]`<br/>

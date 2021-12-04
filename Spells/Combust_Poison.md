@@ -12,8 +12,8 @@ Deal fire damage in an 2 tile burst around each affected enemy equal to 1x the a
 === Multiplier ===<br/>
 * 4 SP: +1 multiplier<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Fire\]\]<br/>
-\[\[Category:Nature\]\]<br/>
-\[\[Category:Level 3\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Fire]]`<br/>
+`[[Category:Nature]]`<br/>
+`[[Category:Level 3]]`<br/>

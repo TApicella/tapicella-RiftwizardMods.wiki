@@ -8,7 +8,7 @@ All other units except the caster lose half their current and maximum HP.
 === Max Charges ===<br/>
 * 2 SP: +1 max charges<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Dark\]\]<br/>
-\[\[Category:Word\]\]<br/>
-\[\[Category:Level 7\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Dark]]`<br/>
+`[[Category:Word]]`<br/>
+`[[Category:Level 7]]`<br/>

@@ -10,7 +10,7 @@ The attack deals 14 physical damage and inflicts 2 turns of stun.
 === Duration ===<br/>
 * 2 SP: +1 duration<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Nature\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Level 2\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Nature]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Level 2]]`<br/>

@@ -17,7 +17,7 @@ Deals 12 lightning damage in a beam.
 === Energy Bolt ===<br/>
 * 6 SP: Lightning bolt also deals fire and arcane damage<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Lightning\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Level 1\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Lightning]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Level 1]]`<br/>

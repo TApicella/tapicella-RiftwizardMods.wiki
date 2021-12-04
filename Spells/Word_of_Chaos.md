@@ -12,7 +12,7 @@ Each enemy construct loses all physical resist and takes 45 physical damage.
 === Damage ===<br/>
 * 2 SP: +20 damage<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Chaos\]\]<br/>
-\[\[Category:Word\]\]<br/>
-\[\[Category:Level 7\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Chaos]]`<br/>
+`[[Category:Word]]`<br/>
+`[[Category:Level 7]]`<br/>

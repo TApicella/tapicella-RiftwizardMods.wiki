@@ -13,8 +13,8 @@ Can only target living units.
 === Gluttony ===<br/>
 * 2 SP: If Devour Mind kills the target, the charge cost is refunded<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Arcane\]\]<br/>
-\[\[Category:Dark\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Level 3\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Arcane]]`<br/>
+`[[Category:Dark]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Level 3]]`<br/>

@@ -16,7 +16,7 @@ Mushbooms inflict 12 turns of poison on units in melee range when they die.
 === Glass Mushbooms ===<br/>
 * 6 SP: Summon glass mushbooms instead, which apply glassify instead of poison<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Conjuration\]\]<br/>
-\[\[Category:Nature\]\]<br/>
-\[\[Category:Level 2\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Conjuration]]`<br/>
+`[[Category:Nature]]`<br/>
+`[[Category:Level 2]]`<br/>

@@ -19,7 +19,7 @@ Deal 35 fire damage in a 6 tile burst around the caster.
 For each charge consumed, flame burst gets +1 radius and +1 damage.
 Slain enemies create additional explosions with half radius and damage.<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Fire\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Level 3\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Fire]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Level 3]]`<br/>

@@ -11,8 +11,8 @@ Fully heal all demon units.
 === Duration ===<br/>
 * 5 SP: +4 duration<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Word\]\]<br/>
-\[\[Category:Dark\]\]<br/>
-\[\[Category:Chaos\]\]<br/>
-\[\[Category:Level 7\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Word]]`<br/>
+`[[Category:Dark]]`<br/>
+`[[Category:Chaos]]`<br/>
+`[[Category:Level 7]]`<br/>

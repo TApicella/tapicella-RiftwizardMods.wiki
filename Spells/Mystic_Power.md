@@ -12,7 +12,7 @@ Lasts 8 turns.
 === Intensity ===<br/>
 * 4 SP: Mystic Power stacks in intensity instead of duration<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Enchantment\]\]<br/>
-\[\[Category:Arcane\]\]<br/>
-\[\[Category:Level 3\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Enchantment]]`<br/>
+`[[Category:Arcane]]`<br/>
+`[[Category:Level 3]]`<br/>

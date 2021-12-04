@@ -14,8 +14,8 @@ Each shard deals 12 physical damage.
 === Magnetized Shards ===<br/>
 * 7 SP: The shrapnel shards always target enemies if possible.<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Fire\]\]<br/>
-\[\[Category:Metallic\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Level 3\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Fire]]`<br/>
+`[[Category:Metallic]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Level 3]]`<br/>

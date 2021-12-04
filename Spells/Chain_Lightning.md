@@ -18,7 +18,7 @@ The bolt terminates when it cannot arc to any new targets.
 * 6 SP: Chain Lightning can arc to friendly targets.
 Friendly units hit by Chain Lightning gain 1 SH, up to a max of 3, instead of damaged.<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Lightning\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Level 2\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Lightning]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Level 2]]`<br/>

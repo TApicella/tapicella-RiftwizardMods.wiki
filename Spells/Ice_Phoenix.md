@@ -12,8 +12,8 @@ When the phoenix dies, it explodes in a 6 tile burst, dealing 25 ice damage to e
 === Minion Damage ===<br/>
 * 2 SP: +9 minion damage<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Conjuration\]\]<br/>
-\[\[Category:Ice\]\]<br/>
-\[\[Category:Holy\]\]<br/>
-\[\[Category:Level 5\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Conjuration]]`<br/>
+`[[Category:Ice]]`<br/>
+`[[Category:Holy]]`<br/>
+`[[Category:Level 5]]`<br/>

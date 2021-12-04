@@ -14,8 +14,8 @@ Lasts 20 turns.
 === Lycanthropy ===<br/>
 * 5 SP: When Eye of Rage targets a [living] unit with 25 or less HP, that unit is instantly killed and raised as friendly Werewolf.  That Werewolf is berserked for 14 turns.<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Nature\]\]<br/>
-\[\[Category:Enchantment\]\]<br/>
-\[\[Category:Eye\]\]<br/>
-\[\[Category:Level 3\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Nature]]`<br/>
+`[[Category:Enchantment]]`<br/>
+`[[Category:Eye]]`<br/>
+`[[Category:Level 3]]`<br/>

@@ -10,8 +10,8 @@ Lasts 25 turns.
 === Max Charges ===<br/>
 * 2 SP: +1 max charges<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Dragon\]\]<br/>
-\[\[Category:Nature\]\]<br/>
-\[\[Category:Enchantment\]\]<br/>
-\[\[Category:Level 6\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Dragon]]`<br/>
+`[[Category:Nature]]`<br/>
+`[[Category:Enchantment]]`<br/>
+`[[Category:Level 6]]`<br/>

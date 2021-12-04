@@ -11,7 +11,7 @@ Heal all allies in line of sight for 25 health.
 === Shielding Light ===<br/>
 * 2 SP: Allies in line of sight gain 1 shield<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Holy\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Level 2\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Holy]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Level 2]]`<br/>

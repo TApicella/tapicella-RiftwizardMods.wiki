@@ -19,8 +19,8 @@ Lasts 30 turns.
 === Fever Dream ===<br/>
 * 5 SP: Upon ending, temporarily summon Fire Lizards, Fire Spirits, and Flame Rifts based on the total damage dealt by the spell.<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Enchantment\]\]<br/>
-\[\[Category:Dark\]\]<br/>
-\[\[Category:Arcane\]\]<br/>
-\[\[Category:Level 3\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Enchantment]]`<br/>
+`[[Category:Dark]]`<br/>
+`[[Category:Arcane]]`<br/>
+`[[Category:Level 3]]`<br/>

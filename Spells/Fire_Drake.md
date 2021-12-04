@@ -15,8 +15,8 @@ Fire Drakes have a melee attack which deals 8 physical damage.
 * 6 SP: Summoned Fire Drakes can cast Fireball with a 3 turn cooldown.
 This Fireball gains all of your upgrades and bonuses.<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Fire\]\]<br/>
-\[\[Category:Conjuration\]\]<br/>
-\[\[Category:Dragon\]\]<br/>
-\[\[Category:Level 4\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Fire]]`<br/>
+`[[Category:Conjuration]]`<br/>
+`[[Category:Dragon]]`<br/>
+`[[Category:Level 4]]`<br/>

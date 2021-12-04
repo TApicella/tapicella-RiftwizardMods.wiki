@@ -15,7 +15,7 @@ Berserk units are hostile to all other units, they will attack and be attacked b
 === Blindcasting ===<br/>
 * 2 SP: Sight of Blood can be cast without line of sight<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Nature\]\]<br/>
-\[\[Category:Enchantment\]\]<br/>
-\[\[Category:Level 4\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Nature]]`<br/>
+`[[Category:Enchantment]]`<br/>
+`[[Category:Level 4]]`<br/>

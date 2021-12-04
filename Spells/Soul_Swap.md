@@ -9,8 +9,8 @@ Swap places with a friendly undead unit.
 === Max Charges ===<br/>
 * 2 SP: +9 max charges<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Dark\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Translocation\]\]<br/>
-\[\[Category:Level 2\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Dark]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Translocation]]`<br/>
+`[[Category:Level 2]]`<br/>

@@ -21,7 +21,7 @@ The wolf has a melee attack which deals 5 physical damage.
 === Wolf Pack ===<br/>
 * 8 SP: Each cast of wolf consumes 2 charges and summons 4 wolves.<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Nature\]\]<br/>
-\[\[Category:Conjuration\]\]<br/>
-\[\[Category:Level 1\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Nature]]`<br/>
+`[[Category:Conjuration]]`<br/>
+`[[Category:Level 1]]`<br/>

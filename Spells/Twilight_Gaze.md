@@ -12,8 +12,8 @@ Lasts 10 turns.
 === Arcane Gaze ===<br/>
 * 3 SP: Twilight Gaze also reduces [arcane] resist.<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Holy\]\]<br/>
-\[\[Category:Dark\]\]<br/>
-\[\[Category:Enchantment\]\]<br/>
-\[\[Category:Level 6\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Holy]]`<br/>
+`[[Category:Dark]]`<br/>
+`[[Category:Enchantment]]`<br/>
+`[[Category:Level 6]]`<br/>

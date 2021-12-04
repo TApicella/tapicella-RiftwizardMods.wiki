@@ -15,8 +15,8 @@ The cannon will explode when destroyed, dealing 30 fire damage equal to one quar
 === Minion Range ===<br/>
 * 2 SP: +7 minion range<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Fire\]\]<br/>
-\[\[Category:Conjuration\]\]<br/>
-\[\[Category:Metallic\]\]<br/>
-\[\[Category:Level 4\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Fire]]`<br/>
+`[[Category:Conjuration]]`<br/>
+`[[Category:Metallic]]`<br/>
+`[[Category:Level 4]]`<br/>

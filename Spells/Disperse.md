@@ -10,8 +10,8 @@ The caster is unaffected.
 === Max Charges ===<br/>
 * 2 SP: +10 max charges<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Arcane\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Translocation\]\]<br/>
-\[\[Category:Level 2\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Arcane]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Translocation]]`<br/>
+`[[Category:Level 2]]`<br/>

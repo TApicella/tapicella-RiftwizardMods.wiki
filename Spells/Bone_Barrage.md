@@ -10,7 +10,7 @@ Each affected ally deals that much physical damage to the target.
 === Cursed Bones ===<br/>
 * 5 SP: Bone Barrage also deals dark damage<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Dark\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Level 4\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Dark]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Level 4]]`<br/>

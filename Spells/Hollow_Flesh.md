@@ -16,7 +16,7 @@ Affected units cannot be healed.
 === Fire Vulnerability ===<br/>
 * 2 SP: +50 fire vulnerability<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Dark\]\]<br/>
-\[\[Category:Enchantment\]\]<br/>
-\[\[Category:Level 2\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Dark]]`<br/>
+`[[Category:Enchantment]]`<br/>
+`[[Category:Level 2]]`<br/>

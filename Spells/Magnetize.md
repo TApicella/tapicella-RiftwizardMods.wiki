@@ -16,8 +16,8 @@ Lasts 5 turns.
 === Universal Magnetism ===<br/>
 * 4 SP: Magnetize can target non [metallic] units<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Lightning\]\]<br/>
-\[\[Category:Metallic\]\]<br/>
-\[\[Category:Enchantment\]\]<br/>
-\[\[Category:Level 2\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Lightning]]`<br/>
+`[[Category:Metallic]]`<br/>
+`[[Category:Enchantment]]`<br/>
+`[[Category:Level 2]]`<br/>

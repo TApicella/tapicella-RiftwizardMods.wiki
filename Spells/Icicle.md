@@ -12,7 +12,7 @@ Then, deal 6 ice to the target and a 1 tile area around it.
 === Damage ===<br/>
 * 3 SP: +9 damage<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Ice\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Level 1\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Ice]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Level 1]]`<br/>

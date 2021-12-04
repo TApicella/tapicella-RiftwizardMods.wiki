@@ -12,8 +12,8 @@ Deals 27 holy damage to dark and arcane units within a 1 tile away from the proj
 === Max Charges ===<br/>
 * 3 SP: +12 max charges<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Holy\]\]<br/>
-\[\[Category:Metallic\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Level 3\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Holy]]`<br/>
+`[[Category:Metallic]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Level 3]]`<br/>

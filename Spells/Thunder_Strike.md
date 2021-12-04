@@ -16,7 +16,7 @@ Stun all enemies in a 2 tile burst around the target.
 === Heaven Strike ===<br/>
 * 4 SP: Thunder Strike also deals holy damage<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Lightning\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Level 2\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Lightning]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Level 2]]`<br/>

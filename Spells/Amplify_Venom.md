@@ -13,7 +13,7 @@ All poisoned enemies lose 100 poison resist for 10 turns.
 === Spread Poison ===<br/>
 * 2 SP: Amplify Poison spreads poison to nearby enemies (radius 2)<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Enchantment\]\]<br/>
-\[\[Category:Nature\]\]<br/>
-\[\[Category:Level 3\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Enchantment]]`<br/>
+`[[Category:Nature]]`<br/>
+`[[Category:Level 3]]`<br/>

@@ -12,8 +12,8 @@ Stun demon and undead units in the affected area.
 === Radius ===<br/>
 * 2 SP: +2 radius<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Fire\]\]<br/>
-\[\[Category:Holy\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Level 3\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Fire]]`<br/>
+`[[Category:Holy]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Level 3]]`<br/>

@@ -19,8 +19,8 @@ Each turn, the spire will zap up to 4 enemy units up to 4 tiles away, dealing 6 
 === Resistance Penetration ===<br/>
 * 5 SP: Zapped units permenantly lose 10 [lightning] resistance.<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Lightning\]\]<br/>
-\[\[Category:Metallic\]\]<br/>
-\[\[Category:Conjuration\]\]<br/>
-\[\[Category:Level 3\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Lightning]]`<br/>
+`[[Category:Metallic]]`<br/>
+`[[Category:Conjuration]]`<br/>
+`[[Category:Level 3]]`<br/>

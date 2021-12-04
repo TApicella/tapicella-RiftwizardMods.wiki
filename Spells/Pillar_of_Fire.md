@@ -14,8 +14,8 @@ Deal double damage to the center tile.
 === Channeling ===<br/>
 * 3 SP: Pillar of Flame becomes a channeled spell<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Fire\]\]<br/>
-\[\[Category:Holy\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Level 5\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Fire]]`<br/>
+`[[Category:Holy]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Level 5]]`<br/>

@@ -16,7 +16,7 @@ The maw vanishes after 15 turns.
 === Range ===<br/>
 * 1 SP: +4 range<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Arcane\]\]<br/>
-\[\[Category:Conjuration\]\]<br/>
-\[\[Category:Level 2\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Arcane]]`<br/>
+`[[Category:Conjuration]]`<br/>
+`[[Category:Level 2]]`<br/>

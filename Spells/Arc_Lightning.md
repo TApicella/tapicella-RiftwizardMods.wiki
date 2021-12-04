@@ -12,7 +12,7 @@ Each arc deals 16 lightning damage to units in a beam.
 === Echo Flash ===<br/>
 * 5 SP: Secondary flashes dealing half damage and stunning for half duration are triggered at each initial arc target.<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Lightning\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Level 4\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Lightning]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Level 4]]`<br/>

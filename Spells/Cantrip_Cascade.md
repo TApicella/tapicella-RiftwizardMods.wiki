@@ -9,7 +9,7 @@ Cast each of your level 1 sorcery spells on each enemy in a cone.
 === Range ===<br/>
 * 3 SP: +3 range<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Arcane\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Level 5\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Arcane]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Level 5]]`<br/>

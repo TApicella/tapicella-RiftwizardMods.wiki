@@ -12,8 +12,8 @@ Lasts 7 turns.
 === Max Charges ===<br/>
 * 4 SP: +5 max charges<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Enchantment\]\]<br/>
-\[\[Category:Arcane\]\]<br/>
-\[\[Category:Translocation\]\]<br/>
-\[\[Category:Level 4\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Enchantment]]`<br/>
+`[[Category:Arcane]]`<br/>
+`[[Category:Translocation]]`<br/>
+`[[Category:Level 4]]`<br/>

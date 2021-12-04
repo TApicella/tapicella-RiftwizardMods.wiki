@@ -13,8 +13,8 @@ Can hit up to 3 targets.
 === Infinite Cascades ===<br/>
 * 4 SP: There is no limit to the number of targets Death Shock can cascade to<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Dark\]\]<br/>
-\[\[Category:Lightning\]\]<br/>
-\[\[Category:Level 4\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Dark]]`<br/>
+`[[Category:Lightning]]`<br/>
+`[[Category:Level 4]]`<br/>

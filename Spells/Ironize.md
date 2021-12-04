@@ -12,8 +12,8 @@ Lasts 10 turns.
 === Arcane Insulation ===<br/>
 * 2 SP: +1 resist arcane<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Enchantment\]\]<br/>
-\[\[Category:Conjuration\]\]<br/>
-\[\[Category:Metallic\]\]<br/>
-\[\[Category:Level 3\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Enchantment]]`<br/>
+`[[Category:Conjuration]]`<br/>
+`[[Category:Metallic]]`<br/>
+`[[Category:Level 3]]`<br/>

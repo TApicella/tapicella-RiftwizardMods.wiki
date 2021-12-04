@@ -13,7 +13,7 @@ Giant spiders and the spider queen have melee attacks which deal 2 physical phys
 === Steel Queen ===<br/>
 * 3 SP: Summon a steel spider queen instead.<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Nature\]\]<br/>
-\[\[Category:Conjuration\]\]<br/>
-\[\[Category:Level 5\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Nature]]`<br/>
+`[[Category:Conjuration]]`<br/>
+`[[Category:Level 5]]`<br/>

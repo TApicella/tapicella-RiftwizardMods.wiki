@@ -11,7 +11,7 @@ Target enemy unit with 40 HP or lower becomes your minion.
 === Brute Force ===<br/>
 * 4 SP: Dominate targets based on current hp instead of maximum hp.<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Arcane\]\]<br/>
-\[\[Category:Enchantment\]\]<br/>
-\[\[Category:Level 3\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Arcane]]`<br/>
+`[[Category:Enchantment]]`<br/>
+`[[Category:Level 3]]`<br/>

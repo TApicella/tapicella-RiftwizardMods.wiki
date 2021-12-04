@@ -15,7 +15,7 @@ The caster takes 40 holy damage whenever a knight dies.
 === Max Charges ===<br/>
 * 3 SP: +1 max charges<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Conjuration\]\]<br/>
-\[\[Category:Holy\]\]<br/>
-\[\[Category:Level 7\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Conjuration]]`<br/>
+`[[Category:Holy]]`<br/>
+`[[Category:Level 7]]`<br/>

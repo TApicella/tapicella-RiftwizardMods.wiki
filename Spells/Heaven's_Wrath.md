@@ -12,8 +12,8 @@ Does not target friendly units or gates.
 === Stun Duration ===<br/>
 * 3 SP: +3 stun duration<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Holy\]\]<br/>
-\[\[Category:Lightning\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Level 6\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Holy]]`<br/>
+`[[Category:Lightning]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Level 6]]`<br/>

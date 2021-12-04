@@ -17,8 +17,8 @@ Lasts 5 turns
 === Duration ===<br/>
 * 1 SP: +3 duration<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Enchantment\]\]<br/>
-\[\[Category:Lightning\]\]<br/>
-\[\[Category:Arcane\]\]<br/>
-\[\[Category:Level 4\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Enchantment]]`<br/>
+`[[Category:Lightning]]`<br/>
+`[[Category:Arcane]]`<br/>
+`[[Category:Level 4]]`<br/>

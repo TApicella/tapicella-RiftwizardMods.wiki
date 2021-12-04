@@ -18,8 +18,8 @@ The idol vanishes after 15 turns.
 === Minion Duration ===<br/>
 * 1 SP: +15 minion duration<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Holy\]\]<br/>
-\[\[Category:Lightning\]\]<br/>
-\[\[Category:Conjuration\]\]<br/>
-\[\[Category:Level 5\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Holy]]`<br/>
+`[[Category:Lightning]]`<br/>
+`[[Category:Conjuration]]`<br/>
+`[[Category:Level 5]]`<br/>

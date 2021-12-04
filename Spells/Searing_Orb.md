@@ -13,8 +13,8 @@ The orb can be destroyed by ice damage.
 === Matter Melting ===<br/>
 * 4 SP: Searing Orb can melt and be cast through walls<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Fire\]\]<br/>
-\[\[Category:Orb\]\]<br/>
-\[\[Category:Conjuration\]\]<br/>
-\[\[Category:Level 6\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Fire]]`<br/>
+`[[Category:Orb]]`<br/>
+`[[Category:Conjuration]]`<br/>
+`[[Category:Level 6]]`<br/>

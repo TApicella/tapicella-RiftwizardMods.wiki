@@ -11,7 +11,7 @@ Each turn for 8 turns, all allied units in a 10 tile radius are healed for 4 HP.
 === Global ===<br/>
 * 4 SP: The aura heals all allies on the level<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Enchantment\]\]<br/>
-\[\[Category:Nature\]\]<br/>
-\[\[Category:Level 2\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Enchantment]]`<br/>
+`[[Category:Nature]]`<br/>
+`[[Category:Level 2]]`<br/>

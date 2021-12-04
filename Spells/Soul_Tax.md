@@ -12,8 +12,8 @@ Heal the caster for the total amount of damage dealt.
 === Arcane Taxation ===<br/>
 * 2 SP: Soul tax deals an additional third of the target's remaining HP as arcane damage.<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Dark\]\]<br/>
-\[\[Category:Holy\]\]<br/>
-\[\[Category:Level 5\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Dark]]`<br/>
+`[[Category:Holy]]`<br/>
+`[[Category:Level 5]]`<br/>

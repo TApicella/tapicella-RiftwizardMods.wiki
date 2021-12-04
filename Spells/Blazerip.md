@@ -10,8 +10,8 @@ Melts walls in the affected area.
 === Radius ===<br/>
 * 2 SP: +2 radius<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Arcane\]\]<br/>
-\[\[Category:Fire\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Level 2\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Arcane]]`<br/>
+`[[Category:Fire]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Level 2]]`<br/>

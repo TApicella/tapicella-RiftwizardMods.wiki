@@ -21,7 +21,7 @@ The bear has a melee attack which deals 10 physical damage.
 === Blood Bear ===<br/>
 * 5 SP: Summons a blood bear instead of a giant bear.  Blood bears are resistant to dark damage, and deal increasing damage with each attack.<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Nature\]\]<br/>
-\[\[Category:Conjuration\]\]<br/>
-\[\[Category:Level 3\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Nature]]`<br/>
+`[[Category:Conjuration]]`<br/>
+`[[Category:Level 3]]`<br/>

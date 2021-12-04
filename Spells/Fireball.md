@@ -20,7 +20,7 @@ Deals 9 fire damage to units in a 2 tile burst.
 * 5 SP: Fireball randomly deals [poison], [dark], or [fire] damage.  If a unit is resistant to one or more of these damage types, fireball deals the damage type that unit is least resistant to.
 Fireball blinds for 1 turn.<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Fire\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Level 1\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Fire]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Level 1]]`<br/>

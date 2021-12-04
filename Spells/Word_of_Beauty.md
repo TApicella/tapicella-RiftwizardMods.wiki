@@ -11,8 +11,8 @@ Stun all arcane units for 7 turns.
 === Damage ===<br/>
 * 1 SP: +17 damage<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Holy\]\]<br/>
-\[\[Category:Lightning\]\]<br/>
-\[\[Category:Word\]\]<br/>
-\[\[Category:Level 7\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Holy]]`<br/>
+`[[Category:Lightning]]`<br/>
+`[[Category:Word]]`<br/>
+`[[Category:Level 7]]`<br/>

@@ -16,7 +16,7 @@ The angels vanish after 10 turns.
 === Heal ===<br/>
 * 3 SP: +2 heal<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Holy\]\]<br/>
-\[\[Category:Conjuration\]\]<br/>
-\[\[Category:Level 3\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Holy]]`<br/>
+`[[Category:Conjuration]]`<br/>
+`[[Category:Level 3]]`<br/>

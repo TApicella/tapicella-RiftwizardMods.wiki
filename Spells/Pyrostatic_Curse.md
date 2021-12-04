@@ -13,8 +13,8 @@ Whenever a cursed target takes fire damage, 2 random enemy units in line of sigh
 === Linear Conductance ===<br/>
 * 5 SP: Redealt lightning damage is dealt along a beam instead of just to one target.<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Fire\]\]<br/>
-\[\[Category:Lightning\]\]<br/>
-\[\[Category:Enchantment\]\]<br/>
-\[\[Category:Level 5\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Fire]]`<br/>
+`[[Category:Lightning]]`<br/>
+`[[Category:Enchantment]]`<br/>
+`[[Category:Level 5]]`<br/>

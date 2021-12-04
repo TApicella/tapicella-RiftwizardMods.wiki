@@ -13,7 +13,7 @@ Recasting the spell will expire the current seal and create a new one.
 === Duration ===<br/>
 * 1 SP: +6 duration<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Fire\]\]<br/>
-\[\[Category:Enchantment\]\]<br/>
-\[\[Category:Level 4\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Fire]]`<br/>
+`[[Category:Enchantment]]`<br/>
+`[[Category:Level 4]]`<br/>

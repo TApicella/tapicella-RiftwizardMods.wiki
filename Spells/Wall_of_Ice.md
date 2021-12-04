@@ -14,7 +14,7 @@ The elementals vanish after 15 turns.
 === Minion Damage ===<br/>
 * 3 SP: +5 minion damage<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Conjuration\]\]<br/>
-\[\[Category:Ice\]\]<br/>
-\[\[Category:Level 4\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Conjuration]]`<br/>
+`[[Category:Ice]]`<br/>
+`[[Category:Level 4]]`<br/>

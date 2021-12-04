@@ -15,8 +15,8 @@ Teleport to target tile
 === Dark Blink ===<br/>
 * 4 SP: Blink deals dark damage in a 3 tile burst upon arrival.  The damage is equal to twice the distance travelled, rounded up.<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Arcane\]\]<br/>
-\[\[Category:Sorcery\]\]<br/>
-\[\[Category:Translocation\]\]<br/>
-\[\[Category:Level 3\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Arcane]]`<br/>
+`[[Category:Sorcery]]`<br/>
+`[[Category:Translocation]]`<br/>
+`[[Category:Level 3]]`<br/>

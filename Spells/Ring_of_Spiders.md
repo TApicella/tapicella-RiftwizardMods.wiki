@@ -16,7 +16,7 @@ Poisoned units take 1 poison damage each turn.Stunned units cannot act.
 === Aether Spiders ===<br/>
 * 6 SP: +1 aether spiders<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Nature\]\]<br/>
-\[\[Category:Conjuration\]\]<br/>
-\[\[Category:Level 5\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Nature]]`<br/>
+`[[Category:Conjuration]]`<br/>
+`[[Category:Level 5]]`<br/>

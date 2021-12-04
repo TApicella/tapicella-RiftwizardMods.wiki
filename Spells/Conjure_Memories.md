@@ -9,7 +9,7 @@ Regain a charge of each of your conjuration spells
 === Max Charges ===<br/>
 * 2 SP: +1 max charges<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Arcane\]\]<br/>
-\[\[Category:Conjuration\]\]<br/>
-\[\[Category:Level 4\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Arcane]]`<br/>
+`[[Category:Conjuration]]`<br/>
+`[[Category:Level 4]]`<br/>

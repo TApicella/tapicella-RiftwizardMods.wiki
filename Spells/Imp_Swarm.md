@@ -23,8 +23,8 @@ The imps each last 11 turns, and this effect lasts 5 turns.
 === Mega Swarm ===<br/>
 * 7 SP: Imp swarm summons giant imps instead of normal sized ones<br/>
 
-\[\[Category:Spells\]\]<br/>
-\[\[Category:Enchantment\]\]<br/>
-\[\[Category:Conjuration\]\]<br/>
-\[\[Category:Chaos\]\]<br/>
-\[\[Category:Level 6\]\]<br/>
+`[[Category:Spells]]`<br/>
+`[[Category:Enchantment]]`<br/>
+`[[Category:Conjuration]]`<br/>
+`[[Category:Chaos]]`<br/>
+`[[Category:Level 6]]`<br/>

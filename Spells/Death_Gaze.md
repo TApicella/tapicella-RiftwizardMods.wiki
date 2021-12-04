@@ -11,7 +11,7 @@ Each allied unit deals 4 dark damage to a random enemy in its line of sight.
 === Vampiric Gaze ===<br/>
 * 4 SP: Each allied unit heals for 100% of the damage it causes<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Dark]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Level 4]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Dark\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Level 4\]\]<br/>

@@ -13,7 +13,7 @@ After 4 turns, deal 160 dark damage to target unit.
 === Spreading Curse ===<br/>
 * 2 SP: When Sealed Fate's duration expires, it jumps to a random enemy in line of sight.<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Enchantment]]<br/>
-[[Category:Dark]]<br/>
-[[Category:Level 3]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Enchantment\]\]<br/>
+\[\[Category:Dark\]\]<br/>
+\[\[Category:Level 3\]\]<br/>

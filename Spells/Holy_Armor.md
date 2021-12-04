@@ -13,7 +13,7 @@ Lasts 9 turns.
 === Resist ===<br/>
 * 1 SP: +25 resist<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Holy]]<br/>
-[[Category:Enchantment]]<br/>
-[[Category:Level 3]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Holy\]\]<br/>
+\[\[Category:Enchantment\]\]<br/>
+\[\[Category:Level 3\]\]<br/>

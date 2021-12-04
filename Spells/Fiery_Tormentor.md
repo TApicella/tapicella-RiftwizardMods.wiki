@@ -19,8 +19,8 @@ The tormentor vanishes after 50 turns.
 === Ghostfire Tormentor ===<br/>
 * 3 SP: Summons a ghostfire tormentor instead.<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Dark]]<br/>
-[[Category:Fire]]<br/>
-[[Category:Conjuration]]<br/>
-[[Category:Level 4]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Dark\]\]<br/>
+\[\[Category:Fire\]\]<br/>
+\[\[Category:Conjuration\]\]<br/>
+\[\[Category:Level 4\]\]<br/>

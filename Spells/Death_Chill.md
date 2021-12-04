@@ -13,8 +13,8 @@ Frozen units cannot act. Frozen units unfreeze upon taking fire or physical dama
 === Duration ===<br/>
 * 3 SP: +4 duration<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Enchantment]]<br/>
-[[Category:Dark]]<br/>
-[[Category:Ice]]<br/>
-[[Category:Level 3]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Enchantment\]\]<br/>
+\[\[Category:Dark\]\]<br/>
+\[\[Category:Ice\]\]<br/>
+\[\[Category:Level 3\]\]<br/>

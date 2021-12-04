@@ -17,7 +17,7 @@ The chimera mimics your casts of fire or lightning or chaos sorcery spells if th
 === Arcane Mimicry ===<br/>
 * 1 SP: The Chimera will mimic arcane sorcery spells as well<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Chaos]]<br/>
-[[Category:Conjuration]]<br/>
-[[Category:Level 4]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Chaos\]\]<br/>
+\[\[Category:Conjuration\]\]<br/>
+\[\[Category:Level 4\]\]<br/>

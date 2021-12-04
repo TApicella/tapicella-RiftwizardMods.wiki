@@ -19,7 +19,7 @@ Deal 7 holy damage to enemies and heal allies for 7 hp along a beam and in a 1 t
 === Echo Heal ===<br/>
 * 4 SP: Affected ally units are re-healed for half the initial amount each turn for 5 turns.<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Holy]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Level 2]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Holy\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Level 2\]\]<br/>

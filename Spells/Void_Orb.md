@@ -16,8 +16,8 @@ The orb can be destroyed by arcane damage.
 === Void Walk ===<br/>
 * 2 SP: Targeting an existing void orb with another detonates it, and then teleports you to that location.<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Arcane]]<br/>
-[[Category:Orb]]<br/>
-[[Category:Conjuration]]<br/>
-[[Category:Level 3]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Arcane\]\]<br/>
+\[\[Category:Orb\]\]<br/>
+\[\[Category:Conjuration\]\]<br/>
+\[\[Category:Level 3\]\]<br/>

@@ -22,8 +22,8 @@ This spell can be channeled for up to 15 turns.
 === Serpent Plague ===<br/>
 * 2 SP: Plague of Filth has a 50% chance of summoning a snake instead of a fly swarm or frog.  Snakes have 3/4 the health of toads, deal 1 more damage.  Snakes apply 5 stacks of poison on hit.<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Nature]]<br/>
-[[Category:Dark]]<br/>
-[[Category:Conjuration]]<br/>
-[[Category:Level 3]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Nature\]\]<br/>
+\[\[Category:Dark\]\]<br/>
+\[\[Category:Conjuration\]\]<br/>
+\[\[Category:Level 3\]\]<br/>

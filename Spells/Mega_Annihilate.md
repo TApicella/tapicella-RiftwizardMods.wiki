@@ -13,7 +13,7 @@ Deals 99 fire damage, 99 lightning damage, and 99 physical damage to the target.
 === Damage ===<br/>
 * 4 SP: +99 damage<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Chaos]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Level 5]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Chaos\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Level 5\]\]<br/>

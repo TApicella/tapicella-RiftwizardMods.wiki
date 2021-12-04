@@ -14,7 +14,7 @@ Lasts 8 turns.
 === Vision Aura ===<br/>
 * 5 SP: Mystic vision affects all allied units<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Enchantment]]<br/>
-[[Category:Arcane]]<br/>
-[[Category:Level 3]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Enchantment\]\]<br/>
+\[\[Category:Arcane\]\]<br/>
+\[\[Category:Level 3\]\]<br/>

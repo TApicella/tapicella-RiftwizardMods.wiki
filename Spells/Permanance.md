@@ -8,6 +8,6 @@ This effect lasts 20 turns.
 === Duration ===<br/>
 * 3 SP: +20 duration<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Enchantment]]<br/>
-[[Category:Level 4]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Enchantment\]\]<br/>
+\[\[Category:Level 4\]\]<br/>

@@ -10,7 +10,7 @@ This effect ends the first turn that you fail to cast a lightning spell.
 === Max Charges ===<br/>
 * 2 SP: +3 max charges<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Lightning]]<br/>
-[[Category:Enchantment]]<br/>
-[[Category:Level 4]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Lightning\]\]<br/>
+\[\[Category:Enchantment\]\]<br/>
+\[\[Category:Level 4\]\]<br/>

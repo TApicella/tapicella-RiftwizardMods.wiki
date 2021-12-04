@@ -17,8 +17,8 @@ This Magic Missile gains all of your upgrades and bonuses.<br/>
 === Essence Drake ===<br/>
 * 4 SP: Whenever a summoned Void Drake kills an enemy unit, a random temporary ally gains +4 turns to its duration.<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Arcane]]<br/>
-[[Category:Conjuration]]<br/>
-[[Category:Dragon]]<br/>
-[[Category:Level 4]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Arcane\]\]<br/>
+\[\[Category:Conjuration\]\]<br/>
+\[\[Category:Dragon\]\]<br/>
+\[\[Category:Level 4\]\]<br/>

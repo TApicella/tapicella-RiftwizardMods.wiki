@@ -12,7 +12,7 @@ Each bolt randomly deals 9 fire, 9 lightning, or 9 physical damage.
 === Extra Bolts ===<br/>
 * 4 SP: +5 num targets<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Chaos]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Level 2]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Chaos\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Level 2\]\]<br/>

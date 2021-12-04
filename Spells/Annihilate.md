@@ -13,7 +13,7 @@ Deals 16 fire damage, 16 lightning damage, and 16 physical damage to the target.
 === Max Charges ===<br/>
 * 2 SP: +4 max charges<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Chaos]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Level 2]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Chaos\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Level 2\]\]<br/>

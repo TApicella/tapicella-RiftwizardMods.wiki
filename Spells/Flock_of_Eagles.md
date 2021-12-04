@@ -15,8 +15,8 @@ Eagles have a melee attack which deals 6 physical damage.
 === Thunderbirds ===<br/>
 * 4 SP: Summon thunderbirds instead of eagles.  Thunderbirds deal and resist [lightning] damage.<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Conjuration]]<br/>
-[[Category:Nature]]<br/>
-[[Category:Holy]]<br/>
-[[Category:Level 5]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Conjuration\]\]<br/>
+\[\[Category:Nature\]\]<br/>
+\[\[Category:Holy\]\]<br/>
+\[\[Category:Level 5\]\]<br/>

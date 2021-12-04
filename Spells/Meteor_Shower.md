@@ -16,7 +16,7 @@ This spell can be channeled for up to 5 turns.  The effect is repeated each turn
 === Max Channel ===<br/>
 * 2 SP: +5 max channel<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Fire]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Level 7]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Fire\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Level 7\]\]<br/>

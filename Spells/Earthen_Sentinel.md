@@ -17,7 +17,7 @@ Earth elementals have a melee attack which deals 20 physical.The elemental vanis
 === Holy Totem ===<br/>
 * 7 SP: Earthen Sentinel gains your Heavenly Blast spell on a 2 turn cool down.<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Nature]]<br/>
-[[Category:Conjuration]]<br/>
-[[Category:Level 3]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Nature\]\]<br/>
+\[\[Category:Conjuration\]\]<br/>
+\[\[Category:Level 3\]\]<br/>

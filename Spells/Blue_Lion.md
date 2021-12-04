@@ -16,9 +16,9 @@ Blue lions also have a melee attack which deals 7 physical damage.
 === Holy Bolt ===<br/>
 * 4 SP: The Blue Lion's melee attack is replaced by a range 6 holy bolt attack.<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Nature]]<br/>
-[[Category:Holy]]<br/>
-[[Category:Conjuration]]<br/>
-[[Category:Arcane]]<br/>
-[[Category:Level 5]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Nature\]\]<br/>
+\[\[Category:Holy\]\]<br/>
+\[\[Category:Conjuration\]\]<br/>
+\[\[Category:Arcane\]\]<br/>
+\[\[Category:Level 5\]\]<br/>

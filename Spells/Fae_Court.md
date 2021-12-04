@@ -19,8 +19,8 @@ The faeries vanish after 15 turns.
 === Glass Faery ===<br/>
 * 9 SP: Summon glass faeries instead of normal ones.<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Nature]]<br/>
-[[Category:Arcane]]<br/>
-[[Category:Conjuration]]<br/>
-[[Category:Level 5]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Nature\]\]<br/>
+\[\[Category:Arcane\]\]<br/>
+\[\[Category:Conjuration\]\]<br/>
+\[\[Category:Level 5\]\]<br/>

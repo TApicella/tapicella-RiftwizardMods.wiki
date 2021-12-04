@@ -19,7 +19,7 @@ Deal 11 arcane damage to the target.
 === Disruption Bolt ===<br/>
 * 6 SP: If Magic Missile targets an [arcane] unit, it deals [dark] and [holy] damage instead of [arcane].<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Arcane]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Level 1]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Arcane\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Level 1\]\]<br/>

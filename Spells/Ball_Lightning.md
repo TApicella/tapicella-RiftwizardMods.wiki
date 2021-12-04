@@ -16,8 +16,8 @@ The orb can be destroyed by lightning damage.
 === Magnetic Pulse ===<br/>
 * 1 SP: Targeting an existing lightning orb causes it to emit a magnetic pulse that pulls [construct] and [lightning] units in line of sight 3 tiles towards the orb.<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Orb]]<br/>
-[[Category:Lightning]]<br/>
-[[Category:Conjuration]]<br/>
-[[Category:Level 5]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Orb\]\]<br/>
+\[\[Category:Lightning\]\]<br/>
+\[\[Category:Conjuration\]\]<br/>
+\[\[Category:Level 5\]\]<br/>

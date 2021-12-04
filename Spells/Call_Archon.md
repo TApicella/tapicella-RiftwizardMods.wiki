@@ -14,8 +14,8 @@ The Archon vanishes after 14 turns.
 === Minion Duration ===<br/>
 * 2 SP: +14 minion duration<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Lightning]]<br/>
-[[Category:Holy]]<br/>
-[[Category:Conjuration]]<br/>
-[[Category:Level 4]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Lightning\]\]<br/>
+\[\[Category:Holy\]\]<br/>
+\[\[Category:Conjuration\]\]<br/>
+\[\[Category:Level 4\]\]<br/>

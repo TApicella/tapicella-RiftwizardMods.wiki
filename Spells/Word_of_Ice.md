@@ -10,7 +10,7 @@ Deals 50 ice damage to all fire units.
 === Max Charges ===<br/>
 * 2 SP: +1 max charges<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Ice]]<br/>
-[[Category:Word]]<br/>
-[[Category:Level 7]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Ice\]\]<br/>
+\[\[Category:Word\]\]<br/>
+\[\[Category:Level 7\]\]<br/>

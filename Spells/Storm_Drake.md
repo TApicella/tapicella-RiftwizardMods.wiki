@@ -17,8 +17,8 @@ Storm drakes have a melee attack which deals 8 physical damage.
 * 5 SP: Summoned Storm Drakes can cast Lightning Bolt with a 3 turn cooldown.
 This Lightning Bolt gains all of your upgrades and bonuses.<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Lightning]]<br/>
-[[Category:Conjuration]]<br/>
-[[Category:Dragon]]<br/>
-[[Category:Level 4]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Lightning\]\]<br/>
+\[\[Category:Conjuration\]\]<br/>
+\[\[Category:Dragon\]\]<br/>
+\[\[Category:Level 4\]\]<br/>

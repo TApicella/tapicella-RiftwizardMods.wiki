@@ -18,8 +18,8 @@ This effect lasts 15 turns.
 === Elemental Spirits ===<br/>
 * 5 SP: Whenever an enemy fire, ice or lightning unit dies, a random summoned ally gains 100 resistance to that element and a ranged attack of that type.  Each ally can gain only 1 such buff.<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Dark]]<br/>
-[[Category:Enchantment]]<br/>
-[[Category:Conjuration]]<br/>
-[[Category:Level 4]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Dark\]\]<br/>
+\[\[Category:Enchantment\]\]<br/>
+\[\[Category:Conjuration\]\]<br/>
+\[\[Category:Level 4\]\]<br/>

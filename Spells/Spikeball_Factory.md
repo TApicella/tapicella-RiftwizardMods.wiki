@@ -13,7 +13,7 @@ Surrounds the caster with spikeball gates, which will spawn spikeballs.
 === Max Charges ===<br/>
 * 3 SP: +1 max charges<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Metallic]]<br/>
-[[Category:Conjuration]]<br/>
-[[Category:Level 7]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Metallic\]\]<br/>
+\[\[Category:Conjuration\]\]<br/>
+\[\[Category:Level 7\]\]<br/>

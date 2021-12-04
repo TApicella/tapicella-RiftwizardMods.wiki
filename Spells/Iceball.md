@@ -14,7 +14,7 @@ Damaged units are frozen for 3 turns.
 === Ice Crush ===<br/>
 * 6 SP: Units inside of the area of effect which are already frozen take physical damage before being refrozen.<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Ice]]<br/>
-[[Category:Level 3]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Ice\]\]<br/>
+\[\[Category:Level 3\]\]<br/>

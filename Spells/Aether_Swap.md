@@ -13,8 +13,8 @@ Cannot target arcane immune units.
 === Max Charges ===<br/>
 * 3 SP: +10 max charges<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Arcane]]<br/>
-[[Category:Translocation]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Level 3]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Arcane\]\]<br/>
+\[\[Category:Translocation\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Level 3\]\]<br/>

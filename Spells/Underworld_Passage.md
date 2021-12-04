@@ -8,8 +8,8 @@ Can only be cast while adjacent to a chasm.
 === Max Charges ===<br/>
 * 1 SP: +3 max_charges<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Dark]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Translocation]]<br/>
-[[Category:Level 3]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Dark\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Translocation\]\]<br/>
+\[\[Category:Level 3\]\]<br/>

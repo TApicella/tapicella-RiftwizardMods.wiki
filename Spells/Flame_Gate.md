@@ -15,8 +15,8 @@ This effect lasts until you fail to cast a fire spell.
 === Minion Damage ===<br/>
 * 4 SP: +7 minion damage<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Fire]]<br/>
-[[Category:Enchantment]]<br/>
-[[Category:Conjuration]]<br/>
-[[Category:Level 3]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Fire\]\]<br/>
+\[\[Category:Enchantment\]\]<br/>
+\[\[Category:Conjuration\]\]<br/>
+\[\[Category:Level 3\]\]<br/>

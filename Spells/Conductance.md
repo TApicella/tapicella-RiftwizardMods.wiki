@@ -14,7 +14,7 @@ Lasts 10 turns.
 === Max Charges ===<br/>
 * 2 SP: +6 max charges<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Lightning]]<br/>
-[[Category:Enchantment]]<br/>
-[[Category:Level 4]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Lightning\]\]<br/>
+\[\[Category:Enchantment\]\]<br/>
+\[\[Category:Level 4\]\]<br/>

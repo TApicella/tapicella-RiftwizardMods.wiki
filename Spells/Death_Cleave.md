@@ -13,8 +13,8 @@ Lasts 2 turns.
 === Max Charges ===<br/>
 * 2 SP: +4 max charges<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Enchantment]]<br/>
-[[Category:Arcane]]<br/>
-[[Category:Dark]]<br/>
-[[Category:Level 5]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Enchantment\]\]<br/>
+\[\[Category:Arcane\]\]<br/>
+\[\[Category:Dark\]\]<br/>
+\[\[Category:Level 5\]\]<br/>

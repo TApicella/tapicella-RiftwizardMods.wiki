@@ -12,7 +12,7 @@ Blind units have all their spell ranges reduced to 1.Deals 5 holy damage to affe
 === Dark Units ===<br/>
 * 2 SP: Dark units also take holy damage.<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Holy]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Level 3]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Holy\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Level 3\]\]<br/>

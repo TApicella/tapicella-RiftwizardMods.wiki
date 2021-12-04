@@ -10,8 +10,8 @@ Lasts 10 turns.
 === Duration ===<br/>
 * 1 SP: +5 duration<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Enchantment]]<br/>
-[[Category:Nature]]<br/>
-[[Category:Arcane]]<br/>
-[[Category:Level 3]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Enchantment\]\]<br/>
+\[\[Category:Nature\]\]<br/>
+\[\[Category:Arcane\]\]<br/>
+\[\[Category:Level 3\]\]<br/>

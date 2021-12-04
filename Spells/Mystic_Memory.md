@@ -7,6 +7,6 @@ Regain all charges of a random other spell which currently has no remaining char
 === Max Charges ===<br/>
 * 2 SP: +1 max charges<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Arcane]]<br/>
-[[Category:Level 6]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Arcane\]\]<br/>
+\[\[Category:Level 6\]\]<br/>

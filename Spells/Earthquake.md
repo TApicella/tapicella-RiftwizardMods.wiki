@@ -14,7 +14,7 @@ Walls on affected tiles are destroyed.
 === Safety ===<br/>
 * 2 SP: Earthquake will not damage friendly units<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Nature]]<br/>
-[[Category:Level 3]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Nature\]\]<br/>
+\[\[Category:Level 3\]\]<br/>

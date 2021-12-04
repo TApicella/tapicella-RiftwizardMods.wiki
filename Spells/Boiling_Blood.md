@@ -14,8 +14,8 @@ Lasts 7 turns.
 === Dark Fury ===<br/>
 * 3 SP: Boiling Blood also impacts dark abilities<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Nature]]<br/>
-[[Category:Enchantment]]<br/>
-[[Category:Fire]]<br/>
-[[Category:Level 2]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Nature\]\]<br/>
+\[\[Category:Enchantment\]\]<br/>
+\[\[Category:Fire\]\]<br/>
+\[\[Category:Level 2\]\]<br/>

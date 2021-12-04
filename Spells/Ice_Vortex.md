@@ -12,8 +12,8 @@ All enemy units in a 5 tile radius are pulled towards that unit, frozen for 2 tu
 === Radius ===<br/>
 * 2 SP: +3 radius<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Ice]]<br/>
-[[Category:Arcane]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Level 4]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Ice\]\]<br/>
+\[\[Category:Arcane\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Level 4\]\]<br/>

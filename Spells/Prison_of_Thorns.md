@@ -16,7 +16,7 @@ The plants vanish after 15 turns.
 === Icy Prison ===<br/>
 * 6 SP: Summon icy thorns instead, which have a ranged ice attack.<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Nature]]<br/>
-[[Category:Conjuration]]<br/>
-[[Category:Level 3]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Nature\]\]<br/>
+\[\[Category:Conjuration\]\]<br/>
+\[\[Category:Level 3\]\]<br/>

@@ -17,7 +17,7 @@ Deal 200 dark damage to one unit in melee range.
 === Touch of the Reaper ===<br/>
 * 6 SP: When a [living] target dies to touch of death, it is raise as a friendly Reaper for 6 turns<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Dark]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Level 3]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Dark\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Level 3\]\]<br/>

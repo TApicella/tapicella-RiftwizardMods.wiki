@@ -9,7 +9,7 @@ Steal up to 1 SH from all units in line of sight.
 === Shield Steal ===<br/>
 * 1 SP: +4 shield steal<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Arcane]]<br/>
-[[Category:Enchantment]]<br/>
-[[Category:Level 4]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Arcane\]\]<br/>
+\[\[Category:Enchantment\]\]<br/>
+\[\[Category:Level 4\]\]<br/>

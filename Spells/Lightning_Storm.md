@@ -15,8 +15,8 @@ The storm lasts for 10 turns.
 === Damage ===<br/>
 * 1 SP: +7 damage<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Lightning]]<br/>
-[[Category:Nature]]<br/>
-[[Category:Enchantment]]<br/>
-[[Category:Level 4]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Lightning\]\]<br/>
+\[\[Category:Nature\]\]<br/>
+\[\[Category:Enchantment\]\]<br/>
+\[\[Category:Level 4\]\]<br/>

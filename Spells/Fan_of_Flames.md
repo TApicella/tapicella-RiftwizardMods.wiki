@@ -12,7 +12,7 @@ This spell can be channeled for up to 10 turns.  The effect is repeated each tur
 === Max Charges ===<br/>
 * 3 SP: +10 max charges<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Fire]]<br/>
-[[Category:Level 2]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Fire\]\]<br/>
+\[\[Category:Level 2\]\]<br/>

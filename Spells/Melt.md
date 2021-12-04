@@ -11,7 +11,7 @@ Target unit takes 22 fire damage and loses 100 physical resist.
 === Ice Penetration ===<br/>
 * 3 SP: Melt also reduces [ice] resist by 100<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Fire]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Level 2]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Fire\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Level 2\]\]<br/>

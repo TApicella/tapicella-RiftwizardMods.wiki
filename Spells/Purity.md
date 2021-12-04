@@ -11,7 +11,7 @@ Lasts 6 turns.
 === Max Charges ===<br/>
 * 3 SP: +4 max charges<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Holy]]<br/>
-[[Category:Enchantment]]<br/>
-[[Category:Level 4]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Holy\]\]<br/>
+\[\[Category:Enchantment\]\]<br/>
+\[\[Category:Level 4\]\]<br/>

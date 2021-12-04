@@ -9,7 +9,7 @@ Deals 21 ice damage and inflicts 6 turns of frozen on units in a 3 tile wide lin
 === Damage ===<br/>
 * 2 SP: +14 damage<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Ice]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Level 5]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Ice\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Level 5\]\]<br/>

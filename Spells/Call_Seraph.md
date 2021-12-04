@@ -20,8 +20,8 @@ The seraph vanishes after 14 turns.
 === Holy Fire Aura ===<br/>
 * 5 SP: The Seraph gains a damage aura, randomly dealing either [2_fire:fire] or [2_holy:holy] damage to enemies within 5 tiles each turn.<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Holy]]<br/>
-[[Category:Fire]]<br/>
-[[Category:Conjuration]]<br/>
-[[Category:Level 4]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Holy\]\]<br/>
+\[\[Category:Fire\]\]<br/>
+\[\[Category:Conjuration\]\]<br/>
+\[\[Category:Level 4\]\]<br/>

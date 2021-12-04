@@ -19,7 +19,7 @@ Lasts 7 turns.
 === Glassify ===<br/>
 * 6 SP: Turn enemies to glass instead of stone, makeing them take double physical damage instead of one quarter.<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Arcane]]<br/>
-[[Category:Enchantment]]<br/>
-[[Category:Level 4]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Arcane\]\]<br/>
+\[\[Category:Enchantment\]\]<br/>
+\[\[Category:Level 4\]\]<br/>

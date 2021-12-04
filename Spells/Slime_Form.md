@@ -18,8 +18,8 @@ Slimes have a melee attack which deals 3 poison damage.
 === Duration ===<br/>
 * 4 SP: +10 duration<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Arcane]]<br/>
-[[Category:Enchantment]]<br/>
-[[Category:Conjuration]]<br/>
-[[Category:Level 5]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Arcane\]\]<br/>
+\[\[Category:Enchantment\]\]<br/>
+\[\[Category:Conjuration\]\]<br/>
+\[\[Category:Level 5\]\]<br/>

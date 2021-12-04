@@ -15,9 +15,9 @@ The hydra vanishes after 15 turns.
 === Minion Damage ===<br/>
 * 4 SP: +7 minion damage<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Ice]]<br/>
-[[Category:Fire]]<br/>
-[[Category:Dragon]]<br/>
-[[Category:Conjuration]]<br/>
-[[Category:Level 3]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Ice\]\]<br/>
+\[\[Category:Fire\]\]<br/>
+\[\[Category:Dragon\]\]<br/>
+\[\[Category:Conjuration\]\]<br/>
+\[\[Category:Level 3\]\]<br/>

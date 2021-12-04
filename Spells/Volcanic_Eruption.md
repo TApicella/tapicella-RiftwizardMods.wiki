@@ -15,7 +15,7 @@ The lava deals 46 fire damage
 === Wallcano ===<br/>
 * 4 SP: In addition to chasms, volcano may target walls.  Doing so turns the walls into chasms<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Fire]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Level 4]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Fire\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Level 4\]\]<br/>

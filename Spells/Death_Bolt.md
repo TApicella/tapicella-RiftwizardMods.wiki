@@ -18,8 +18,8 @@ Skeletons of flying units can fly.
 === Soul Battery ===<br/>
 * 7 SP: Deathbolt permenantly gains 1 damage whenever it slays a living target.<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Dark]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Conjuration]]<br/>
-[[Category:Level 1]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Dark\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Conjuration\]\]<br/>
+\[\[Category:Level 1\]\]<br/>

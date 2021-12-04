@@ -15,8 +15,8 @@ Frozen units cannot act. Frozen units unfreeze upon taking fire or physical dama
 === Blindcasting ===<br/>
 * 3 SP: Blizzard can be cast without line of sight<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Enchantment]]<br/>
-[[Category:Ice]]<br/>
-[[Category:Nature]]<br/>
-[[Category:Level 4]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Enchantment\]\]<br/>
+\[\[Category:Ice\]\]<br/>
+\[\[Category:Nature\]\]<br/>
+\[\[Category:Level 4\]\]<br/>

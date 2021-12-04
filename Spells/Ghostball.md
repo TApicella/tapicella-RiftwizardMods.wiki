@@ -19,8 +19,8 @@ The ghosts vanish after 14 turns.
 === Ghost Mass ===<br/>
 * 4 SP: A Ghostly Mass is summoned at the center of the ghost ball.<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Dark]]<br/>
-[[Category:Conjuration]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Level 3]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Dark\]\]<br/>
+\[\[Category:Conjuration\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Level 3\]\]<br/>

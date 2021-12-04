@@ -10,7 +10,7 @@ Deal 200 dark damage to a random enemy unit.
 * 7 SP: On kill, gain a Roulette stack for 10 turns.
 Wheel of death hits an additional enemy for each Roulette stack you have at cast time.<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Dark]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Level 4]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Dark\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Level 4\]\]<br/>

@@ -14,7 +14,7 @@ Petrified units gain 75 fire resist.
 === Glassify ===<br/>
 * 3 SP: Turn the target to glass instead of stone.  Glass targets have -100 physical resist.<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Arcane]]<br/>
-[[Category:Enchantment]]<br/>
-[[Category:Level 2]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Arcane\]\]<br/>
+\[\[Category:Enchantment\]\]<br/>
+\[\[Category:Level 2\]\]<br/>

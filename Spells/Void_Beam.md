@@ -11,7 +11,7 @@ Deal 25 arcane damage and destroy walls in a beam.
 === Max Charges ===<br/>
 * 2 SP: +3 max charges<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Arcane]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Level 4]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Arcane\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Level 4\]\]<br/>

@@ -12,8 +12,8 @@ Floating eyes vanish after 16 turns.
 === Max Charges ===<br/>
 * 3 SP: +2 max charges<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Eye]]<br/>
-[[Category:Arcane]]<br/>
-[[Category:Conjuration]]<br/>
-[[Category:Level 4]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Eye\]\]<br/>
+\[\[Category:Arcane\]\]<br/>
+\[\[Category:Conjuration\]\]<br/>
+\[\[Category:Level 4\]\]<br/>

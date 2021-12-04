@@ -14,8 +14,8 @@ Units dealt lightning damage are stunned for 3 turns.
 === Radius ===<br/>
 * 3 SP: +2 radius<br/>
 
-[[Category:Spells]]<br/>
-[[Category:Ice]]<br/>
-[[Category:Lightning]]<br/>
-[[Category:Sorcery]]<br/>
-[[Category:Level 4]]<br/>
+\[\[Category:Spells\]\]<br/>
+\[\[Category:Ice\]\]<br/>
+\[\[Category:Lightning\]\]<br/>
+\[\[Category:Sorcery\]\]<br/>
+\[\[Category:Level 4\]\]<br/>
